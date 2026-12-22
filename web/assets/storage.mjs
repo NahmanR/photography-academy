@@ -41,7 +41,10 @@ export class AcademyStore extends EventTarget {
     window.addEventListener('online',()=>this.sync());
     window.addEventListener('focus',()=>this.sync());
     window.addEventListener('offline',()=>{this.status.cloud=this.options.localOnly?'local_only':'offline';this.emitStatus();});
-    document.addEventListener('visibilitychange',()=>{if(!document.hidden)this.sync();});
+    document.addEventListener('visibilitychange',()=>{
+      if(!document.hidden)this.sync();
+      else if(this.options.cloud?.flush&&this.pending.size){this.options.cloud.flush();this.sync();}
+    });
     window.addEventListener('storage',e=>{if(e.key?.startsWith((STORAGE.prefix+'record:')))this.reloadLocal();});
   }
   emitStatus(){if(window.__ACADEMY_VOLATILE_STORAGE__&&this.options.localOnly){this.status.local='failed';this.status.error='הצפייה זמינה, אך הדפדפן אינו מאפשר שמירה קבועה. יש לפתוח בדפדפן רגיל או לייצא גיבוי לפני הסגירה.';}this.status.pending=this.pending.size;this.dispatchEvent(new Event('status'));}
@@ -201,7 +204,7 @@ export class AcademyStore extends EventTarget {
     if(this.options.localOnly){this.status.cloud='local_only';this.emitStatus();return;}
     if(this.busy||!this.defaults)return;
     if(!navigator.onLine){this.status.cloud=this.options.localOnly?'local_only':'offline';this.emitStatus();return;}
-    this.busy=true;
+    this.busy=true;let retry=1000;
     try {
       await this.latestWrite;
       const session=await this.api('/api/session');
@@ -224,6 +227,7 @@ export class AcademyStore extends EventTarget {
       }
       const selected=selectSyncOperations(groups,this.records);
       const response=selected.length?await this.api('/api/sync',{method:'POST',body:JSON.stringify({operations:selected.map(x=>x.op)})}):await this.api('/api/sync');
+      retry=response.deferred||1000;
       const byId=new Map((response.results||[]).map(result=>[result.id,result]));
       for(const {group,op} of selected) {
         const result=byId.get(op.id);
@@ -267,7 +271,7 @@ export class AcademyStore extends EventTarget {
       this.channel?.postMessage({changed:true});
     } catch(error) {
       this.status.cloud=error.status===401?'signed_out':navigator.onLine?'error':'offline';this.status.error=error.message;this.emitStatus();
-    } finally {this.busy=false;if(this.pending.size && this.status.cloud==='synced')setTimeout(()=>this.sync(),1000);}
+    } finally {this.busy=false;clearTimeout(this.retryTimer);if(this.pending.size && this.status.cloud==='synced')this.retryTimer=setTimeout(()=>this.sync(),retry);}
   }
   async acknowledge(group,serverRecord) {
     const ids=new Set(group.map(op=>op.id)),key=group[0].key;
@@ -301,7 +305,7 @@ export class AcademyStore extends EventTarget {
     if(!this.options.localOnly&&navigator.onLine&&this.status.session)cloud=(await this.api('/api/backups')).backups;
     return {local,cloud};
   }
-  dispose(){clearInterval(this.timer);clearTimeout(this.syncDebounce);this.channel?.close();this.db?.close();}
+  dispose(){clearInterval(this.timer);clearTimeout(this.retryTimer);clearTimeout(this.syncDebounce);this.channel?.close();this.db?.close();}
   async localBackup(id) {
     const backup=(await this.all('backups')).find(row=>row.id===id);
     if(!backup)throw new Error('הגיבוי המקומי לא נמצא.');

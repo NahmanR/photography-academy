@@ -104,6 +104,7 @@ export function createLearningUI(ctx) {
     if(s.local==='failed')return 'שמירה נכשלה';
     if(s.local==='saving')return 'שומר במכשיר…';
     if(ctx.storage.options.localOnly)return 'נשמר בדפדפן זה בלבד';
+    if(ctx.github&&s.cloud==='signed_out')return 'נשמר בדפדפן · לא מחובר';
     if(s.cloud==='synced'&&!s.pending)return 'מסונכרן לענן';
     if(s.cloud==='error')return 'נשמר במכשיר · הסנכרון מושהה';
     if(s.cloud==='syncing'||s.pending)return navigator.onLine?'ממתין לסנכרון':'נשמר במכשיר · ללא רשת';
@@ -113,12 +114,34 @@ export function createLearningUI(ctx) {
   function cloudSettings() {
     const s=ctx.storage.status,conflicts=Object.keys(state().conflicts||{}).length;
     if(ctx.storage.options.localOnly)return '<article class="settings-card cloud-settings" style="grid-column:1/-1"><div class="section-heading"><h2>שמירה וגיבויים מקומיים</h2><span class="sync-status">'+esc(cloudLabel())+'</span></div><p>ההתקדמות, ההערות, הסימניות והתרגולים נשמרים אוטומטית במכשיר הזה. נתוני הדפדפן אינם מסתנכרנים בין מכשירים.</p>'+(s.error?'<p class="save-error" role="status">'+esc(s.error)+'</p>':'')+'<div class="settings-actions">'+button('backup','צור גיבוי מקומי')+button('list-backups','גיבויים וגרסאות')+(conflicts?'<a class="button" href="#/conflicts">בדיקת '+conflicts+' התנגשויות</a>':'')+'</div><div id="cloud-backup-list">'+backupList()+'</div></article>';
-    return '<article class="settings-card cloud-settings" style="grid-column:1/-1"><div class="section-heading"><h2>חשבון, סנכרון וגיבוי בענן</h2><span class="sync-status">'+esc(cloudLabel())+'</span></div><p>'+esc(s.session?.email||'ההתקדמות וההערות נשמרות במסד הנתונים הפרטי של האתר ב־Claude, וזמינות בכל מכשיר שבו נכנסת לחשבון שלך.')+'</p><p class="small muted">שינויים נשמרים אוטומטית במכשיר ומסונכרנים בחיבור פעיל. גיבויים נפרדים נשמרים בנוסף לסנכרון.</p>'+
+    if(ctx.github&&!ctx.github.info())return githubConnect(conflicts);
+    return '<article class="settings-card cloud-settings" style="grid-column:1/-1"><div class="section-heading"><h2>חשבון, סנכרון וגיבוי בענן</h2><span class="sync-status">'+esc(cloudLabel())+'</span></div><p>'+(ctx.github?'נשמר במאגר הפרטי <bdi dir="ltr">'+esc(ctx.github.info().repo)+'</bdi>. במכשיר נוסף מתחברים לאותו מאגר, וההתקדמות מופיעה גם שם.':esc(s.session?.email||'ההתקדמות וההערות נשמרות במסד הנתונים הפרטי של האתר ב־Claude, וזמינות בכל מכשיר שבו נכנסת לחשבון שלך.'))+'</p><p class="small muted">שינויים נשמרים אוטומטית במכשיר ומסונכרנים בחיבור פעיל. גיבויים נפרדים נשמרים בנוסף לסנכרון.</p>'+
       (s.error?'<p class="save-error" role="status">'+esc(s.error)+'</p>':'')+
       '<p class="small muted">'+s.pending+' פעולות ממתינות'+(s.lastSync?' · סנכרון אחרון '+new Date(s.lastSync).toLocaleString('he-IL'):'')+'</p><div class="settings-actions">'+button('sync','סנכרן עכשיו')+button('backup','צור גיבוי עכשיו')+button('list-backups','גיבויים וגרסאות')+
       (conflicts?'<a class="button" href="#/conflicts">בדיקת '+conflicts+' התנגשויות</a>':'')+
-      ''+'</div><div id="cloud-backup-list">'+backupList()+'</div></article>';
+      (ctx.github?button('github-disconnect','ניתוק המכשיר'):'')+'</div><div id="cloud-backup-list">'+backupList()+'</div></article>';
   }
+  function githubConnect(conflicts) {
+    const s=ctx.storage.status,owner=/^([a-z0-9-]+)\.github\.io$/i.exec(location.hostname)?.[1]||'';
+    const create='https://github.com/settings/personal-access-tokens/new?name='+encodeURIComponent('Photography Academy')+'&description='+encodeURIComponent('Saves learning progress to one private repository')+(owner?'&target_name='+encodeURIComponent(owner):'')+'&expires_in=366&contents=write';
+    return '<article class="settings-card cloud-settings" style="grid-column:1/-1"><div class="section-heading"><h2>שמירה אונליין</h2><span class="sync-status">'+esc(cloudLabel())+'</span></div><p>מחברים כל מכשיר פעם אחת למאגר הפרטי שלך ב־GitHub, וההתקדמות וההערות מסתנכרנות ביניהם. עד אז הכול נשמר בדפדפן הזה.</p>'+
+      '<ol class="connect-steps"><li><a href="'+esc(create)+'" target="_blank" rel="noopener noreferrer">יצירת מפתח גישה ב־GitHub</a>. תחת <bdi dir="ltr">Repository access</bdi> בוחרים <bdi dir="ltr">Only select repositories</bdi> ואת מאגר הנתונים בלבד.</li><li>מעתיקים את המפתח ומדביקים כאן.</li></ol>'+
+      '<form data-github-connect><div class="field"><label for="github-repo">מאגר הנתונים הפרטי</label><input id="github-repo" class="input" dir="ltr" autocomplete="off" spellcheck="false" value="'+esc(owner?owner+'/photography-academy-data':'')+'" placeholder="user/photography-academy-data"></div><div class="field"><label for="github-key">מפתח גישה</label><input id="github-key" class="input" type="password" dir="ltr" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></div>'+
+      '<p class="save-error" role="alert" data-github-error hidden></p><div class="settings-actions"><button class="button primary" type="submit">חיבור ושמירה אונליין</button>'+button('backup','צור גיבוי מקומי')+button('list-backups','גיבויים וגרסאות')+(conflicts?'<a class="button" href="#/conflicts">בדיקת '+conflicts+' התנגשויות</a>':'')+'</div></form>'+
+      '<p class="small muted">המפתח נשמר בדפדפן הזה בלבד ופותח רק את מאגר הנתונים. אין להתחבר ממחשב ציבורי. אפשר לבטל אותו ב־GitHub בכל רגע.</p><div id="cloud-backup-list">'+backupList()+'</div></article>';
+  }
+  if(ctx.github)document.addEventListener('submit',async event=>{
+    const form=event.target;if(!form.matches?.('[data-github-connect]'))return;
+    event.preventDefault();
+    const submit=form.querySelector('[type=submit]'),error=form.querySelector('[data-github-error]');
+    submit.disabled=true;error.hidden=true;
+    try {
+      await ctx.github.connect(form.querySelector('#github-repo').value,form.querySelector('#github-key').value);
+      await ctx.persist();ctx.github.flush();await ctx.storage.sync();
+      if(ctx.storage.status.cloud==='error')ctx.toast(ctx.storage.status.error,'warning');else ctx.toast('המכשיר מחובר. ההתקדמות נשמרת אונליין.','success');
+      ctx.render();
+    } catch(problem){error.textContent=problem.message;error.hidden=false;submit.disabled=false;}
+  });
   function backupList() {
     if(!backups.cloud.length&&!backups.local.length)return '<p class="small muted">לחיצה על „גיבויים וגרסאות” תטען את הגיבויים הזמינים. שלוש נקודות השחזור הישנות נשמרות גם בהמשך העמוד.</p>';
     return '<div class="snapshot-list">'+backups.cloud.slice(0,40).map(b=>'<div class="snapshot-row"><span>'+new Date(b.created_at).toLocaleString('he-IL')+' · '+esc(b.reason)+' · '+b.record_count+' רשומות · '+(b.verified?'אומת':'טרם אומת')+'</span>'+button('preview-backup','עיון ושחזור','data-id="'+esc(b.id)+'"')+'</div>').join('')+
@@ -155,7 +178,8 @@ export function createLearningUI(ctx) {
   }
   async function handle(action,node) {
     const name=action.replace('feature-',''),id=node.dataset.id;
-    if(name==='sync'){await ctx.persist();await ctx.storage.sync();ctx.toast(cloudLabel());return;}
+    if(name==='github-disconnect'){ctx.confirm('ניתוק המכשיר','מפתח הגישה יימחק מהדפדפן הזה. ההתקדמות נשארת גם בדפדפן וגם במאגר הפרטי.','נתק',()=>{ctx.github.disconnect();ctx.storage.status.session=null;ctx.storage.sync();ctx.render();});return;}
+    if(name==='sync'){ctx.github?.flush();await ctx.persist();await ctx.storage.sync();ctx.toast(cloudLabel());return;}
     if(name==='backup'){const b=await ctx.storage.backup('manual',state());ctx.toast(ctx.storage.options.localOnly?'עותק מקומי נשמר. אפשר לייצא JSON לשמירת עותק מחוץ לדפדפן.':b.cloud?.verified?'הגיבוי נשמר במכשיר ובענן ואומת.':'עותק מקומי נשמר. הגיבוי לענן ידרוש חיבור והתחברות.');return;}
     if(name==='list-backups'){backups=await ctx.storage.listBackups();document.getElementById('cloud-backup-list').innerHTML=backupList();return;}
     if(name==='download-local'){const b=backups.local.find(x=>x.id===id);if(b)ctx.download('academy-local-'+id+'.json',JSON.stringify(b.data,null,2));return;}

@@ -36,6 +36,8 @@
   const {STORAGE,EDITION} = await import('./edition.mjs');
   // The Claude edition runs inside a page that cannot embed YouTube, so videos open beside it.
   const CLAUDE = EDITION === 'claude';
+  const GITHUB = EDITION === 'github';
+  const SYNCED = CLAUDE || GITHUB;
   const STORAGE_KEY = STORAGE.state;
   const STATE_VERSION = 3;
   const PRE_UPGRADE_KEY = STORAGE.preUpgrade;
@@ -224,9 +226,10 @@
   const {createPhotoshopUI} = await import('./photoshop-ui.mjs');
   const {mergedLessonStatus,canonicalLessonNumber,PS_VIDEO_VERSION} = await import('./photoshop-continuity.mjs');
   const {createClaudeCloud} = await import('./claude-cloud.mjs');
-  const storage = new AcademyStore(CLAUDE ? {cloud:createClaudeCloud()} : {});
+  const {createGithubCloud} = await import('./github-cloud.mjs');
+  const storage = new AcademyStore(CLAUDE ? {cloud:createClaudeCloud()} : GITHUB ? {cloud:createGithubCloud({storageKey:STORAGE.github})} : {});
   let state = await storage.init(loadState());
-  if (CLAUDE) {
+  if (SYNCED) {
     // A new device starts empty: give the stored progress a moment before the first drawing.
     await Promise.race([storage.sync(), new Promise((done) => setTimeout(done, 6000))]);
     state = clone(storage.state);
@@ -616,7 +619,7 @@
           <div class="course-card-actions"><a class="button primary" href="${routeHref('lesson', visited.number,entry.videoId?{video:entry.videoId}:null)}">${entry.recommended?'תחילת למידה':'המשך ללמוד'}</a><a class="course-syllabus-link" href="${routeHref('course',data.course.id)}">סילבוס המסלול</a></div>
         </article>`;
       }).join('')}</section>
-      <p class="small muted local-storage-note">${CLAUDE?`ההתקדמות וההערות נשמרות אוטומטית באתר הפרטי שלך ב־Claude וזמינות בכל מכשיר. מצב השמירה מופיע בסרגל העליון.`:`גרסת שיתוף נקייה, ללא נתוני למידה אישיים מצורפים. כל לומד שומר התקדמות והערות בדפדפן שלו בלבד. אפשר לייצא גיבוי בהגדרות.`}</p>
+      <p class="small muted local-storage-note">${CLAUDE?`ההתקדמות וההערות נשמרות אוטומטית באתר הפרטי שלך ב־Claude וזמינות בכל מכשיר. מצב השמירה מופיע בסרגל העליון.`:GITHUB?(storage.options.cloud.info()?`ההתקדמות וההערות נשמרות אוטומטית במאגר הפרטי שלך וזמינות בכל מכשיר מחובר. מצב השמירה מופיע בסרגל העליון.`:`ההתקדמות וההערות נשמרות כרגע רק בדפדפן הזה. <a href="#/settings">חיבור לשמירה אונליין</a>`):`גרסת שיתוף נקייה, ללא נתוני למידה אישיים מצורפים. כל לומד שומר התקדמות והערות בדפדפן שלו בלבד. אפשר לייצא גיבוי בהגדרות.`}</p>
     </div></main>`;
   }
 
@@ -1032,16 +1035,16 @@
     try { snapshots = JSON.parse(localStorage.getItem(SNAPSHOTS_KEY) || '[]'); } catch (_) {}
     const hasPreUpgrade = Boolean(localStorage.getItem(PRE_UPGRADE_KEY));
     return `<main id="main-content" class="main-panel"><div class="page narrow">
-      <div class="page-heading"><div><p class="eyebrow">${CLAUDE?`האתר הפרטי שלך ב־Claude`:`גרסת קוד פתוח · שמירה מקומית`}</p><h1>הגדרות וגיבוי</h1><p class="lead">${CLAUDE?`המידע נשמר במכשיר ומסונכרן לענן. גיבוי נוסף נוצר בכל יום שבו האתר נפתח, ואפשר גם לייצא קובץ.`:`הנתונים שלך נשמרים בדפדפן הזה בלבד. האתר אינו מחובר לחשבון או לנתוני למידה של אדם אחר. מומלץ לייצא גיבוי נפרד.`}</p></div></div>
+      <div class="page-heading"><div><p class="eyebrow">${CLAUDE?`האתר הפרטי שלך ב־Claude`:GITHUB?`שמירה, סנכרון וגיבוי`:`גרסת קוד פתוח · שמירה מקומית`}</p><h1>הגדרות וגיבוי</h1><p class="lead">${GITHUB&&!storage.options.cloud.info()?`כרגע המידע נשמר בדפדפן הזה בלבד. חיבור חד־פעמי מוסיף שמירה אונליין וסנכרון בין המכשירים.`:SYNCED?`המידע נשמר במכשיר ומסונכרן לענן. גיבוי נוסף נוצר בכל יום שבו האתר נפתח, ואפשר גם לייצא קובץ.`:`הנתונים שלך נשמרים בדפדפן הזה בלבד. האתר אינו מחובר לחשבון או לנתוני למידה של אדם אחר. מומלץ לייצא גיבוי נפרד.`}</p></div></div>
       <section class="settings-grid">${features.cloudSettings()}
-        ${CLAUDE?`<article class="settings-card" style="grid-column:1/-1"><h2>מעבר מהאתר הקודם</h2><p>יש התקדמות חדשה באתר הקודם? מייצאים שם גיבוי, מייבאים אותו למעלה ובוחרים „מיזוג עם הקיים”. פריטים שונים יישמרו לבדיקה ולא יידרסו.</p></article>`:`<article class="settings-card" style="grid-column:1/-1"><h2>קוד פתוח ושיתוף</h2><p>כל חמשת המסלולים זמינים ללא חשבון. לכל דפדפן התקדמות עצמאית. בקוד זה לא כלולים נתוני למידה אישיים, והרשאות האתר המקורי אינן משתנות.</p><p class="small muted">מחיקת נתוני הדפדפן או שימוש בגלישה פרטית עלולים למחוק מידע מקומי. ייצוא JSON שומר עותק נפרד; אין כאן סנכרון ענן.</p></article>`}
+        ${SYNCED?`<article class="settings-card" style="grid-column:1/-1"><h2>מעבר מהאתר הקודם</h2><p>יש התקדמות חדשה באתר הקודם? מייצאים שם גיבוי, מייבאים אותו למעלה ובוחרים „מיזוג עם הקיים”. פריטים שונים יישמרו לבדיקה ולא יידרסו.</p></article>`:`<article class="settings-card" style="grid-column:1/-1"><h2>קוד פתוח ושיתוף</h2><p>כל חמשת המסלולים זמינים ללא חשבון. לכל דפדפן התקדמות עצמאית. בקוד זה לא כלולים נתוני למידה אישיים, והרשאות האתר המקורי אינן משתנות.</p><p class="small muted">מחיקת נתוני הדפדפן או שימוש בגלישה פרטית עלולים למחוק מידע מקומי. ייצוא JSON שומר עותק נפרד; אין כאן סנכרון ענן.</p></article>`}
         <article class="settings-card"><h2>מצב תצוגה</h2><p>בחר מצב כהה, בהיר או התאמה אוטומטית להגדרת המערכת.</p><div class="segmented" role="group" aria-label="מצב תצוגה">${[['dark', 'כהה'], ['light', 'בהיר'], ['system', 'מערכת']].map(([value, label]) => `<button class="segmented-button${state.settings.theme === value ? ' is-active' : ''}" type="button" data-action="set-theme" data-theme="${value}">${label}</button>`).join('')}</div></article>
         <article class="settings-card"><h2>גיבוי ושחזור</h2><p>גיבוי JSON כולל את כל המסלולים, צפייה, תרגול, הערות, סימניות והעדפות. גיבויים מהגרסה המקורית נתמכים.</p><div class="settings-actions"><button class="button" type="button" data-action="export-backup">${icon('download')} ייצוא גיבוי</button><button class="button" type="button" data-action="choose-import">${icon('upload')} יבוא גיבוי</button><input id="backup-file" type="file" accept="application/json,.json" hidden></div>
           ${pending ? `<div class="import-preview"><strong>הגיבוי נקרא בהצלחה</strong><p>${pending.summary.lessons} סטטוסים · ${pending.summary.notes} הערות · ${pending.summary.bookmarks} סימניות.</p><div class="settings-actions"><button class="button" type="button" data-action="apply-import" data-mode="merge">מיזוג עם הקיים</button><button class="button danger" type="button" data-action="apply-import" data-mode="replace">החלפת כל הנתונים</button><button class="button ghost" type="button" data-action="cancel-import">ביטול</button></div></div>` : ''}
         </article>
         <article class="settings-card" style="grid-column:1/-1"><h2>נקודות שחזור לפני שינוי</h2><p>לפני ייבוא, שחזור או איפוס נשמר צילום מצב מקומי. שלוש נקודות השחזור האחרונות נשמרות בדפדפן זה.</p><div class="settings-actions"><button class="button" type="button" data-action="create-snapshot">${icon('check')} יצירת נקודת שחזור</button>${hasPreUpgrade ? `<button class="button" type="button" data-action="export-pre-upgrade">${icon('download')} הורדת הגיבוי שלפני השדרוג</button>` : ''}</div>${snapshots.length ? `<div class="snapshot-list">${snapshots.map((snapshot) => `<div class="snapshot-row"><span>${escapeHtml(snapshot.reason)} · ${escapeHtml(new Date(snapshot.createdAt).toLocaleString('he-IL'))}</span><button class="button small-button" type="button" data-action="restore-snapshot" data-snapshot-id="${escapeAttr(snapshot.id)}">שחזור</button></div>`).join('')}</div>` : '<p class="small muted">עדיין אין נקודות שחזור ידניות.</p>'}</article>
         <article class="settings-card"><h2>קיצורי מקשים</h2><ul class="shortcut-list"><li><span>פתיחת חיפוש</span><kbd>⌘/Ctrl K</kbd></li><li><span>שיעור הבא</span><kbd>Alt ←</kbd></li><li><span>שיעור קודם</span><kbd>Alt →</kbd></li><li><span>פתיחה או צמצום ניווט</span><kbd>Alt N</kbd></li><li><span>שמירת השיעור הנוכחי</span><kbd>Alt B</kbd></li><li><span>רשימת קיצורים</span><kbd>?</kbd></li></ul></article>
-        <article class="settings-card"><h2>איפוס נתוני הלמידה</h2><p>${CLAUDE?`האיפוס משפיע על כל המכשירים. יישמר גיבוי לפני הפעולה. תוכני הקורס אינם משתנים.`:`האיפוס משפיע רק על נתוני גרסת השיתוף בדפדפן הזה. יישמר גיבוי לפני הפעולה. תוכני הקורס אינם משתנים.`}</p><div class="settings-actions"><button class="button danger" type="button" data-action="reset-state">${icon('trash')} איפוס נתונים</button></div></article>
+        <article class="settings-card"><h2>איפוס נתוני הלמידה</h2><p>${SYNCED?`האיפוס משפיע על כל המכשירים. יישמר גיבוי לפני הפעולה. תוכני הקורס אינם משתנים.`:`האיפוס משפיע רק על נתוני גרסת השיתוף בדפדפן הזה. יישמר גיבוי לפני הפעולה. תוכני הקורס אינם משתנים.`}</p><div class="settings-actions"><button class="button danger" type="button" data-action="reset-state">${icon('trash')} איפוס נתונים</button></div></article>
         <article class="settings-card" style="grid-column:1/-1"><h2>תוכן ואימות מקורות</h2>${COURSES.map((data) => `<details class="verification-details"><summary>${escapeHtml(data.course.title)} · ${escapeHtml(data.course.sourceVerifiedAt)}</summary><p>${escapeHtml(data.course.verificationDisclaimer)}</p><p>${escapeHtml(data.course.learningMode)}</p></details>`).join('')}</article>
       </section>
     </div></main>`;
@@ -1409,7 +1412,7 @@
   function deleteNote(lessonNumber) {
     const existing = state.notes[String(lessonNumber)];
     if (!existing) return;
-    confirmDialog('מחיקת הערה', CLAUDE ? 'הערת השיעור תוסר מכל המכשירים. לאחר המחיקה תוצע אפשרות ביטול.' : 'הערת השיעור תוסר מהעותק המקומי הזה. לאחר המחיקה תוצע אפשרות ביטול.', 'מחק הערה', () => {
+    confirmDialog('מחיקת הערה', SYNCED ? 'הערת השיעור תוסר מכל המכשירים. לאחר המחיקה תוצע אפשרות ביטול.' : 'הערת השיעור תוסר מהעותק המקומי הזה. לאחר המחיקה תוצע אפשרות ביטול.', 'מחק הערה', () => {
       delete state.notes[String(lessonNumber)];
       persist();
       closeModal();
@@ -1739,7 +1742,7 @@
       return;
     }
     if (action === 'reset-state') {
-      confirmDialog('איפוס נתוני הלמידה', CLAUDE ? 'הפעולה תסונכרן לכל המכשירים. יישמר גיבוי לפני האיפוס. מומלץ לייצא גם קובץ גיבוי.' : 'הפעולה תאפס רק את נתוני גרסת השיתוף בדפדפן הזה. יישמר גיבוי לפני האיפוס. מומלץ לייצא גם קובץ גיבוי.', 'אפס נתונים', async () => {
+      confirmDialog('איפוס נתוני הלמידה', SYNCED ? 'הפעולה תסונכרן לכל המכשירים. יישמר גיבוי לפני האיפוס. מומלץ לייצא גם קובץ גיבוי.' : 'הפעולה תאפס רק את נתוני גרסת השיתוף בדפדפן הזה. יישמר גיבוי לפני האיפוס. מומלץ לייצא גם קובץ גיבוי.', 'אפס נתונים', async () => {
         if (!safetySnapshot('לפני איפוס')) return;
         state = defaultState();
         const ok=await persist();
@@ -1919,7 +1922,7 @@
 
   const features=createLearningUI({
     getState:()=>state,lessons:allLessons,legacyLessons,courses:COURSES,courseName:id=>coursesById.get(id)?.course.label||'',
-    enhancements:window.LEARNING_ENHANCEMENTS||{},seekControl,storage,persist,icon,timestamp,
+    enhancements:window.LEARNING_ENHANCEMENTS||{},seekControl,github:GITHUB?storage.options.cloud:null,storage,persist,icon,timestamp,
     modalRoot,confirm:confirmDialog,closeModal,render,toast,download:downloadFile,
     currentLesson,currentVideo:()=>{const lesson=currentLesson();return lesson?selectedVideoForLesson(lesson,parseRoute()):null;},
     currentTime:()=>{try{return player?.getCurrentTime?.()||getVideoProgress(currentLesson()?.number,ui.selectedVideoByLesson[currentLesson()?.number]).lastTime||0;}catch{return 0;}},
