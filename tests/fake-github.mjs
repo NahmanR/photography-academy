@@ -1,6 +1,6 @@
 // In-memory stand-in for the parts of GitHub's REST API that github-cloud.mjs uses, with its real refusals.
 import {createHash} from 'node:crypto';
-export function fakeGithub({isPrivate=true,empty=true,token='github_pat_'+'a'.repeat(40)}={}) {
+export function fakeGithub({isPrivate=true,empty=true,token='github_pat_'+'a'.repeat(82)}={}) {
   const trees=new Map(),commits=new Map(),calls=[];let ref=null;const state={isPrivate,token,write:true,offline:false,beforePatch:null,dropPatchReply:false};
   const sha=x=>createHash('sha1').update(JSON.stringify(x)+Math.random()).digest('hex');
   const commit=(files,parent)=>{const t=sha('t'),c=sha('c');trees.set(t,files);commits.set(c,{tree:t,parent});return c;};

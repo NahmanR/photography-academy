@@ -15,6 +15,16 @@ export function parseRepository(text) {
   const match=String(text||'').trim().replace(/^https:\/\/github\.com\//i,'').replace(/(\.git)?\/*$/,'').match(/^([A-Za-z0-9-]{1,39})\/([\w.-]{1,100})$/);
   return match?match[1]+'/'+match[2]:null;
 }
+// Finds the key in whatever was pasted, or says what was pasted instead of it.
+export function readKey(text) {
+  const clean=String(text||'').replace(/[\s\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff]/g,'');
+  const key=clean.match(/github_pat_[A-Za-z0-9_]+|gh[pousr]_[A-Za-z0-9]+/)?.[0];
+  if(!clean)throw fail('שדה המפתח ריק. מעתיקים את המפתח מ־GitHub ומדביקים כאן.',400);
+  if(!key&&/github\.com|^https?:|^www\./i.test(clean))throw fail('הודבק קישור במקום מפתח. המפתח מופיע ב־GitHub אחרי לחיצה על Generate token, ומתחיל ב־github_pat_.',400);
+  if(!key)throw fail('זה לא מפתח של GitHub. המפתח מופיע אחרי לחיצה על Generate token, ומתחיל ב־github_pat_. ייתכן שהדפדפן מילא סיסמה שמורה.',400);
+  if(key.startsWith('github_pat_')&&key.length<80)throw fail('הודבק רק חלק מהמפתח. ב־GitHub לוחצים על סמל ההעתקה שליד המפתח ומדביקים שוב.',400);
+  return key;
+}
 // What one change does to the stored record: the answer for the sync engine, and the row to store (if any).
 export function resolveOperation(current,op,now) {
   const answer=(accepted,record)=>({result:{id:op.id,accepted,record:record?copy(record):null},row:null});
@@ -172,9 +182,8 @@ export function createGithubCloud({storageKey,store=globalThis.localStorage,requ
   cloud.flush=()=>{force=true;};
   cloud.info=()=>access?{repo:access.repo}:null;
   cloud.connect=async(where,token)=>{
-    const target=parseRepository(where),key=String(token||'').trim();
+    const target=parseRepository(where),key=readKey(token);
     if(!target)throw fail('יש לכתוב את המאגר בצורה שם־משתמש/שם־מאגר.',400);
-    if(!/^[A-Za-z0-9_]{20,255}$/.test(key))throw fail('מפתח הגישה אינו שלם. יש להעתיק אותו כולו מ־GitHub.',400);
     const run=queue.then(async()=>{
       const before=access;reset();access={repo:target,token:key};
       try{await open();await load();store.setItem(storageKey,JSON.stringify(access));}

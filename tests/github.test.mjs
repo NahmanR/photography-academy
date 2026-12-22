@@ -7,7 +7,7 @@ const browser=()=>{const map=new Map();globalThis.localStorage={getItem:k=>map.g
   globalThis.window=new EventTarget();globalThis.document=Object.assign(new EventTarget(),{hidden:false});globalThis.BroadcastChannel=undefined;
   Object.defineProperty(globalThis,'navigator',{value:{onLine:true},configurable:true,writable:true});return map;};
 const map=browser();
-const {createGithubCloud,parseRepository}=await import('../web/assets/github-cloud.mjs');
+const {createGithubCloud,parseRepository,readKey}=await import('../web/assets/github-cloud.mjs');
 const {AcademyStore}=await import('../web/assets/storage.mjs');
 const seed=()=>({schemaVersion:3,progress:{lessons:{},videos:{},lastVisited:null,lastVisitedByCourse:{},lastWatched:null,lastWatchedByCourse:{}},notes:{},bookmarks:[],exercises:{},reviews:{},workbench:{},conflicts:{},settings:{theme:'dark',activeCourse:'video'}});
 let count=0;
@@ -49,10 +49,11 @@ test('playback is grouped into one commit a minute and flushed on request',async
   assert.equal(commits(),start);assert(a.store.pending.size>0);
   a.cloud.flush();await a.store.sync();assert.equal(commits(),start+1);assert.equal(git.records()['video:1:abcdefghijk'].value.lastTime,25);assert.equal(a.store.pending.size,0);a.store.dispose();
 });
+const git_key='github_pat_'+'c'.repeat(82);
 test('a public repository, a wrong key and a read-only key are refused without writing',async()=>{
   const open=fakeGithub({isPrivate:false}),cloud=createGithubCloud({storageKey:'x',request:open.handle});
   await assert.rejects(cloud.connect('owner/data',open.token),/ציבורי/);assert.equal(localStorage.getItem('x'),null);assert.equal(cloud.info(),null);
-  await assert.rejects(cloud.connect('owner/data','github_pat_'+'b'.repeat(40)),/שגוי/);await assert.rejects(cloud.connect('owner','a'.repeat(30)),/בצורה/);
+  await assert.rejects(cloud.connect('owner/data','github_pat_'+'b'.repeat(82)),/שגוי/);await assert.rejects(cloud.connect('owner',git_key),/בצורה/);
   const git=fakeGithub({empty:false}),a=await device(git);git.state.write=false;await edit(a,s=>{s.notes[1]={text:'נשאר'};});await a.store.sync();
   assert.match(a.store.status.error,/Contents/);assert(a.store.pending.size>0);assert.equal(a.store.state.notes[1].text,'נשאר');
 });
@@ -80,4 +81,9 @@ test('the key stays out of exports, backups and the repository',async()=>{
   assert(![...git.files().values()].join().includes(git.token));assert(!JSON.stringify([a.store.state,await a.store.listBackups()]).includes(git.token));
   a.cloud.disconnect();assert.equal(localStorage.getItem(a.name+'-key'),null);await a.store.sync();assert.equal(a.store.status.cloud,'signed_out');
   assert.equal(parseRepository('https://github.com/owner/data.git'),'owner/data');assert.equal(parseRepository('../x/y'),null);
+});
+test('whatever is pasted as a key gets a clear answer',()=>{
+  assert.equal(readKey(' \u200f'+git_key+'\n'),git_key);assert.equal(readKey('token: '+git_key),git_key);
+  assert.throws(()=>readKey('https://github.com/owner/data'),/קישור/);assert.throws(()=>readKey('my-saved-password!'),/לא מפתח/);
+  assert.throws(()=>readKey(git_key.slice(0,48)),/רק חלק/);assert.throws(()=>readKey(''),/ריק/);
 });

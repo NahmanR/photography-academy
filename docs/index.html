@@ -49259,6 +49259,16 @@ function parseRepository(text) {
   const match=String(text||'').trim().replace(/^https:\/\/github\.com\//i,'').replace(/(\.git)?\/*$/,'').match(/^([A-Za-z0-9-]{1,39})\/([\w.-]{1,100})$/);
   return match?match[1]+'/'+match[2]:null;
 }
+// Finds the key in whatever was pasted, or says what was pasted instead of it.
+function readKey(text) {
+  const clean=String(text||'').replace(/[\s\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff]/g,'');
+  const key=clean.match(/github_pat_[A-Za-z0-9_]+|gh[pousr]_[A-Za-z0-9]+/)?.[0];
+  if(!clean)throw fail('שדה המפתח ריק. מעתיקים את המפתח מ־GitHub ומדביקים כאן.',400);
+  if(!key&&/github\.com|^https?:|^www\./i.test(clean))throw fail('הודבק קישור במקום מפתח. המפתח מופיע ב־GitHub אחרי לחיצה על Generate token, ומתחיל ב־github_pat_.',400);
+  if(!key)throw fail('זה לא מפתח של GitHub. המפתח מופיע אחרי לחיצה על Generate token, ומתחיל ב־github_pat_. ייתכן שהדפדפן מילא סיסמה שמורה.',400);
+  if(key.startsWith('github_pat_')&&key.length<80)throw fail('הודבק רק חלק מהמפתח. ב־GitHub לוחצים על סמל ההעתקה שליד המפתח ומדביקים שוב.',400);
+  return key;
+}
 // What one change does to the stored record: the answer for the sync engine, and the row to store (if any).
 function resolveOperation(current,op,now) {
   const answer=(accepted,record)=>({result:{id:op.id,accepted,record:record?copy(record):null},row:null});
@@ -49416,9 +49426,8 @@ function createGithubCloud({storageKey,store=globalThis.localStorage,request=(..
   cloud.flush=()=>{force=true;};
   cloud.info=()=>access?{repo:access.repo}:null;
   cloud.connect=async(where,token)=>{
-    const target=parseRepository(where),key=String(token||'').trim();
+    const target=parseRepository(where),key=readKey(token);
     if(!target)throw fail('יש לכתוב את המאגר בצורה שם־משתמש/שם־מאגר.',400);
-    if(!/^[A-Za-z0-9_]{20,255}$/.test(key))throw fail('מפתח הגישה אינו שלם. יש להעתיק אותו כולו מ־GitHub.',400);
     const run=queue.then(async()=>{
       const before=access;reset();access={repo:target,token:key};
       try{await open();await load();store.setItem(storageKey,JSON.stringify(access));}
@@ -49430,7 +49439,7 @@ function createGithubCloud({storageKey,store=globalThis.localStorage,request=(..
   return cloud;
 }
 
-return {parseRepository,resolveOperation,addVersion,createGithubCloud};
+return {parseRepository,readKey,resolveOperation,addVersion,createGithubCloud};
 })();
 __academyModules["storage.mjs"]=(()=>{
 const {VERSION,flatten,inflate,changesBetween,equal}=__academyModules["state-core.mjs"];
@@ -49893,8 +49902,8 @@ function createLearningUI(ctx) {
     const s=ctx.storage.status,owner=/^([a-z0-9-]+)\.github\.io$/i.exec(location.hostname)?.[1]||'';
     const create='https://github.com/settings/personal-access-tokens/new?name='+encodeURIComponent('Photography Academy')+'&description='+encodeURIComponent('Saves learning progress to one private repository')+(owner?'&target_name='+encodeURIComponent(owner):'')+'&expires_in=366&contents=write';
     return '<article class="settings-card cloud-settings" style="grid-column:1/-1"><div class="section-heading"><h2>שמירה אונליין</h2><span class="sync-status">'+esc(cloudLabel())+'</span></div><p>מחברים כל מכשיר פעם אחת למאגר הפרטי שלך ב־GitHub, וההתקדמות וההערות מסתנכרנות ביניהם. עד אז הכול נשמר בדפדפן הזה.</p>'+
-      '<ol class="connect-steps"><li><a href="'+esc(create)+'" target="_blank" rel="noopener noreferrer">יצירת מפתח גישה ב־GitHub</a>. תחת <bdi dir="ltr">Repository access</bdi> בוחרים <bdi dir="ltr">Only select repositories</bdi> ואת מאגר הנתונים בלבד.</li><li>מעתיקים את המפתח ומדביקים כאן.</li></ol>'+
-      '<form data-github-connect><div class="field"><label for="github-repo">מאגר הנתונים הפרטי</label><input id="github-repo" class="input" dir="ltr" autocomplete="off" spellcheck="false" value="'+esc(owner?owner+'/photography-academy-data':'')+'" placeholder="user/photography-academy-data"></div><div class="field"><label for="github-key">מפתח גישה</label><input id="github-key" class="input" type="password" dir="ltr" autocomplete="off" spellcheck="false" placeholder="github_pat_…"></div>'+
+      '<ol class="connect-steps"><li><a href="'+esc(create)+'" target="_blank" rel="noopener noreferrer">יצירת מפתח גישה ב־GitHub</a>. תחת <bdi dir="ltr">Repository access</bdi> בוחרים <bdi dir="ltr">Only select repositories</bdi> ואת מאגר הנתונים בלבד.</li><li>לוחצים <bdi dir="ltr">Generate token</bdi>, מעתיקים בסמל ההעתקה את המפתח שמתחיל ב־<bdi dir="ltr">github_pat_</bdi>, ומדביקים כאן. GitHub מציג אותו פעם אחת בלבד.</li></ol>'+
+      '<form data-github-connect><div class="field"><label for="github-repo">מאגר הנתונים הפרטי</label><input id="github-repo" class="input" dir="ltr" autocomplete="off" spellcheck="false" value="'+esc(owner?owner+'/photography-academy-data':'')+'" placeholder="user/photography-academy-data"></div><div class="field"><label for="github-key">מפתח גישה</label><input id="github-key" class="input" type="password" dir="ltr" autocomplete="new-password" data-1p-ignore data-lpignore="true" spellcheck="false" placeholder="github_pat_…"></div>'+
       '<p class="save-error" role="alert" data-github-error hidden></p><div class="settings-actions"><button class="button primary" type="submit">חיבור ושמירה אונליין</button>'+button('backup','צור גיבוי מקומי')+button('list-backups','גיבויים וגרסאות')+(conflicts?'<a class="button" href="#/conflicts">בדיקת '+conflicts+' התנגשויות</a>':'')+'</div></form>'+
       '<p class="small muted">המפתח נשמר בדפדפן הזה בלבד ופותח רק את מאגר הנתונים. אין להתחבר ממחשב ציבורי. אפשר לבטל אותו ב־GitHub בכל רגע.</p><div id="cloud-backup-list">'+backupList()+'</div></article>';
   }
