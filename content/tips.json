@@ -1,0 +1,1447 @@
+{
+  "sources": [
+    {
+      "name": "Sony Help Guide",
+      "specialty": "הוראות רשמיות לדגם ILCE-7M5 ול־SEL70200GM2",
+      "contribution": "אימות תפריטים, הקלטת קבצים, פוקוס ובקרי עדשה",
+      "why": "מקור ראשוני לדגם המדויק",
+      "sourceUrl": "https://helpguide.sony.net/ilc/2540/v1/en/"
+    },
+    {
+      "name": "Magic Wedding Photographer",
+      "specialty": "צילום אנשים ואירועים ב־Sony",
+      "contribution": "פוקוס ומדיה ב־A7 V",
+      "why": "הדגמות דגם ושימוש באנשים בתנועה",
+      "sourceUrl": "https://www.youtube.com/watch?v=r2gf72quCng"
+    },
+    {
+      "name": "Stefan Malloch",
+      "specialty": "תפעול מצלמות Sony",
+      "contribution": "כפתורים ותפריט Fn",
+      "why": "הסבר ממוקד ל־A7 V לצילום סטילס",
+      "sourceUrl": "https://www.youtube.com/watch?v=fsTPyM6t7BQ"
+    },
+    {
+      "name": "Jeremy Smith",
+      "specialty": "תפעול דגמי Sony",
+      "contribution": "שימוש ושמירה של Memory Recall",
+      "why": "הבחנה מפורשת בין דגמים ובנקים",
+      "sourceUrl": "https://www.youtube.com/watch?v=ezFzbUv40cM"
+    },
+    {
+      "name": "Pye Jirsa / Adorama",
+      "specialty": "פורטרטים וטכניקת צילום",
+      "contribution": "24–70 ו־70–200 בשטח",
+      "why": "ניתוח החלטות באותה סצנה ללא ריבוי ציוד",
+      "sourceUrl": "https://www.slrlounge.com/the-one-lens-challenge-24-70mm-edition/"
+    },
+    {
+      "name": "Tim Grey",
+      "specialty": "הוראה טכנית לצלמים",
+      "contribution": "פרספקטיבה ואורך מוקד",
+      "why": "הדגמה תמציתית המבודדת משתנים",
+      "sourceUrl": "https://www.youtube.com/watch?v=wFqukptuwmg"
+    },
+    {
+      "name": "B&H Photo Video",
+      "specialty": "הוראה מקצועית וצלמים אורחים",
+      "contribution": "Monaris בהשתקפויות ו־Hugh Brownstone בשחור־לבן",
+      "why": "טיפים קצרים המבוססים על עבודת צלמים פעילים",
+      "sourceUrl": "https://www.youtube.com/watch?v=BS4A6GOKfbI"
+    },
+    {
+      "name": "Jamie Windsor",
+      "specialty": "שפה צילומית ועיבוד תמונה",
+      "contribution": "בחירות צבע",
+      "why": "דוגמאות חזותיות ולא רק נוסחת צבע",
+      "sourceUrl": "https://www.youtube.com/watch?v=6-4KRPoErBI"
+    },
+    {
+      "name": "Julieanne Kost",
+      "specialty": "Adobe Lightroom Classic ו־Photoshop",
+      "contribution": "מיון, אוספים, צבע, העברה וייצוא",
+      "why": "הדרכה ממקור ראשון של מדריכת Adobe",
+      "sourceUrl": "https://jkost.com/blog/lightroom-training-videos"
+    },
+    {
+      "name": "Gavin Hoey / Adorama",
+      "specialty": "טכניקות צילום מעשיות",
+      "contribution": "פאנינג",
+      "why": "הדגמת רחוב ברורה עם תנועה אמיתית",
+      "sourceUrl": "https://www.youtube.com/watch?v=GZdLudjkJSY"
+    },
+    {
+      "name": "David Bergman / Adorama",
+      "specialty": "זרימת עבודה מקצועית",
+      "contribution": "גיבוי 3–2–1",
+      "why": "עיקרון קצר הניתן ליישום ללא מותג אחסון מסוים",
+      "sourceUrl": "https://www.youtube.com/watch?v=DXk8r16FXgo"
+    },
+    {
+      "name": "Joe Edelman",
+      "specialty": "הוראה לצילום סטילס",
+      "contribution": "טכניקת שימוש בחצובה",
+      "why": "מפריד בין רכישה לבין שימוש נכון",
+      "sourceUrl": "https://www.youtube.com/watch?v=2eCB3tYXxA0"
+    },
+    {
+      "name": "Dan Fox",
+      "specialty": "חשיפה ותפעול Sony",
+      "contribution": "Zebra לצלמי RAW",
+      "why": "הסבר על שימושי הכלי ומגבלותיו",
+      "sourceUrl": "https://www.youtube.com/watch?v=nigy3Abbd38"
+    },
+    {
+      "name": "Dunna Did It",
+      "specialty": "הדגמות ציוד Sony",
+      "contribution": "הכרת בקרי GM II",
+      "why": "פרק תפעולי ממוקד בדגם העדשה הקיים",
+      "sourceUrl": "https://www.youtube.com/watch?v=yh3sKZ3GON4"
+    }
+  ],
+  "gearReferences": [
+    {
+      "item": "Sony A7 V / ILCE-7M5",
+      "url": "https://www.sony.co.il/electronics/interchangeable-lens-cameras/ilce-7m5/specifications",
+      "verified": true,
+      "notes": "הדגם והעקרונות אומתו בדף המפרט ובמדריך Sony הרשמי. תפריטי סטילס בלבד בשיעורי המצלמה."
+    },
+    {
+      "item": "Sony FE 70–200mm F2.8 GM OSS II / SEL70200GM2",
+      "url": "https://www.sony.co.uk/store/product/sel70200gm2.syx/FE-70-200mm-F2-8-GM-OSS-II",
+      "verified": true,
+      "notes": "אומתו OSS MODE 2/3, Full-time DMF ובקרי העדשה. אין הנחה לגבי גרסת קושחה מותקנת."
+    },
+    {
+      "item": "Sigma 24–70mm f/2.8",
+      "url": "https://www.sigma-global.com/en/support/manual/",
+      "verified": false,
+      "notes": "קיימות גרסאות DG DN ו־DG DN II. דור העדשה של המשתמש לא זוהה, ולכן ההדרכות הן אופטיות ולא הוראות לבקרים של דור משוער."
+    },
+    {
+      "item": "Lexar V60 / V90",
+      "url": "https://americas.lexar.com/faqs/what-is-the-v30-v60-v90-video-speed-class/",
+      "verified": true,
+      "notes": "אומתה משמעות דרגת Video Speed Class בלבד. דגם הכרטיס המדויק לא זוהה ולא הוסקו ממנו מהירויות מרביות."
+    },
+    {
+      "item": "Manfrotto Befree",
+      "url": "https://www.manfrotto.com/global-en/camera-video-supports/tripods-monopods/",
+      "verified": false,
+      "notes": "ידועה הסדרה בלבד. לא יוחסו לדגם המשתמש גובה, עומס או ראש משוערים."
+    },
+    {
+      "item": "DJI Osmo Pocket 4 Pro",
+      "url": "https://repair.dji.com/help/content?customId=01700007264&documentType=&lang=en&paperDocType=ARTICLE&re=US&spaceId=17",
+      "verified": false,
+      "notes": "בדף DJI הרשמי נמצא השם Osmo Pocket 4P. לא אומתה זהות בין השם שמסר המשתמש לשם הרשמי ולכן לא נוסף שיעור ייעודי לפי שם משוער."
+    },
+    {
+      "item": "DJI RS 5 / Avata 360",
+      "url": "https://www.dji.com/euro-compliance",
+      "verified": true,
+      "notes": "הדגמים מופיעים במקורות DJI. לא נבחרו להם שיעורים במסלול הסטילס הקצר; תכני הווידאו הקיימים נשמרים במסלולם."
+    }
+  ],
+  "modules": [
+    {
+      "key": "tips-sony",
+      "title": "Sony A7 V: שליטה מהירה בשטח",
+      "goal": "לקצר את הדרך מהחלטה צילומית להפעלת פוקוס, חשיפה והקלטת קבצים, בעזרת תכונות מאומתות של ILCE-7M5.",
+      "level": "בינוני",
+      "exercise": {
+        "title": "שני מצבי עבודה קבועים",
+        "goal": "לעבור בין אדם עומד לאדם בתנועה בלי לחפש הגדרות.",
+        "steps": [
+          "צלם חבר בהסכמה בעמידה ואחר כך בהליכה, מאותו מקום בטוח.",
+          "שמור שתי קבוצות הגדרות דרך Shooting Settings Memory בהתאם למדריך הדגם.",
+          "קרא לכל קבוצה מחדש ובדוק בפועל מה נשמר ומה נשאר גלובלי. אין לבצע איפוס מצלמה."
+        ],
+        "equipment": [
+          "Sony A7 V",
+          "אחת מהעדשות הקיימות"
+        ],
+        "deliverable": "שני צמדי תמונות ורשימת ההבדלים בין המצבים.",
+        "criteria": [
+          "האם מהירות התריס משרתת את התנועה?",
+          "האם הפוקוס נשאר על האדם שבחרת?",
+          "האם המעבר בין המצבים ברור ומהיר?"
+        ]
+      }
+    },
+    {
+      "key": "tips-lenses",
+      "title": "שתי עדשות, החלטות שונות",
+      "goal": "לנצל את טווחי 24–70 ו־70–200 ליחס מכוון בין אדם לסביבה, ולשלוט בבקרי עדשת GM II.",
+      "level": "בינוני",
+      "exercise": {
+        "title": "אותו אדם בשלושה יחסי מרחב",
+        "goal": "להפריד בין שינוי אורך מוקד לבין שינוי נקודת מבט.",
+        "steps": [
+          "צלם אדם בהסכמה ב־24, 70 ו־200 מ״מ מאותה נקודה.",
+          "חזור על הסדרה תוך שינוי מרחק כדי לשמור את האדם באותו גודל בפריים.",
+          "השווה את גודל הרקע ביחס לאדם ואת המידע הסביבתי שנשאר."
+        ],
+        "equipment": [
+          "Sony A7 V",
+          "Sigma 24–70mm f/2.8",
+          "Sony FE 70–200mm f/2.8 GM OSS II"
+        ],
+        "deliverable": "שתי סדרות בנות שלוש תמונות.",
+        "criteria": [
+          "האם נקודת הצילום או רק החיתוך השתנו?",
+          "איזה צילום מוסיף הקשר ואיזה מבודד אותו?",
+          "האם בחרת במרחק שמאפשר קשר נוח עם המצולם?"
+        ]
+      }
+    },
+    {
+      "key": "tips-creative",
+      "title": "טכניקות קצרות להרחבת השפה",
+      "goal": "להשתמש בתנועה, השתקפות, טון וצבע מתוך כוונה, ולא כאפקט שמחליף תוכן.",
+      "level": "בינוני",
+      "exercise": {
+        "title": "אותו נושא בשלוש דרכי ראייה",
+        "goal": "לבדוק מה משתנה במשמעות כאשר משנים אמצעי חזותי.",
+        "steps": [
+          "בחר מקום נגיש ומותר לצילום בשכונה.",
+          "צור תמונה המבוססת על תנועה, תמונת השתקפות ותמונה המבוססת על צבע או טון.",
+          "בחר את התמונה שבה האמצעי החזותי מוסיף מידע ברור על הנושא. אל תצלם מתוך כביש פעיל."
+        ],
+        "equipment": [
+          "Sony A7 V",
+          "אחת מהעדשות הקיימות"
+        ],
+        "deliverable": "שלוש תמונות ומשפט נימוק לכל אחת.",
+        "criteria": [
+          "האם האפקט מחזק את הנושא?",
+          "האם אפשר לקרוא את מוקד התמונה?",
+          "האם ההשתקפות או הטשטוש יוצרים פרט מטעה בהקשר תיעודי?"
+        ]
+      }
+    },
+    {
+      "key": "tips-adobe",
+      "title": "Lightroom Classic ו־Photoshop: זרימה יעילה",
+      "goal": "לבנות שיטת מיון, אוספים, פיתוח וייצוא שאינה פוגעת במקור ונוחה לעבודה על Mac.",
+      "level": "בינוני",
+      "exercise": {
+        "title": "מיון וייצוא ללא שכפול המקור",
+        "goal": "לבצע מחזור עבודה קצר ומובן על סט תמונות שכבר קיים.",
+        "steps": [
+          "עבוד על קבצים שכבר גובו. סמן בחירה בדגלים ודירוגים.",
+          "צור Collection בלי להעביר את המקור בכונן.",
+          "צור גרסת פיתוח מתונה, והפק עותק לרשת ועותק לפי דרישות בית דפוס אם ישנן."
+        ],
+        "equipment": [
+          "MacBook Pro",
+          "Adobe Lightroom Classic",
+          "Adobe Photoshop רק לשיעור המעבר בין התוכנות",
+          "קבצי צילום קיימים"
+        ],
+        "deliverable": "Collection של שש תמונות ושני קובצי ייצוא לדוגמה.",
+        "criteria": [
+          "האם ניתן לאתר כל מקור?",
+          "האם הצבע נשאר עקבי?",
+          "האם שם הקובץ ומאפייני הייצוא מספרים לאיזה שימוש הוא מיועד?"
+        ]
+      }
+    },
+    {
+      "key": "tips-field",
+      "title": "יציבות, ארגון וגיבוי בשטח",
+      "goal": "לצמצם טעויות תפעול ולאפשר שחזור תמונות, באמצעות הציוד שכבר קיים.",
+      "level": "בינוני",
+      "exercise": {
+        "title": "בדיקת יציבות ושחזור קטן",
+        "goal": "לוודא שהצילום חד ושהגיבוי ניתן לקריאה.",
+        "steps": [
+          "צלם סצנה דוממת עם חצובה ובדוק חדות לפני שמאריכים חשיפה.",
+          "בחר תיקיית בדיקה קטנה שכבר מגובה. צור לה עותק נוסף ביעד נפרד זמין.",
+          "שחזר עותק לתיקייה חדשה ופתח שני קובצי RAW. אין למחוק או לפרמט את המקורות כחלק מהתרגיל."
+        ],
+        "equipment": [
+          "Sony A7 V",
+          "Manfrotto Befree הקיימת",
+          "מחשב ויעדי גיבוי שכבר זמינים"
+        ],
+        "deliverable": "זוג תמונות ובדיקת שחזור מתועדת בהערה.",
+        "criteria": [
+          "האם התמיכה והראש ננעלו היטב?",
+          "האם השחזור נפתח ונראה תקין?",
+          "האם הבחנת בין גיבוי הקטלוג לגיבוי התמונות?"
+        ]
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "moduleKey": "tips-sony",
+      "title": "פוקוס על האדם הנכון: AF-C, אזורים וזיהוי עיניים",
+      "level": "בינוני",
+      "topic": "Sony A7 V Autofocus",
+      "objective": "לבחור במודע מי נשאר בפוקוס כאשר כמה אנשים מופיעים בפריים.",
+      "learning": [
+        "הסרטון מדגים את A7 V עצמה, כולל בחירה בין Wide, Zone, Spot ו־Tracking. בחירת אזור תחילת המעקב אינה זהה לבחירת סוג הנושא.",
+        "בצילום רחוב ואנשים בתנועה, AF-C עם אזור תחילה נשלט עשוי להיות נקודת מוצא. זיהוי עיניים מסייע אך אינו מחליף בחירה באדם המספר את הסיפור.",
+        "כאשר שני אנשים נמצאים בעומקים שונים, מיקוד אינו יכול לבדו להפוך את שניהם לחדים. יש לשקול צמצם, מרחק ויחס בין האנשים.",
+        "דוגמאות זוגות וחתונות משמשות כאן ללימוד אנשים בתנועה. ההמלצות של היוצר הן שיטת עבודה, ולא הגדרה מיטבית לכל סצנה."
+      ],
+      "importance": "בחירה שגויה בפנים ברקע עלולה לפגוע ברגע אנושי שאי אפשר לחזור עליו.",
+      "concepts": [
+        {
+          "term": "AF-C",
+          "definition": "מיקוד רציף המתעדכן בזמן מעקב."
+        },
+        {
+          "term": "Tracking Area",
+          "definition": "אזור שממנו מתחיל מעקב המצלמה אחר הנושא."
+        },
+        {
+          "term": "Depth of Field",
+          "definition": "תחום חדות שימושי; אינו גדל מעצם הפעלת זיהוי עיניים."
+        }
+      ],
+      "summary": [
+        "בחר תחילה את האדם ואת אזור המעקב.",
+        "בדוק את העין בפועל, לא רק את מסגרת הזיהוי.",
+        "צמצם ומרחק נשארים חשובים כשיש כמה אנשים."
+      ],
+      "next": "המשך: כפתורי C ותפריט Fn לפי תדירות השימוש.",
+      "video": {
+        "id": "r2gf72quCng",
+        "title": "Best SONY Autofocus Settings for Wedding Photography. Sony A7V Guide for Beginners",
+        "channel": "Magic Wedding Photographer",
+        "url": "https://www.youtube.com/watch?v=r2gf72quCng",
+        "durationSeconds": 1260,
+        "publishedAt": "2026-05-14T07:51:20-07:00",
+        "language": "אנגלית",
+        "description": "מדריך לאזורי המיקוד, תפריטי AF, זיהוי נושא וצילום זוגות ב־Sony A7 V.",
+        "why": "הדגמה ממוקדת בדגם המדויק ובאנשים אמיתיים, עם הסבר על מגבלות הבחירה.",
+        "sourceUrl": "https://www.youtube.com/watch?v=r2gf72quCng",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": [
+        {
+          "title": "Sony A7 V: Focus Area",
+          "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/0405C_autofocus_area.html"
+        }
+      ]
+    },
+    {
+      "moduleKey": "tips-sony",
+      "title": "כפתורי C ותפריט Fn לפי תדירות השימוש",
+      "level": "בינוני",
+      "topic": "Custom Buttons / Fn Menu",
+      "objective": "להגיע לפעולות חוזרות בלי להיכנס שוב ושוב לעץ התפריטים.",
+      "learning": [
+        "בחר אילו החלטות משתנות במהלך צילום, למשל Focus Area, זיהוי נושא ו־ISO Auto Min. SS. הכפתורים אינם רשימת כל היכולות של המצלמה.",
+        "בסרטון מוצג מיפוי ייעודי לסטילס ב־A7 V. מיפוי סטילס, וידאו וצפייה יכול להיות שונה; בדוק את מצב החוגה לפני שינוי.",
+        "כפתור שמתאים ליד אחת או לעבודה בעדשה ארוכה עשוי להיות שונה מכפתור נוח במצלמה קטנה. חשיבות המיקום גדולה ממספר קיצורי הדרך.",
+        "שמור גישה להחזרה מהירה של הגדרה ששונתה. תפריט Fn קטן ועקבי מקטין טעויות בשטח."
+      ],
+      "importance": "פחות חיפוש בתפריט משאיר יותר קשב להתרחשות ולתקשורת עם המצולם.",
+      "concepts": [
+        {
+          "term": "Custom Key",
+          "definition": "שיוך פעולה לכפתור במצב צילום מסוים."
+        },
+        {
+          "term": "Fn Menu",
+          "definition": "גישה מהירה לקבוצת פונקציות נבחרת."
+        },
+        {
+          "term": "My Menu",
+          "definition": "ריכוז פריטים מעץ התפריט לגישה קבועה."
+        }
+      ],
+      "summary": [
+        "מפה לפי תדירות ולא לפי כמות.",
+        "בדוק שהשינוי חל על מצב סטילס.",
+        "השאר את המיפוי פשוט ויציב."
+      ],
+      "next": "המשך: מצבי זיכרון: מעבר מרחוב לתנועה.",
+      "video": {
+        "id": "fsTPyM6t7BQ",
+        "title": "Sony A7V Custom button & Function Menu Setup (Photography)",
+        "channel": "Stefan Malloch",
+        "url": "https://www.youtube.com/watch?v=fsTPyM6t7BQ",
+        "durationSeconds": 601,
+        "publishedAt": "2026-01-02T03:30:45-08:00",
+        "language": "אנגלית",
+        "description": "הקצאת כפתורים ובניית תפריט Function לצילום סטילס.",
+        "why": "מדריך קצר יחסית שמדגים את הדגם המדויק, ולא תפריט של דור קודם.",
+        "sourceUrl": "https://www.youtube.com/watch?v=fsTPyM6t7BQ",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": [
+        {
+          "title": "Sony: Custom Key/Dial Set.",
+          "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/0413M_custom_key.html"
+        }
+      ]
+    },
+    {
+      "moduleKey": "tips-sony",
+      "title": "מצבי זיכרון: מעבר מרחוב לתנועה",
+      "level": "בינוני",
+      "topic": "Memory Recall",
+      "objective": "להכין שתי קבוצות צילום ולהחזיר אותן באופן צפוי.",
+      "learning": [
+        "החלק הנבחר מסביר כיצד היוצר משתמש בזיכרונות וכיצד שומרים ובוחרים בנקים במצלמות שלפני A7R VI, ובהן A7 V.",
+        "הפרד בין החלטה יצירתית מתמשכת ובין מצב זמני: לדוגמה חשיפה המתאימה לאדם עומד לעומת תריס מהיר לאדם בתנועה.",
+        "לא כל פריט במצלמה נשמר באותו אופן. לאחר קריאה לזיכרון בדוק במסך את החשיפה, הפוקוס והצילום הרציף.",
+        "ההמשך מ־8:28 עוסק ב־A7R VI ובמבנה זיכרון שונה. הוא אינו משויך כאן כאילו זו יכולת A7 V."
+      ],
+      "importance": "שיטת זיכרון צפויה מונעת הישארות בהגדרה שנבחרה לסצנה קודמת.",
+      "concepts": [
+        {
+          "term": "Memory Recall",
+          "definition": "קריאה לקבוצת הגדרות צילום שנרשמה מראש."
+        },
+        {
+          "term": "Shooting Settings Memory",
+          "definition": "שמירת קבוצה לפני קריאתה מחדש."
+        },
+        {
+          "term": "Recall Bank",
+          "definition": "מיקום שבו נשמרת קבוצת הגדרות; יש להבחין בין זיכרון גוף וכרטיס."
+        }
+      ],
+      "summary": [
+        "הגדר בנקים לפי מצבי שימוש שונים.",
+        "בדוק בפועל מה הוחזר.",
+        "פרק A7R VI אינו הוראה לדגם שלך."
+      ],
+      "next": "המשך: היסטוגרמה ו־Zebra: אזהרה שימושית, לא מד אור מוחלט.",
+      "video": {
+        "id": "ezFzbUv40cM",
+        "title": "Sony Memory Recall Setup Tutorial (2026) | A7RVI, A7RV, A7V, A7IV",
+        "channel": "Jeremy Smith",
+        "url": "https://www.youtube.com/watch?v=ezFzbUv40cM",
+        "durationSeconds": 948,
+        "publishedAt": "2026-06-23T17:52:15-07:00",
+        "language": "אנגלית",
+        "description": "מדריך זיכרונות עדכני למספר דגמי Sony, עם הבחנה מפורשת ביניהם.",
+        "why": "מסביר את ההיגיון שמאחורי הזיכרונות; נבחר רק החלק המתאים ל־A7 V.",
+        "sourceUrl": "https://www.youtube.com/watch?v=ezFzbUv40cM",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        },
+        "segments": [
+          {
+            "start": 236,
+            "end": 508,
+            "label": "היגיון השימוש, שמירה ובחירה במצלמות ובהן A7 V"
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Sony: Customization features of A7 V",
+          "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/0413_about_customize.html"
+        }
+      ]
+    },
+    {
+      "moduleKey": "tips-sony",
+      "title": "היסטוגרמה ו־Zebra: אזהרה שימושית, לא מד אור מוחלט",
+      "level": "בינוני",
+      "topic": "Exposure / Highlights",
+      "objective": "לזהות סיכון לאובדן בהירים ולפרש את תצוגת המצלמה בזהירות.",
+      "learning": [
+        "Zebra מציינת טווחי בהירות לפי הסף שבחרת; היא אינה משנה את החשיפה. ההיסטוגרמה משלימה אותה במבט על התפלגות התמונה.",
+        "הסרטון עוסק בסטילס וגם בווידאו, וכולל חלק ממוקד לצלמי RAW במצלמות Sony. השתמש בו להבנת הכלי, ולא כהעתקה של ערך אחד לכל פרופיל.",
+        "תצוגת הבהירות וההיסטוגרמה במצלמה מושפעת מהתמונה המעובדת לתצוגה. קובץ RAW עשוי להחזיק טווח שונה; יש לבחון את התוצאה בתוכנת Adobe.",
+        "החלט אילו בהירים חייבים לשמור מידע, למשל פנים או בד לבן. נקודת אור ספקולרית זעירה אינה זהה לאזור בעל מידע סיפורי."
+      ],
+      "importance": "חשיפה שנשענת רק על בהירות המסך עלולה להשתנות עם אור הסביבה ועם הגדרת התצוגה.",
+      "concepts": [
+        {
+          "term": "Zebra",
+          "definition": "דפוס אזהרה המציג אזורי בהירות לפי סף נבחר."
+        },
+        {
+          "term": "Histogram",
+          "definition": "התפלגות גווני הבהירות בתצוגת התמונה."
+        },
+        {
+          "term": "Clipping",
+          "definition": "אובדן פירוט עקב חריגה מהטווח הניתן לרישום."
+        }
+      ],
+      "summary": [
+        "פרש את ה־Zebra ביחס לסף ולמצב הצילום.",
+        "הגדר מהו פרט חיוני בבהירים.",
+        "בדוק RAW ולא רק תצוגת JPEG."
+      ],
+      "next": "המשך: RAW, שני כרטיסים וה־Buffer של A7 V.",
+      "video": {
+        "id": "nigy3Abbd38",
+        "title": "How to nail exposure every time | A tool you shouldn't ignore",
+        "channel": "Dan Fox",
+        "url": "https://www.youtube.com/watch?v=nigy3Abbd38",
+        "durationSeconds": 877,
+        "publishedAt": "2021-09-02T08:00:32-07:00",
+        "language": "אנגלית",
+        "description": "עקרונות Zebra, ספי אזהרה והקשר לסטילס RAW; הממשק ותיק, העיקרון רלוונטי.",
+        "why": "משלב הסבר שימושי על חשיפה עם מגבלות הכלי עבור צלמי Sony RAW.",
+        "sourceUrl": "https://www.youtube.com/watch?v=nigy3Abbd38",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": [
+        {
+          "title": "Sony: What is Zebra Pattern?",
+          "url": "https://www.sony.com/electronics/support/articles/00077788"
+        }
+      ]
+    },
+    {
+      "moduleKey": "tips-sony",
+      "title": "RAW, שני כרטיסים וה־Buffer של A7 V",
+      "level": "בינוני",
+      "topic": "Memory Cards / Recording Media",
+      "objective": "להשתמש ב־V60 וב־V90 הקיימים מתוך הבנת תפקידם.",
+      "learning": [
+        "V60 ו־V90 מציינים דרגות מינימום כתיבה רציפה בתנאי התקן. הם אינם מבטיחים קצב צילום רציף נתון בכל מצב RAW.",
+        "הסרטון מדגים את שני חריצי A7 V ואת קצב פינוי ה־Buffer. בצילום כפול, הכרטיס האיטי יותר עשוי להגביל את קצב פינוי הנתונים.",
+        "במדריך Sony: Simult. Recording שומר בשני כרטיסים. Sort Recording יכול להפריד RAW ו־JPEG/HEIF בין החריצים; הפרדת פורמטים אינה שני עותקי RAW.",
+        "בדוק מצב RAW, יעד הקלטה ומדיה לפני יציאה. אין צורך לרכוש CFexpress רק מפני שהוא מהיר יותר על הנייר."
+      ],
+      "importance": "בחירה נכונה של מצב ההקלטה מונעת הפתעה שבה יש קובץ מהיר למסירה אך אין גיבוי של המקור.",
+      "concepts": [
+        {
+          "term": "Buffer",
+          "definition": "זיכרון זמני בין הצילום לכתיבה לכרטיס."
+        },
+        {
+          "term": "Simult. Recording",
+          "definition": "הקלטת תמונות בו־זמנית לשני הכרטיסים."
+        },
+        {
+          "term": "Sort Recording",
+          "definition": "חלוקת פורמטים בין החריצים; אינה שקולה לשכפול אותו קובץ."
+        }
+      ],
+      "summary": [
+        "קצב פינוי Buffer תלוי בכל שרשרת העבודה.",
+        "הפרדת RAW ו־JPEG שונה מגיבוי כפול.",
+        "V60/V90 קיימים עשויים להספיק לצילום שלך."
+      ],
+      "next": "המשך: 24–70 מ״מ: שינוי פריים בלי להחליף עדשה.",
+      "video": {
+        "id": "w-lap9ekqho",
+        "title": "CFexpress Type A vs SD Cards for Sony A7V",
+        "channel": "Magic Wedding Photographer",
+        "url": "https://www.youtube.com/watch?v=w-lap9ekqho",
+        "durationSeconds": 837,
+        "publishedAt": "2026-07-16T07:12:16-07:00",
+        "language": "אנגלית",
+        "description": "השוואת מדיה, צילום רציף והקלטת RAW לשני חריצים.",
+        "why": "בדיקות בתוך A7 V מדגימות מגבלה מעשית; הדיון משמש להבנת הכרטיסים הקיימים ולא לרכישה.",
+        "sourceUrl": "https://www.youtube.com/watch?v=w-lap9ekqho",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": [
+        {
+          "title": "Sony A7 V: Recording Media",
+          "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/201h_rec_media_still.html"
+        },
+        {
+          "title": "Sony A7 V: File Format",
+          "url": "https://helpguide.sony.net/ilc/2540/v1/en/contents/201h_file_format.html"
+        },
+        {
+          "title": "Lexar: Video Speed Class",
+          "url": "https://americas.lexar.com/faqs/what-is-the-v30-v60-v90-video-speed-class/"
+        }
+      ]
+    },
+    {
+      "moduleKey": "tips-lenses",
+      "title": "24–70 מ״מ: שינוי פריים בלי להחליף עדשה",
+      "level": "בינוני",
+      "topic": "Standard Zoom / Context",
+      "objective": "לשלב פורטרט רחב וקרוב עם פרטים מאותו מקום.",
+      "learning": [
+        "ב־24 מ״מ יש מקום למידע סביבתי, אך המרחק לנושא קובע כיצד יחסיו עם הרקע נראים.",
+        "ב־70 מ״מ אפשר לבחור חלק קטן מהסצנה; כדי ליצור הפרדה אין להסתפק ב־f/2.8, אלא להתחשב גם במרחק מהרקע.",
+        "ההדגמה מצולמת ב־Canon 24–70. עקרונות הפריים והמרחק ניתנים להעברה ל־Sigma שלך; אין כאן טענה לבקרים או למפרט של דור Sigma מסוים.",
+        "הסרטון כולל פורטרטים מבוימים וניקוי רקע. בפרויקט תיעודי, השתמש בהבנת המסגור; שינוי תוכן או הנחיית פעולה דורשים מסגור אתי אחר."
+      ],
+      "importance": "זום שימושי כשצריך להגיב מהר, בתנאי ששינוי אורך המוקד אינו מחליף בחירה בנקודת צילום.",
+      "concepts": [
+        {
+          "term": "Environmental Portrait",
+          "definition": "דיוקן שבו הסביבה מוסיפה מידע על האדם."
+        },
+        {
+          "term": "Working Distance",
+          "definition": "מרחק העבודה בין הצלם לנושא."
+        },
+        {
+          "term": "Background Separation",
+          "definition": "הבחנה בין הנושא לרקע באמצעות מרחק, טון, צבע וחדות."
+        }
+      ],
+      "summary": [
+        "בחר קודם מרחק ויחס לסביבה.",
+        "24 ו־70 מ״מ מספקים תפקידים שונים.",
+        "הדגמה מבוימת אינה תיעוד ספונטני."
+      ],
+      "next": "המשך: 70–200 מ״מ: לבחור פרט ולשלוט ברקע.",
+      "video": {
+        "id": "5UoS5Auh_h0",
+        "title": "Minimalist One Lens Challenge: 24-70mm Edition | Master Your Craft",
+        "channel": "Adorama",
+        "url": "https://www.youtube.com/watch?v=5UoS5Auh_h0",
+        "durationSeconds": 948,
+        "publishedAt": "2021-03-26T07:00:03-07:00",
+        "language": "אנגלית",
+        "description": "Pye Jirsa בונה פורטרטים באור קיים עם עדשת 24–70 אחת.",
+        "why": "מספר דוגמאות שטח מאותה עדשה מראות שינוי החלטות ללא ציוד נוסף.",
+        "sourceUrl": "https://www.youtube.com/watch?v=5UoS5Auh_h0",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": []
+    },
+    {
+      "moduleKey": "tips-lenses",
+      "title": "70–200 מ״מ: לבחור פרט ולשלוט ברקע",
+      "level": "בינוני",
+      "topic": "Telephoto Zoom / Portrait",
+      "objective": "להשתמש בטווח הארוך לבחירת יחסים בתוך סביבה עמוסה.",
+      "learning": [
+        "העדשה הארוכה מאפשרת לבחור אזור מצומצם ולתכנן את הרקע. שמור מספיק מרחק כדי לראות מה נחתך מהסיפור.",
+        "הדגמות מראות פורטרטים עם שכבה קדמית, אור אחורי וקווי הולכה. הטכניקה ניתנת להעברה ל־Sony 70–200 GM II.",
+        "מרחק רב יכול להקשות על קשר עם מצולם. בעבודה תיעודית הוא אינו תחליף ליצירת אמון או להסכמה כאשר נדרשת.",
+        "שנה מרחק וזווית כדי לשלוט ביחס לרקע; שינוי זום לבדו מאותה נקודה אינו משנה פרספקטיבה."
+      ],
+      "importance": "צילום נקי אינו בהכרח צילום בעל יותר מידע. הבנת מה שהעדשה משמיטה היא החלטה נרטיבית.",
+      "concepts": [
+        {
+          "term": "Telephoto",
+          "definition": "טווח אורך מוקד בעל זווית ראייה צרה ביחס לטווח רגיל."
+        },
+        {
+          "term": "Foreground Layer",
+          "definition": "פרט קדמי המשפיע על עומק ומסגור."
+        },
+        {
+          "term": "Subject–Background Distance",
+          "definition": "מרחק הנושא מהרקע, המשפיע על ההפרדה והטשטוש."
+        }
+      ],
+      "summary": [
+        "בחירת רקע חשובה כמו בחירת אדם.",
+        "בדוק מה הטווח הארוך משמיט.",
+        "שמור על קשר נוח עם המצולם."
+      ],
+      "next": "המשך: מיתוס הדחיסה: העדשה לעומת נקודת הצילום.",
+      "video": {
+        "id": "WABIV-PRca0",
+        "title": "One Lens Challenge: 70-200mm Edition | Master Your Craft",
+        "channel": "Adorama",
+        "url": "https://www.youtube.com/watch?v=WABIV-PRca0",
+        "durationSeconds": 725,
+        "publishedAt": "2021-04-30T07:00:11-07:00",
+        "language": "אנגלית",
+        "description": "הדגמת פורטרטים מבוימים בטווח 70–200; זו דוגמת טכניקה, לא הנחיית Sony לדגם.",
+        "why": "מציג כמה שימושים קונקרטיים ל־70–200 בתנאי שטח, עם גוף ועדשה אחת.",
+        "sourceUrl": "https://www.youtube.com/watch?v=WABIV-PRca0",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": []
+    },
+    {
+      "moduleKey": "tips-lenses",
+      "title": "מיתוס הדחיסה: העדשה לעומת נקודת הצילום",
+      "level": "בינוני",
+      "topic": "Perspective / Focal Length",
+      "objective": "להסביר במדויק למה הרקע נראה גדול יותר כשהצלם מתרחק.",
+      "learning": [
+        "פרספקטיבה נקבעת על ידי נקודת המבט ביחס למרכיבי הסצנה. אורך המוקד משנה את זווית הראייה מאותה נקודה.",
+        "כששומרים את האדם בגודל דומה עם עדשה ארוכה, לרוב מתרחקים. שינוי המרחק הוא שמשנה את יחס הגדלים בין אדם לרקע.",
+        "הדגמה קצרה מבודדת את המשתנים; אפשר להשוות אותה ישירות לטווחי 24–70 ו־70–200 שלך."
+      ],
+      "importance": "הבחנה בין מרחק לאורך מוקד עוזרת לתכנן מראש יחסי אדם, מבנה ורקע בלי ניסוי אקראי.",
+      "concepts": [
+        {
+          "term": "Perspective",
+          "definition": "יחסי גודל ומרחב מנקודת מבט מסוימת."
+        },
+        {
+          "term": "Field of View",
+          "definition": "היקף הסצנה שנכנס לתמונה."
+        },
+        {
+          "term": "Compression",
+          "definition": "מראה של קירוב מרחבי הנובע מהיחסים הגאומטריים ומנקודת הצילום."
+        }
+      ],
+      "summary": [
+        "מרחק משנה פרספקטיבה.",
+        "אורך מוקד משנה את היקף הפריים.",
+        "השווה תמונות עם משתנה אחד בכל פעם."
+      ],
+      "next": "המשך: המתגים של Sony 70–200 GM II בשימוש יומיומי.",
+      "video": {
+        "id": "wFqukptuwmg",
+        "title": "Focal Length Compression Myth - Tim Grey TV Episode 21",
+        "channel": "Tim Grey TV",
+        "url": "https://www.youtube.com/watch?v=wFqukptuwmg",
+        "durationSeconds": 171,
+        "publishedAt": "2016-06-02T09:40:01-07:00",
+        "language": "אנגלית",
+        "description": "Tim Grey מדגים שינוי נקודת צילום לעומת שינוי אורך מוקד.",
+        "why": "הדגמה קצרה שמתקנת ניסוח נפוץ ומטעה על עדשות ארוכות.",
+        "sourceUrl": "https://www.youtube.com/watch?v=wFqukptuwmg",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": []
+    },
+    {
+      "moduleKey": "tips-lenses",
+      "title": "המתגים של Sony 70–200 GM II בשימוש יומיומי",
+      "level": "בינוני",
+      "topic": "SEL70200GM2 Controls",
+      "objective": "להבין מה עושים OSS, מגביל המרחק ו־Full-time DMF.",
+      "learning": [
+        "הקטע הנבחר מציג בקרים ומתגים של GM II המדויקת: מיקוד, טווח מיקוד, טבעת צמצם וייצוב.",
+        "לפי Sony, MODE 2 מיועד לפאנינג ו־MODE 3 מדגיש יציבות מסגור של תנועה לא צפויה. ייצוב אינו מקפיא תנועת נושא.",
+        "Full-time DMF מאפשר תיקון ידני בטבעת המיקוד כשהוא מופעל. מגביל טווח המיקוד מתאים רק כשכל הנושאים נמצאים בטווח שהוגדר.",
+        "סוג טבעת הצמצם והנעילה רלוונטיים לעדשת Sony הזאת. אין להחיל את אותן הוראות על Sigma בלי זיהוי הדור."
+      ],
+      "importance": "מתג שנותר במצב לא מתאים עשוי להיראות כמו כשל בפוקוס או בחשיפה.",
+      "concepts": [
+        {
+          "term": "OSS",
+          "definition": "ייצוב אופטי בעדשה נגד רעידת המצלמה."
+        },
+        {
+          "term": "Full-time DMF",
+          "definition": "אפשרות תיקון ידני באמצעות טבעת המיקוד גם תוך עבודה עם AF."
+        },
+        {
+          "term": "Focus Limiter",
+          "definition": "הגבלת טווח המרחקים שבהם מערכת AF מחפשת."
+        }
+      ],
+      "summary": [
+        "בחר מצב OSS לפי אופי התנועה.",
+        "הגבלת טווח לא מתאימה עלולה למנוע פוקוס קרוב.",
+        "בדוק נעילת צמצם לפני צילום."
+      ],
+      "next": "המשך: פאנינג: תנועה חדה יחסית על רקע נמרח.",
+      "video": {
+        "id": "yh3sKZ3GON4",
+        "title": "Is It Worth The Money? The NEW Sony 70-200 f/2.8 GM ii Tries To Blow Our Minds!",
+        "channel": "Dunna Did It",
+        "url": "https://www.youtube.com/watch?v=yh3sKZ3GON4",
+        "durationSeconds": 784,
+        "publishedAt": "2022-05-17T06:16:28-07:00",
+        "language": "אנגלית",
+        "description": "בקרים ותכונות של Sony FE 70–200mm f/2.8 GM OSS II.",
+        "why": "הסקירה כוללת פרק בקרים ברור של העדשה הקיימת; נבחר החלק הטכני בלבד.",
+        "sourceUrl": "https://www.youtube.com/watch?v=yh3sKZ3GON4",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        },
+        "segments": [
+          {
+            "start": 230,
+            "end": 460,
+            "label": "Buttons, Dials, Features & Feel"
+          }
+        ]
+      },
+      "references": [
+        {
+          "title": "Sony FE 70–200mm GM OSS II: features",
+          "url": "https://www.sony.co.uk/store/product/sel70200gm2.syx/FE-70-200mm-F2-8-GM-OSS-II"
+        }
+      ]
+    },
+    {
+      "moduleKey": "tips-creative",
+      "title": "פאנינג: תנועה חדה יחסית על רקע נמרח",
+      "level": "בינוני",
+      "topic": "Panning / Shutter Speed",
+      "objective": "ליצור תחושת מהירות בלי לוותר על קריאות הנושא.",
+      "learning": [
+        "תנועת המצלמה מלווה את הנושא לפני החשיפה ובמהלכה. תריס איטי יוצר מריחה יחסית ברקע.",
+        "אין מהירות אחת נכונה: מהירות התנועה, מרחק ואורך מוקד משנים את התוצאה. התחל בניסוי מדורג והשווה חדות באזור החשוב.",
+        "ב־70–200 שלך אפשר לבחון OSS MODE 2 לפאנינג בהתאם להוראות Sony. אל תצפה שייצוב יתאים את קצב הסיבוב לנושא במקומך.",
+        "חלק Photoshop בסרטון ותיק. בהקשר תיעודי, הימנע משינוי אלמנטים או צבעים באופן שמשנה מידע על הסצנה."
+      ],
+      "importance": "טשטוש מבוקר יכול לספר על קצב עירוני גם בתמונה יחידה.",
+      "concepts": [
+        {
+          "term": "Panning",
+          "definition": "ליווי נושא נע בעזרת סיבוב המצלמה."
+        },
+        {
+          "term": "Motion Blur",
+          "definition": "מריחה שנוצרת מתנועה במהלך החשיפה."
+        },
+        {
+          "term": "Follow-through",
+          "definition": "המשך תנועת הליווי גם לאחר לחיצה על התריס."
+        }
+      ],
+      "summary": [
+        "עקוב לפני הלחיצה והמשך אחריה.",
+        "כוון תריס ביחס למהירות ולמרחק.",
+        "בחן חדות של הפרט שמספר את הסיפור."
+      ],
+      "next": "המשך: השתקפויות: אדם, זכוכית ושכבה נוספת.",
+      "video": {
+        "id": "GZdLudjkJSY",
+        "title": "Panning in Amsterdam: Take and Make Great Photography with Gavin Hoey: AdoramaTV",
+        "channel": "Adorama",
+        "url": "https://www.youtube.com/watch?v=GZdLudjkJSY",
+        "durationSeconds": 588,
+        "publishedAt": "2015-04-09T08:00:00-07:00",
+        "language": "אנגלית",
+        "description": "Gavin Hoey מדגים פאנינג באמסטרדם וממשיך לעיבוד ב־Photoshop.",
+        "why": "הדגמת שטח ממוקדת עם רוכבי אופניים מראה הצלחות ומגבלות טכניקה פשוטה.",
+        "sourceUrl": "https://www.youtube.com/watch?v=GZdLudjkJSY",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": [
+        {
+          "title": "Sony GM II: OSS modes",
+          "url": "https://www.sony.co.uk/store/product/sel70200gm2.syx/FE-70-200mm-F2-8-GM-OSS-II"
+        }
+      ]
+    },
+    {
+      "moduleKey": "tips-creative",
+      "title": "השתקפויות: אדם, זכוכית ושכבה נוספת",
+      "level": "בינוני",
+      "topic": "Reflection Photography",
+      "objective": "לשלב מציאות והשתקפות בפריים קריא.",
+      "learning": [
+        "Monaris מציגה התבוננות בפורטרטים דרך השתקפויות, לא פתרון טכני של הסרת כל ההשתקפות.",
+        "שינוי זווית קטן משנה את היחס בין מה שמאחורי הזכוכית למה שמוחזר ממנה. בדוק איזה פרט נשאר הנושא המרכזי.",
+        "בחר נקודת פוקוס וחשיפה לפי השכבה החשובה. אם המצלמה נמשכת לזכוכית או להשתקפות הלא נכונה, הקטן את אזור AF או תקן מיקוד.",
+        "צילום אדם מעבר לזכוכית אינו מבטל שאלות של פרטיות. הימנע מתיעוד לתוך מרחב פרטי או שימוש פוגעני."
+      ],
+      "importance": "השתקפות יכולה להוסיף הקשר וריבוי משמעות, אך גם להעמיס פרטים שלא נקראים יחד.",
+      "concepts": [
+        {
+          "term": "Reflection Layer",
+          "definition": "השכבה הנראית כהחזר אור במשטח."
+        },
+        {
+          "term": "Visual Anchor",
+          "definition": "פרט שמארגן את קריאת הפריים."
+        },
+        {
+          "term": "Selective Focus",
+          "definition": "בחירת שכבה מסוימת שתישאר חדה."
+        }
+      ],
+      "summary": [
+        "שנה זווית לפני שינוי הגדרות.",
+        "בחר מוקד חזותי ברור.",
+        "הבחן בין מרחב ציבורי לפרטי."
+      ],
+      "next": "המשך: שחור־לבן: להחליט לפי טון וצורה.",
+      "video": {
+        "id": "BS4A6GOKfbI",
+        "title": "5 Reflection Portrait Photography Tips with Monaris",
+        "channel": "B&H Photo Video Pro Audio",
+        "url": "https://www.youtube.com/watch?v=BS4A6GOKfbI",
+        "durationSeconds": 175,
+        "publishedAt": "2021-04-23T08:00:05-07:00",
+        "language": "אנגלית",
+        "description": "Paola Franqui, Monaris, משתפת טיפים לצילום פורטרטים דרך השתקפויות.",
+        "why": "חמש נקודות קצרות מצלמת פעילה שעבודתה מבוססת על השתקפויות וסיפור אנושי.",
+        "sourceUrl": "https://www.youtube.com/watch?v=BS4A6GOKfbI",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": []
+    },
+    {
+      "moduleKey": "tips-creative",
+      "title": "שחור־לבן: להחליט לפי טון וצורה",
+      "level": "בינוני",
+      "topic": "Monochrome / Tonal Contrast",
+      "objective": "להבחין בין תצלום שחור־לבן מכוון לבין הסרת צבע אוטומטית.",
+      "learning": [
+        "חשוב על יחסי בהירות, צורות והפרדה לפני ההמרה. נושאים בצבעים שונים עלולים להפוך לאותו אפור.",
+        "תצוגה מונוכרומטית במצלמה יכולה לעזור לראייה, בעוד RAW שומר מידע צבע לשלב הפיתוח.",
+        "Hugh Brownstone מציג טיפים קצרים לצילום רחוב, חשיפה ובחירת תנאי אור. ההחלטה נשארת קשורה לנושא ולסדרה."
+      ],
+      "importance": "המרה לשחור־לבן אינה מתקנת רגע חסר משמעות או קומפוזיציה לא ברורה.",
+      "concepts": [
+        {
+          "term": "Tonal Separation",
+          "definition": "הבדלי בהירות המפרידים בין מרכיבי התצלום."
+        },
+        {
+          "term": "Monochrome Preview",
+          "definition": "תצוגה מונוכרומטית לצורך התבוננות בזמן צילום."
+        },
+        {
+          "term": "B&W Mix",
+          "definition": "שליטה בתרגום צבעים לגווני אפור בתוכנת פיתוח."
+        }
+      ],
+      "summary": [
+        "בחן הפרדה טונלית לפני ההמרה.",
+        "שמור RAW וגמישות עריכה.",
+        "החלט לפי הנושא והסדרה."
+      ],
+      "next": "המשך: צבע כבחירה: לצמצם במקום להגביר רוויה.",
+      "video": {
+        "id": "lDJpXlCQSjI",
+        "title": "5 Tips for Black and White Photography",
+        "channel": "B&H Photo Video Pro Audio",
+        "url": "https://www.youtube.com/watch?v=lDJpXlCQSjI",
+        "durationSeconds": 180,
+        "publishedAt": "2022-07-21T08:00:34-07:00",
+        "language": "אנגלית",
+        "description": "חמש נקודות על טכנולוגיה, חשיפה, צילום בצבע וחשיבה על העריכה.",
+        "why": "תמצית ממוקדת של צלם רחוב שמפרידה בין חשיבה בשטח לבין עיבוד אחר כך.",
+        "sourceUrl": "https://www.youtube.com/watch?v=lDJpXlCQSjI",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": []
+    },
+    {
+      "moduleKey": "tips-creative",
+      "title": "צבע כבחירה: לצמצם במקום להגביר רוויה",
+      "level": "בינוני",
+      "topic": "Color Relationships",
+      "objective": "ליצור תמונה שעובדת בזכות יחסי צבע מכוונים.",
+      "learning": [
+        "הקטע הנבחר מנתח צבע כנושא, הפשטה ובחירה מצומצמת של צבעים בפריים.",
+        "אפשר לשלוט בצבע גם באמצעות זווית, רקע ותזמון. לא כל פתרון חייב להתבצע ב־Lightroom.",
+        "צבע נתפס ביחס לצבעים שסביבו. בדוק אם הדגשה חזקה מעבירה מסר או רק מושכת תשומת לב ללא תפקיד.",
+        "החלקים המאוחרים של הסרטון כוללים עריכת צבע מפורטת. כאן נבחרה פתיחת החשיבה הצילומית כדי לשמור את הטיפ קצר."
+      ],
+      "importance": "בצילום תיעודי צבע יכול להוסיף קשר תרבותי או רגשי, ויש להיזהר שלא לשנותו עד יצירת מציאות אחרת.",
+      "concepts": [
+        {
+          "term": "Color Harmony",
+          "definition": "יחסים בין צבעים הנתפסים כארגון חזותי."
+        },
+        {
+          "term": "Color as Subject",
+          "definition": "מצב שבו הצבע עצמו הוא רכיב משמעותי בנושא."
+        },
+        {
+          "term": "Relative Perception",
+          "definition": "האופן שבו צבע נתפס אחרת בהתאם לסביבתו."
+        }
+      ],
+      "summary": [
+        "בחר מה להכניס לפריים.",
+        "בחן צבע ביחס לסביבתו.",
+        "רוויה אינה תחליף לכוונה."
+      ],
+      "next": "המשך: מיון מהיר עם דגלים, כוכבים ותוויות.",
+      "video": {
+        "id": "6-4KRPoErBI",
+        "title": "8 Tips for Better Color Photography",
+        "channel": "Jamie Windsor",
+        "url": "https://www.youtube.com/watch?v=6-4KRPoErBI",
+        "durationSeconds": 1523,
+        "publishedAt": "2021-03-31T07:52:17-07:00",
+        "language": "אנגלית",
+        "description": "Jamie Windsor מסביר שמונה דרכים לשפר שימוש בצבע; נבחרו פרקי החשיבה הראשונים.",
+        "why": "דוגמאות מגוונות מראות כיצד החלטות צילום מקדימות את כלי העריכה.",
+        "sourceUrl": "https://www.youtube.com/watch?v=6-4KRPoErBI",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        },
+        "segments": [
+          {
+            "start": 0,
+            "end": 624,
+            "label": "צבע כנושא, הפשטה, בחירה ותפיסה יחסית"
+          }
+        ]
+      },
+      "references": []
+    },
+    {
+      "moduleKey": "tips-adobe",
+      "title": "מיון מהיר עם דגלים, כוכבים ותוויות",
+      "level": "בינוני",
+      "topic": "Lightroom Classic / Culling",
+      "objective": "לבנות שפה עקבית לבחירה בלי למחוק מהר מדי.",
+      "learning": [
+        "דגל Pick מתאים לבחירה ראשונית; כוכבים מאפשרים דירוג מדורג ותוויות יכולות לציין שלב עבודה. הגדר משמעות אחת לכל סימון.",
+        "P, X ו־U מסמנים בחירה, דחייה וביטול דגל; מקשי 1–5 מקצים דירוג. קיצורי התוכנה רלוונטיים כשמיקוד המקלדת אינו בשדה טקסט.",
+        "Reject הוא סימון, לא הוכחה שקובץ צריך להימחק. שמור אפשרות לחזור לבחירה אחרי שהתבהר סיפור הסדרה.",
+        "Auto Advance יכול לחסוך תנועה, אך צמצום מספר הסימונים חשוב יותר מהקצאת דירוג לכל פריים."
+      ],
+      "importance": "שיטה קבועה מקצרת מיון ומונעת ערבוב בין איכות תמונה לבין שלב הטיפול בקובץ.",
+      "concepts": [
+        {
+          "term": "Pick Flag",
+          "definition": "סימון בחירה ראשונית."
+        },
+        {
+          "term": "Star Rating",
+          "definition": "דירוג מספרי שניתן לסנן לפיו."
+        },
+        {
+          "term": "Color Label",
+          "definition": "תווית צבע בעלת משמעות שהצלם מגדיר."
+        }
+      ],
+      "summary": [
+        "בחר משמעות קבועה לכל סימון.",
+        "הפרד דירוג משלב עבודה.",
+        "אל תמהר למחוק לפי Reject בלבד."
+      ],
+      "next": "המשך: Collections: כמה סדרות מאותו מקור.",
+      "video": {
+        "id": "Ipeqazhx2q8",
+        "title": "Applying Flags, Stars, and Color Labels in Lightroom Classic",
+        "channel": "Julieanne Kost",
+        "url": "https://www.youtube.com/watch?v=Ipeqazhx2q8",
+        "durationSeconds": 390,
+        "publishedAt": "2024-06-18T07:50:00-07:00",
+        "language": "אנגלית",
+        "description": "דגלים, דירוגים, תוויות, קיצורים ו־Auto Advance.",
+        "why": "הדרכה קצרה וישירה של מדריכת Adobe, בממשק Lightroom Classic.",
+        "sourceUrl": "https://www.youtube.com/watch?v=Ipeqazhx2q8",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": [
+        {
+          "title": "Julieanne Kost: Flags, Stars and Color Labels",
+          "url": "https://jkost.com/blog/2024/06/applying-flags-stars-and-color-labels-in-lightroom-classic.html"
+        }
+      ]
+    },
+    {
+      "moduleKey": "tips-adobe",
+      "title": "Collections: כמה סדרות מאותו מקור",
+      "level": "בינוני",
+      "topic": "Lightroom Classic / Organization",
+      "objective": "לארגן גרסאות של סדרה בלי לשכפל או להזיז RAW.",
+      "learning": [
+        "תיקייה מייצגת מיקום בקבצים; Collection היא קבוצה לוגית בתוך הקטלוג. אותה תמונה יכולה להיות בכמה אוספים בלי העתקת המקור.",
+        "Quick Collection שימושית לאיסוף זמני. Collection רגילה מתאימה לבניית רצף, ו־Collection Set מרכזת קבוצות.",
+        "הסרת תמונה מאוסף שונה ממחיקת הקובץ מהכונן. קרא את הפקודה ואת הדיאלוג לפני פעולה.",
+        "מפתח B מוסיף ל־Target Collection שנבחרה, ולא בהכרח לאוסף הזמני. זו נקודה שכדאי לבדוק לפני מיון מהיר."
+      ],
+      "importance": "אוספים מאפשרים להשוות עריכות של סדרה ולשמור עקבות בחירה בלי לבלגן את מבנה התיקיות.",
+      "concepts": [
+        {
+          "term": "Collection",
+          "definition": "קבוצה וירטואלית של תמונות בקטלוג."
+        },
+        {
+          "term": "Collection Set",
+          "definition": "מכל לארגון כמה אוספים."
+        },
+        {
+          "term": "Target Collection",
+          "definition": "האוסף שאליו שולח קיצור B את הבחירה."
+        }
+      ],
+      "summary": [
+        "אוסף אינו עותק נוסף של RAW.",
+        "בדוק מהי ה־Target Collection הפעילה.",
+        "הסרה מאוסף אינה בהכרח מחיקת קובץ."
+      ],
+      "next": "המשך: צבע טבעי: White Balance, Vibrance ו־Saturation.",
+      "video": {
+        "id": "w_14uapM-xk",
+        "title": "Organizing Photos using Collections in Lightroom Classic",
+        "channel": "Julieanne Kost",
+        "url": "https://www.youtube.com/watch?v=w_14uapM-xk",
+        "durationSeconds": 538,
+        "publishedAt": "2024-06-26T06:01:02-07:00",
+        "language": "אנגלית",
+        "description": "ארגון באמצעות Quick Collection, Collection ו־Collection Set.",
+        "why": "הסבר ממוקד של Adobe על שלושה סוגי ארגון שמועילים ישירות לפרויקטים אקדמיים.",
+        "sourceUrl": "https://www.youtube.com/watch?v=w_14uapM-xk",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": [
+        {
+          "title": "Julieanne Kost: Working with Collections",
+          "url": "https://jkost.com/blog/2024/06/organizing-photos-using-collections-in-lightroom-classic.html"
+        }
+      ]
+    },
+    {
+      "moduleKey": "tips-adobe",
+      "title": "צבע טבעי: White Balance, Vibrance ו־Saturation",
+      "level": "בינוני",
+      "topic": "Lightroom Classic / Natural Color",
+      "objective": "לתקן סטייה בלי להסוות את אופי האור ואת גוני העור.",
+      "learning": [
+        "בחר אזור שנועד להיות ניטרלי רק כאשר יש כזה בתמונה. אובייקט שנראה לבן אינו בהכרח ניטרלי תחת אור צבעוני.",
+        "Temperature מטפל בציר חם־קר ו־Tint בציר ירוק־מג׳נטה. ערבוב מקורות אור עשוי לדרוש פשרה ולא ערך גלובלי מושלם.",
+        "Vibrance ו־Saturation פועלים באופן שונה. בחן עור, צבעים רוויים וההקשר לפני שמחילים שינוי על סדרה.",
+        "בצילום דוקומנטרי, מטרת תיקון הצבע היא קריאות ועקביות שאינן משנות את העובדות החזותיות."
+      ],
+      "importance": "חוסר עקביות בגוני עור ואור מסיט את הקשב מהסיפור והופך סדרה למקבץ של עיבודים.",
+      "concepts": [
+        {
+          "term": "White Balance",
+          "definition": "איזון רכיבי הצבע ביחס לניטרל הנבחר."
+        },
+        {
+          "term": "Tint",
+          "definition": "תיקון לאורך ציר ירוק־מג׳נטה."
+        },
+        {
+          "term": "Vibrance",
+          "definition": "שינוי רוויה יחסי הפועל אחרת משינוי רוויה אחיד."
+        }
+      ],
+      "summary": [
+        "בחר ניטרל אמין.",
+        "בדוק עור וצבעים רוויים.",
+        "שמור על אופי האור המקורי."
+      ],
+      "next": "המשך: מעבר ל־Photoshop ושמירת יכולת חזרה.",
+      "video": {
+        "id": "HEYHcnCyJ3Y",
+        "title": "Changing White Balance, Vibrance and Saturation in Lightroom Classic",
+        "channel": "Julieanne Kost",
+        "url": "https://www.youtube.com/watch?v=HEYHcnCyJ3Y",
+        "durationSeconds": 278,
+        "publishedAt": "2024-08-08T06:00:26-07:00",
+        "language": "אנגלית",
+        "description": "שינוי איזון לבן וההבחנה בין Vibrance ל־Saturation.",
+        "why": "שיעור קצר של Adobe שמדגים הבדלים חשובים בין כלים סמוכים.",
+        "sourceUrl": "https://www.youtube.com/watch?v=HEYHcnCyJ3Y",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": [
+        {
+          "title": "Adobe: Work with image tone and color",
+          "url": "https://helpx.adobe.com/lightroom-classic/desktop/process-and-develop-photos/image-tone-color.html"
+        }
+      ]
+    },
+    {
+      "moduleKey": "tips-adobe",
+      "title": "מעבר ל־Photoshop ושמירת יכולת חזרה",
+      "level": "בינוני",
+      "topic": "Lightroom Classic / Photoshop",
+      "objective": "להעביר קובץ בין התוכנות תוך הבנת RAW, עותק מרונדר ו־Smart Object.",
+      "learning": [
+        "Edit In Photoshop יכול להעביר תמונה מפותחת לעבודה בפוטושופ; ההחלטה על סוג הקובץ משפיעה על מה שניתן לשנות אחר כך.",
+        "Smart Object יכול לשמר גישה למקור או להגדרות פיתוח בהתאם לפקודה שנבחרה. הוא אינו מבטל את הצורך בגיבוי.",
+        "שכבות מאפשרות לשמור התאמות נפרדות ולחזור בהן. הקטלוג והתמונה המרונדרת צריכים להישאר ניתנים לאיתור.",
+        "כלים לשינוי תוכן בפוטושופ אינם מתאימים אוטומטית לעבודת תיעוד. למד את הזרימה הטכנית ושמור על גבולות העבודה שהוגדרו לפרויקט."
+      ],
+      "importance": "הבנת המעבר מונעת אובדן גמישות וניהול שגוי של גרסאות.",
+      "concepts": [
+        {
+          "term": "Edit In",
+          "definition": "פקודות העברת תמונה לעורך חיצוני."
+        },
+        {
+          "term": "Smart Object",
+          "definition": "מכל המקשר תוכן ופעולות באופן המאפשר גמישות נוספת."
+        },
+        {
+          "term": "Rendered File",
+          "definition": "קובץ פיקסלים שבו תוצאת הפיתוח כבר מיוצגת."
+        }
+      ],
+      "summary": [
+        "הבן איזה קובץ עבר לפוטושופ.",
+        "שמור שכבות וגרסאות במקום צפוי.",
+        "גמישות עריכה שונה מגיבוי."
+      ],
+      "next": "המשך: ייצוא לרשת ולהדפסה בלי לערבב גרסאות.",
+      "video": {
+        "id": "NYa4JM-1ZXY",
+        "title": "Moving Photos Between Lightroom Classic and Photoshop",
+        "channel": "Julieanne Kost",
+        "url": "https://www.youtube.com/watch?v=NYa4JM-1ZXY",
+        "durationSeconds": 607,
+        "publishedAt": "2024-09-10T06:00:20-07:00",
+        "language": "אנגלית",
+        "description": "העברת תמונות כקבצים, שכבות ו־Smart Objects בין Lightroom Classic ל־Photoshop.",
+        "why": "הדרכה של Adobe שמסבירה את ההבדלים בין פקודות ההעברה במקום רק להדגים לחיצה.",
+        "sourceUrl": "https://www.youtube.com/watch?v=NYa4JM-1ZXY",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": []
+    },
+    {
+      "moduleKey": "tips-adobe",
+      "title": "ייצוא לרשת ולהדפסה בלי לערבב גרסאות",
+      "level": "בינוני",
+      "topic": "Lightroom Classic / Export",
+      "objective": "להפיק קבצים מתאימים ליעד ולשמור Presets ברורים.",
+      "learning": [
+        "בייצוא נשמר עותק עם העיבוד הנבחר. יש להפריד בין שם המקור, תיקיית הפלט והייעוד.",
+        "גודל בפיקסלים, מרחב צבע, חדות פלט ודחיסה הם החלטות שונות. לרשת משתמשים לרוב ב־sRGB; להדפסה מקבלים דרישות מבית הדפוס.",
+        "Export Presets חוסכים הקלדה, אך בדוק פרופיל, גודל ויעד בכל שינוי שימוש. Batch Export יכול להפיק כמה גרסאות מאותה בחירה.",
+        "בחן אילו Metadata יוצאים החוצה, במיוחד מיקום ופרטים על מצולמים. המקור יכול לשמור מידע שאינו נחוץ לעותק המופץ."
+      ],
+      "importance": "קובץ ייצוא לא מתאים יכול להיראות שונה מהעריכה או להימסר בגודל ובפרטיות שגויים.",
+      "concepts": [
+        {
+          "term": "Export Preset",
+          "definition": "קבוצת הגדרות פלט שמורה."
+        },
+        {
+          "term": "Output Sharpening",
+          "definition": "חידוד המתאים לגודל ולשימוש הפלט."
+        },
+        {
+          "term": "Metadata",
+          "definition": "מידע נלווה לקובץ, שחלקו ניתן לכלול או להשמיט בייצוא."
+        }
+      ],
+      "summary": [
+        "בחר יעד לפני הגדרות.",
+        "בדוק פרופיל, גודל ומטא־דאטה.",
+        "שמור שמות גרסה שאפשר לזהות."
+      ],
+      "next": "המשך: להפיק יותר מה־Befree הקיימת.",
+      "video": {
+        "id": "LS2CHxWxPKQ",
+        "title": "Batch Export Photos from Lightroom Classic",
+        "channel": "Julieanne Kost",
+        "url": "https://www.youtube.com/watch?v=LS2CHxWxPKQ",
+        "durationSeconds": 551,
+        "publishedAt": "2024-09-05T06:00:20-07:00",
+        "language": "אנגלית",
+        "description": "ייצוא קבצים, שמות, הגדרות פלט ועבודה באצוות.",
+        "why": "מדריך קצר ומעודכן יחסית מאת Adobe כולל Presets ו־Batch Export.",
+        "sourceUrl": "https://www.youtube.com/watch?v=LS2CHxWxPKQ",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": [
+        {
+          "title": "Adobe: Export photos from Lightroom Classic",
+          "url": "https://helpx.adobe.com/ph_en/lightroom-classic/desktop/export-photos/exporting-photos-basic-workflow.html"
+        }
+      ]
+    },
+    {
+      "moduleKey": "tips-field",
+      "title": "להפיק יותר מה־Befree הקיימת",
+      "level": "בינוני",
+      "topic": "Tripod Technique",
+      "objective": "לשפר יציבות וחדות לפני שמחליפים ציוד.",
+      "learning": [
+        "הדגם המדויק של חצובת Befree ושל הראש לא זוהה. לכן השיעור עוסק בתמיכה, נעילה והפעלה, ואינו מציין עומס או גובה של דגם משוער.",
+        "בדוק משטח יציב, פריסת רגליים ונעילת הראש. עמוד מרכזי מורם הוא פשרה שימושית, לא מצב ברירת מחדל בכל חשיפה.",
+        "הפעלת תריס בלי טלטול ובדיקת חדות מוגדלת חשובות במיוחד בעדשה ארוכה. יש לפעול לפי מדריך הגוף והעדשה לגבי ייצוב על חצובה.",
+        "הסרטון כולל שיקולי בחירה וקנייה. השתמש בהם כדי להבין מגבלות של התמיכה שכבר קיימת, ללא דרישה להחליף אותה."
+      ],
+      "importance": "טכניקת תמיכה טובה יכולה להועיל יותר משינוי נתון מפרט שאינו קשור לצילום בפועל.",
+      "concepts": [
+        {
+          "term": "Center Column",
+          "definition": "עמוד מרכזי שמוסיף גובה אך משנה את קשיחות התמיכה."
+        },
+        {
+          "term": "Tripod Head",
+          "definition": "החלק הנועל את כיוון המצלמה."
+        },
+        {
+          "term": "Vibration",
+          "definition": "רטט העלול להוריד חדות במהלך החשיפה."
+        }
+      ],
+      "summary": [
+        "בדוק נעילות ומשטח לפני החשיפה.",
+        "אל תניח נתוני דגם שלא זוהה.",
+        "בחן חדות בפועל ולא רק יציבות בעין."
+      ],
+      "next": "המשך: גיבוי תמונות: שלוש־שתיים־אחת ובדיקת שחזור.",
+      "video": {
+        "id": "2eCB3tYXxA0",
+        "title": "10 Tripod Tips and Tricks plus How to choose the best tripod for your photography",
+        "channel": "Joe Edelman",
+        "url": "https://www.youtube.com/watch?v=2eCB3tYXxA0",
+        "durationSeconds": 724,
+        "publishedAt": "2017-11-03T12:22:05-07:00",
+        "language": "אנגלית",
+        "description": "Joe Edelman מציג עקרונות בחירה ועשרה טיפים לעבודה עם חצובה.",
+        "why": "מסביר שימוש וטעויות בחצובה לצד מפרט; העקרונות ניתנים ליישום ב־Befree הקיימת.",
+        "sourceUrl": "https://www.youtube.com/watch?v=2eCB3tYXxA0",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": []
+    },
+    {
+      "moduleKey": "tips-field",
+      "title": "גיבוי תמונות: שלוש־שתיים־אחת ובדיקת שחזור",
+      "level": "בינוני",
+      "topic": "Photo Backup",
+      "objective": "להבחין בין עותק עבודה, סנכרון וגיבוי שניתן לשחזר.",
+      "learning": [
+        "מודל 3–2–1 מכוון לשלושה עותקים, על שני סוגי מדיה, עם עותק אחד מחוץ למיקום הראשי. זהו עיקרון לניהול סיכון, לא הבטחה לאפס תקלות.",
+        "גיבוי הקטלוג של Lightroom Classic אינו מכיל אוטומטית את כל קובצי RAW. יש לשמור גם את התמונות ואת הקבצים הנלווים הדרושים.",
+        "סנכרון יכול להפיץ מחיקה או שינוי. בדוק האם המערכת שומרת גרסאות ושחזור, ואילו קבצים באמת נכללים.",
+        "לפני פירמוט כרטיס, אמת שהקבצים הגיעו ליעדי הגיבוי הנדרשים. בדיקת שחזור קטנה מועילה יותר מהנחה שהעתקה הסתיימה."
+      ],
+      "importance": "פרויקט מתמשך תלוי בזמינות המקורות; העותק שניתן לפתוח הוא חלק מזרימת העבודה הצילומית.",
+      "concepts": [
+        {
+          "term": "3–2–1",
+          "definition": "עיקרון של מספר עותקים, שונות מדיה ועותק מרוחק."
+        },
+        {
+          "term": "Restore Test",
+          "definition": "פתיחת קבצים ששוחזרו כדי לבדוק שהגיבוי שימושי."
+        },
+        {
+          "term": "Catalog Backup",
+          "definition": "גיבוי מסד הקטלוג, הנפרד מגיבוי תמונות המקור."
+        }
+      ],
+      "summary": [
+        "גבה תמונות וקטלוג בנפרד לפי הצורך.",
+        "סנכרון אינו תמיד גיבוי.",
+        "בדוק שחזור לפני שמסתמכים על המערכת."
+      ],
+      "next": "אפשר לחזור למסלול הדוקומנטרי ולשלב את שיטת העבודה בסדרה האישית.",
+      "video": {
+        "id": "DXk8r16FXgo",
+        "title": "3-2-1 Back Up : Two Minute Tips with David Bergman",
+        "channel": "Adorama",
+        "url": "https://www.youtube.com/watch?v=DXk8r16FXgo",
+        "durationSeconds": 148,
+        "publishedAt": "2016-12-26T08:00:00-08:00",
+        "language": "אנגלית",
+        "description": "David Bergman מסביר את מודל הגיבוי 3–2–1.",
+        "why": "תמצית מקצועית קצרה של עקרון הגיבוי שניתנת ליישום בכל מערך קיים.",
+        "sourceUrl": "https://www.youtube.com/watch?v=DXk8r16FXgo",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; ברשימת המדינות המותרות מופיעה ישראל",
+          "embeddable": true,
+          "method": "YouTube public watch-page ytInitialPlayerResponse; זהות ותוכן נבדקו גם בכותרת ובתיאור, לא צפייה מלאה בכל הסרטון"
+        }
+      },
+      "references": []
+    }
+  ],
+  "verificationSummary": "20 סרטונים ייחודיים אומתו באמצעות נתוני נגן ציבוריים של YouTube: כותרת, ערוץ, משך, זמינות ו־playableInEmbed. נכון ל־6.11.2026. לא נטען שכל הסרטונים נצפו במלואם; פרקי הבחירה מבוססים על הפרקים בתיאור המקור.",
+  "scopeNotes": [
+    "המסלול כולל 20 שיעורים בחמש קטגוריות. חלק מהסרטונים קצרים מחמש דקות וחלק ארוכים מ־15 כאשר הדבר מוסיף ערך.",
+    "כותרות הסרטונים והמשכים לקוחים מנתוני YouTube, גם כאשר כותרת אינדקס החיפוש שונה.",
+    "הקורס אינו דורש רכישת ציוד; קטעי רכישה בסרטוני מקור אינם המלצת קנייה של המסלול."
+  ]
+}

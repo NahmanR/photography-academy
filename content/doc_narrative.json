@@ -1,0 +1,1797 @@
+{
+  "sources": [
+    {
+      "name": "B&H Photo Video Pro Audio / B&H Event Space",
+      "specialty": "הרצאות של צלמים ועורכי תמונה מקצועיים",
+      "contribution": "תכנון פרויקט, מסה צילומית, בחירה וביקורת",
+      "why": "הרצאות מלאות עם תצלומים ותהליך עבודה, ולא אוסף טיפים מנותקים",
+      "sourceUrl": "https://www.bhphotovideo.com/explora/videos/photography/developing-your-photo-projects-adam-marelli"
+    },
+    {
+      "name": "Magnum Photos",
+      "specialty": "צילום דוקומנטרי ועבודות ארוכות־טווח",
+      "contribution": "קול המצולמים, שיתוף פעולה וארכיון",
+      "why": "שיחות ישירות של צלמות הסוכנות על עבודתן והחלטותיהן",
+      "sourceUrl": "https://www.youtube.com/watch?v=VT0OBH6bxjs"
+    },
+    {
+      "name": "World Press Photo",
+      "specialty": "פוטוג'ורנליזם, אתיקה ואימות",
+      "contribution": "הבחנה בין עיבוד תמונה לבין שינוי תוכן ובין שיפוט אסתטי לאחריות",
+      "why": "מקור ראשוני המפרסם גם אמות מידה מפורשות ודוגמאות חזותיות",
+      "sourceUrl": "https://www.worldpressphoto.org/contest/code-of-ethics"
+    },
+    {
+      "name": "Aperture",
+      "specialty": "צילום כאמנות, נרטיב וחינוך חזותי",
+      "contribution": "שיחה מעמיקה עם LaToya Ruby Frazier וניתוח צילום קהילתי",
+      "why": "מציג את הרעיונות והקשרי הכוח שמאחורי סדרה, מעבר לאסתטיקה",
+      "sourceUrl": "https://www.youtube.com/watch?v=m1q3EqvDzXM"
+    },
+    {
+      "name": "Sean Tucker",
+      "specialty": "צילום רחוב, פרויקטים וחשיבה יצירתית",
+      "contribution": "התמדה ועריכה לסדרה אישית",
+      "why": "מגשר בין עבודות מקצועיות לבין החלטות שאפשר ליישם בפרויקט עצמאי",
+      "sourceUrl": "https://www.seantucker.photography/about"
+    },
+    {
+      "name": "Leica Camera",
+      "specialty": "שיחות עם צלמים, פרויקטים ושפה חזותית",
+      "contribution": "אחריות בתיעוד, ייצוג וקול המצולמים דרך השיחה עם Greta Rico",
+      "why": "שיחה מלאה של יוצרת דוקומנטרית על עבודותיה והחלטותיה; הלקחים אינם מחייבים מצלמת Leica",
+      "sourceUrl": "https://www.youtube.com/watch?v=1lr1fWKy2Hs"
+    }
+  ],
+  "supplementarySources": [
+    {
+      "name": "Julieanne Kost",
+      "why": "תוספת טכנית ממוקדת של מומחית Adobe ל־Lightroom Classic; מחברת את העריכה הנרטיבית לכלים בפועל",
+      "sourceUrl": "https://jkost.com/blog"
+    },
+    {
+      "name": "Simon King / Leica Akademie",
+      "why": "סדנה ייעודית על אחריות אישית ואתיקה בצילום רחוב ודוקומנטרי",
+      "sourceUrl": "https://www.youtube.com/watch?v=CA0yt5848CE"
+    },
+    {
+      "name": "The Museum of Modern Art",
+      "why": "ניתוח אוצרותי ממוקד של מסה צילומית של Gordon Parks",
+      "sourceUrl": "https://www.youtube.com/watch?v=vIm-ZsDLXjI"
+    },
+    {
+      "name": "National Gallery of Art",
+      "why": "מקור מוזיאלי ראשוני לניתוח עבודתה של Susan Meiselas",
+      "sourceUrl": "https://www.nga.gov/stories/videos/women-behind-camera-susan-meiselas"
+    },
+    {
+      "name": "Matt Black",
+      "why": "קולו של יוצר American Geography עצמו; ניתוח סדרת הסטילס המוצגת בסרט ולא לימודי הפקת וידאו",
+      "sourceUrl": "https://www.youtube.com/watch?v=0fFrAwzPU7w"
+    }
+  ],
+  "legalReferences": [
+    {
+      "title": "חוק הגנת הפרטיות, התשמ״א–1981, מאגר החקיקה הלאומי",
+      "url": "https://main.knesset.gov.il/APPS/legislation/main/laws/2000234",
+      "summary": "עוגן לחקיקה הישראלית. יש להבחין בין צילום, פרסום ושימוש מסחרי ובין רשות היחיד לרשות הרבים; ההכרעה תלויה בנסיבות ובהגנות שבדין.",
+      "jurisdiction": "ישראל",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "title": "נעים להכיר: הזכות לפרטיות, הרשות להגנת הפרטיות",
+      "url": "https://www.gov.il/he/pages/right_to_privacy",
+      "summary": "הסבר רשמי: צילום ברשות היחיד ופרסום משפיל או מבזה עשויים לפגוע בפרטיות. מרחב ציבורי אינו היתר גורף לכל צילום או פרסום.",
+      "jurisdiction": "ישראל",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "title": "גילוי דעת בנושא הסכמה בדיני הגנת הפרטיות, 25.2.2026",
+      "url": "https://www.gov.il/he/pages/consent-2026",
+      "summary": "הסכמה תקפה מחייבת הבנת מטרה והשלכות ובחירה חופשית. גילוי הדעת מבהיר את איכות ההסכמה; אינו קובע שבכל מצב חובה לבקשה.",
+      "jurisdiction": "ישראל",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "title": "World Press Photo: Code of Ethics",
+      "url": "https://www.worldpressphoto.org/contest/code-of-ethics",
+      "summary": "אמת מידה מקצועית לתחרות, ולא דין ישראלי או כלל משפטי אוניברסלי; כבוד המצולמים, טיפול בהסכמה, שקיפות וכיתוב מדויק.",
+      "jurisdiction": "כללי גוף מקצועי, לא חקיקה",
+      "checkedAt": "2026-11-06"
+    },
+    {
+      "title": "World Press Photo: What counts as manipulation",
+      "url": "https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation",
+      "summary": "העמוד העדכני מציג כללי תחרות 2027. הם משמשים מקרה בוחן מחמיר לאמינות: אין להוסיף או להסיר תוכן, ועיבוד מותר אינו אמור להסתיר מידע מהותי.",
+      "jurisdiction": "כללי גוף מקצועי, לא חקיקה",
+      "checkedAt": "2026-11-06"
+    }
+  ],
+  "modules": [
+    {
+      "key": "doc-07",
+      "title": "סיפור באמצעות תמונות",
+      "goal": "לעבור מתמונה בודדת למסה צילומית שבה כל פריים מוסיף מידע, תחושה או קשר.",
+      "level": "בינוני",
+      "exercise": {
+        "title": "סיפור מקומי בשלוש תמונות",
+        "goal": "להבין כיצד סדר וקנה מידה משנים את קריאת הסיפור.",
+        "steps": [
+          "בחר פעילות יומיומית נגישה בירושלים, כגון פתיחת חנות או המתנה בתחנה, בלי לחסום את המרחב.",
+          "צלם תמונת הקשר, רגע אנושי ופרט תומך. אם אדם הוא נושא מרכזי, הסבר את מטרת הלמידה וכבד סירוב.",
+          "בחר שלוש תמונות שונות בתפקידן וסדר אותן בשתי גרסאות.",
+          "כתוב לכל גרסה משפט המתאר מה השתנה בקריאת הסיפור."
+        ],
+        "equipment": [
+          "Sony A7 V",
+          "Sigma 24–70mm, ללא צורך בציוד נוסף"
+        ],
+        "deliverable": "רצף של שלושה תצלומים ושתי חלופות סדר, עם הסבר קצר.",
+        "criteria": [
+          "לכל תמונה תפקיד שאינו חוזר על קודמתה",
+          "הרצף מובן גם בלי תיאור ארוך",
+          "הסדר אינו יוצר קשר עובדתי מטעה",
+          "הקשר אנושי נשמר מעבר ליופי של כל תמונה"
+        ]
+      }
+    },
+    {
+      "key": "doc-08",
+      "title": "מחקר ופיתוח פרויקט דוקומנטרי",
+      "goal": "לנסח שאלה צילומית שאפשר לחקור לאורך זמן ולשנות בעקבות מפגש עם המציאות.",
+      "level": "בינוני",
+      "exercise": {
+        "title": "שני ביקורים, שאלה אחת",
+        "goal": "לבחון אם נושא מחזיק מעבר להתרשמות ראשונית.",
+        "steps": [
+          "בחר מקום קרוב שאפשר לחזור אליו: רחוב, עסק מסכים או מרחב קהילתי נגיש.",
+          "כתוב כוונה של 100–150 מילים: מה מסקרן אותך, את מי תרצה להבין ומה אינך יודע עדיין.",
+          "בצע שני ביקורים בתנאים שונים ותעד זמן, הקשר ודברים שהפריכו את הציפיות שלך.",
+          "לאחר כל ביקור בחר ארבע תמונות והגדר איזה מידע עדיין חסר.",
+          "עדכן את הכוונה בלי להכריח את התמונות להוכיח את ההשערה המקורית."
+        ],
+        "equipment": [
+          "המצלמה וה־24–70mm",
+          "מחברת או הערות בטלפון"
+        ],
+        "deliverable": "כוונה ראשונית ומעודכנת, שמונה תצלומים ויומן תצפית קצר.",
+        "criteria": [
+          "אפשר לחזור לנושא באופן מציאותי",
+          "יש שאלה מעבר ל'מקום יפה'",
+          "המחקר השפיע על הבחירות",
+          "נשמרו פרטים עובדתיים וכבוד האנשים"
+        ]
+      }
+    },
+    {
+      "key": "doc-09",
+      "title": "אתיקה ואחריות הצלם",
+      "goal": "להבחין בין אפשרות טכנית או משפטית לצלם לבין אחריות כלפי המצולמים והצופים.",
+      "level": "מתקדם",
+      "exercise": {
+        "title": "דיוקן בהסכמה והחלטת פרסום",
+        "goal": "לתרגל הסבר ברור של כוונה ושימוש לפני יצירת תמונה.",
+        "steps": [
+          "בחר אדם בגיר שאתה מכיר ומסכים להשתתף בתרגיל לימודי פשוט, ללא מצב רגיש.",
+          "הסבר היכן התמונה תישמר והאם תוצג בכיתה; אל תפרסם ברשת בלי הסכמה מתאימה.",
+          "צלם דיוקן סביבתי אחד והראה אותו למצולם.",
+          "כתוב בנפרד מה מותר במסגרת ההסכמה ומה לדעתך ראוי לעשות, ובדוק אם הכיתוב מוסיף עובדות שלא ידעת.",
+          "אם המצולם מבקש שינוי או אי־שימוש, תעד את הבקשה וכבד אותה במסגרת התרגיל."
+        ],
+        "equipment": [
+          "Sony A7 V עם אחת העדשות הקיימות",
+          "הערה כתובה המתעדת את מטרת השימוש והסכמת המשתתף"
+        ],
+        "deliverable": "דיוקן אחד, כיתוב עובדתי וניתוח אתי קצר. אין חובה לפרסמו.",
+        "criteria": [
+          "ההסכמה ניתנה לאחר הבנת השימוש",
+          "אין לחץ להשתתף",
+          "הכיתוב מדויק",
+          "צילום ופרסום נבדקו בנפרד",
+          "הניתוח אינו מסתמך על 'ברחוב הכול מותר'"
+        ]
+      }
+    },
+    {
+      "key": "doc-10",
+      "title": "בחירה, רצף ועיבוד אמין ב־Lightroom Classic",
+      "goal": "לבנות עריכה נרטיבית שמורה ולא־הרסנית ולהבחין בין שיפור קריאות לשינוי משמעות.",
+      "level": "בינוני",
+      "exercise": {
+        "title": "מ־30 פריימים לשש תמונות",
+        "goal": "להצדיק בחירה על בסיס הסיפור ולא רק חדות או רושם.",
+        "steps": [
+          "השתמש בחומר שצילמת במודולים הקודמים; השאר את קובצי המקור ללא מחיקה.",
+          "בחר 30 מועמדים והשתמש ב־Compare ו־Survey להשוואה.",
+          "בנה Collection עם שש תמונות ורצף חלופי נוסף.",
+          "התאם חשיפה וצבע במתינות והשווה למקור; אל תסיר או תוסיף פרטים מהותיים.",
+          "כתוב סיבת בחירה לכל תמונה וסיבת הוצאה לשני פריימים חזקים שלא נכנסו."
+        ],
+        "equipment": [
+          "MacBook Pro",
+          "Adobe Lightroom Classic",
+          "חומר קיים מן התרגילים"
+        ],
+        "deliverable": "Collection של שש תמונות, רצף חלופי והחלטות בחירה כתובות.",
+        "criteria": [
+          "אין כפילות של תפקידים",
+          "הפריים החזק משרת את הנושא",
+          "קובצי המקור שמורים",
+          "העיבוד אינו מסתיר מידע מהותי",
+          "בחירת הסדר ניתנת להסבר"
+        ]
+      }
+    },
+    {
+      "key": "doc-11",
+      "title": "ניתוח עבודות של צלמים מובילים",
+      "goal": "לקרוא עבודות כטיעון חזותי ולהשוות גישות בלי להפוך השראה לחיקוי.",
+      "level": "מתקדם",
+      "exercise": {
+        "title": "שאלה דומה, שפה משלך",
+        "goal": "להעביר עיקרון מעבודת אמן למצב מקומי בלי לשחזר את הדימוי שלו.",
+        "steps": [
+          "בחר עיקרון אחד מתוך מקרי הבוחן: קשר בין בית לחברה, מרחק מכבד, רצף או שיתוף המצולמים.",
+          "רשום מה העיקרון משרת מבחינת משמעות, לא רק מראה.",
+          "צלם ארבע תמונות בסביבה נגישה בירושלים שעונות לשאלה משלך.",
+          "השווה את החלטותיך למקור: מה אימצת, מה שינית ומה נובע מן ההקשר המקומי."
+        ],
+        "equipment": [
+          "Sony A7 V עם 24–70mm או 70–200mm לפי מידת הקרבה המתאימה",
+          "ללא צורך בציוד נוסף"
+        ],
+        "deliverable": "ארבע תמונות ופסקת השוואה הכוללת קרדיט והפניה למקור ההשראה.",
+        "criteria": [
+          "יש שאלה אישית",
+          "ההשראה מוסברת ולא מועתקת",
+          "התצלומים מוסיפים הקשר מקומי",
+          "הפרשנות מבוססת על פרטים שאפשר לראות"
+        ]
+      }
+    },
+    {
+      "key": "doc-12",
+      "title": "פרויקט גמר: סדרה דוקומנטרית",
+      "goal": "לחבר כוונה, מחקר, מפגשים חוזרים, בחירה וטקסט לסדרה עצמאית של 10–15 תצלומים.",
+      "level": "מתקדם",
+      "exercise": {
+        "title": "סדרה דוקומנטרית שלמה",
+        "goal": "ליצור אמירה מצולמת המבוססת על מחקר ומפגש מתמשך, ללא חובת פרסום פומבי.",
+        "steps": [
+          "בחר נושא נגיש ובטוח שאפשר לחזור אליו ונסח הצהרת כוונות בת 150–250 מילים.",
+          "אסוף שלושה מקורות השראה או הקשר, עם קרדיט ופרטי מקור, והגדר הסכמה וגבולות גישה.",
+          "תכנן לפחות שלושה סבבי צילום, עם מרווח שמאפשר צפייה בחומר לפני הסבב הבא.",
+          "לאחר כל סבב בחר מועמדים, כתוב מה חסר ועדכן את תכנון החזרה.",
+          "בחר 10–15 תצלומים, בנה שתי חלופות רצף והסר תמונות שחוזרות על אותו תפקיד.",
+          "בצע עיבוד עקבי ב־Lightroom Classic, שמור RAW וגרסאות ואל תשנה תוכן תיעודי.",
+          "כתוב טקסט מלווה וכיתובים עובדתיים; ציין פורטרטים מבוימים או מגבלות גישה כשזה רלוונטי.",
+          "הצג את הסדרה כתיקייה ממוספרת, PDF או מצגת לבחירתך; אין דרישה להדפיס, לקנות ציוד או לפרסם."
+        ],
+        "equipment": [
+          "Sony A7 V",
+          "24–70mm כעדשה מרכזית; 70–200mm כאשר המרחק משרת את הסיפור",
+          "Lightroom Classic ו־MacBook הקיימים"
+        ],
+        "deliverable": "10–15 תמונות סופיות ברצף, הצהרת כוונות, טקסט מלווה, כיתובים ותיעוד קצר של השינויים בין סבבי הצילום.",
+        "criteria": [
+          "כוונה ניתנת לזיהוי בתמונות",
+          "כל פריים מוסיף דבר אחר",
+          "קיימים הקשר, רגעים אנושיים ופרטים תומכים",
+          "הסדרה אינה נשענת על סטריאוטיפים",
+          "העריכה והכיתובים אמינים",
+          "ניכרת התפתחות בעקבות חזרה לשטח",
+          "הוצגו מקורות, הסכמות ומגבלות רלוונטיות"
+        ]
+      }
+    }
+  ],
+  "lessons": [
+    {
+      "moduleKey": "doc-07",
+      "title": "מתיאור מידע לשפה חזותית",
+      "level": "בינוני",
+      "topic": "Visual Storytelling",
+      "objective": "להבין מה מוסיפים יחסים, מחוות ומבנה מעבר לזיהוי של מה שנמצא בתמונה.",
+      "learning": [
+        "הבחנה בין תמונה שמזהה נושא לתמונה שמעבירה יחס או תחושה.",
+        "קריאת דמות, פעולה, אור ומרחק כאוצר מילים חזותי.",
+        "כיצד ההחלטה מה להשאיר מחוץ לפריים משפיעה על הפרשנות.",
+        "שלוש גישות לרצף תמונות והצורך לבדוק אותן מול הקהל והכוונה."
+      ],
+      "importance": "סיפור מצולם מתחיל בהחלטות בזמן הצילום וממשיך בבחירה; הוא אינו נוצר באמצעות כיתוב דרמטי בלבד.",
+      "concepts": [
+        {
+          "term": "Visual Vocabulary",
+          "definition": "המרכיבים החזותיים שבאמצעותם נבנית משמעות."
+        },
+        {
+          "term": "Narrative Sequence",
+          "definition": "סדר תמונות שמפתח את קריאת הנושא לאורך זמן."
+        }
+      ],
+      "summary": [
+        "תיאור אינו זהה למשמעות.",
+        "המרחק והאור הם חלק מהאמירה.",
+        "אפשר לבחון יותר מסדר נכון אחד."
+      ],
+      "next": "יישום אוצר המילים בקריאה של מסה צילומית אמיתית.",
+      "recommendedParts": "הדיון בנרטיב וברצף מסומן בפרקי הסרטון; אפשר לדלג על הפסקת המפרסם. אין חובה לצפות במקטעי קידום.",
+      "video": {
+        "id": "97Qx_38k_H8",
+        "title": "Visual Narratives for the 21st Century with Mike Davis",
+        "channel": "B&H Podcasts",
+        "url": "https://www.youtube.com/watch?v=97Qx_38k_H8",
+        "durationSeconds": 3749,
+        "publishedAt": "2026-06-19",
+        "language": "אנגלית",
+        "level": "בינוני",
+        "description": "Mike Davis, עורך תמונה ומרצה, דן באוצר מילים חזותי, בניית נרטיב ובחירה בכמה מעברים.",
+        "why": "דיון מקצועי שמפריד בין יצירת תמונה טובה לבין יצירת משמעות מסדרה.",
+        "sourceUrl": "https://www.youtube.com/watch?v=97Qx_38k_H8",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        },
+        "recommendedParts": "הדיון בנרטיב וברצף מסומן בפרקי הסרטון; אפשר לדלג על הפסקת המפרסם. אין חובה לצפות במקטעי קידום."
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 25,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-07",
+      "title": "מה הופך אוסף תמונות למסה צילומית",
+      "level": "בינוני",
+      "topic": "Photo Essay",
+      "objective": "לזהות קשר בין נושא חברתי, גישה לשטח ותפקידם של תצלומים שונים.",
+      "learning": [
+        "כיצד נושא רחב מקבל ביטוי באמצעות עקבות, אנשים ומקומות מסוימים.",
+        "תמונה רחבה, פרט ורגע אנושי כתפקידים משלימים.",
+        "הבדל בין שימוש חוזר בדימוי חזק לבין התפתחות של מידע.",
+        "קריאת סדרה גם לפי מה שאיננו מופיע בה והמידע שחסר לצופה."
+      ],
+      "importance": "מסה טובה אינה מדגימה אותה טענה שוב ושוב; היא מפתחת הבנה מורכבת של הנושא.",
+      "concepts": [
+        {
+          "term": "Photo Essay",
+          "definition": "גוף תצלומים המפתח נושא או סיפור באמצעות קשרים בין פריימים."
+        },
+        {
+          "term": "Context Image",
+          "definition": "תמונה שממקמת את האדם או האירוע בתוך סביבה והקשר."
+        }
+      ],
+      "summary": [
+        "לפרטים יש ערך תיעודי.",
+        "מגוון אינו חייב להיות מקרי.",
+        "יש לבחון גם פערים בסיפור."
+      ],
+      "next": "ללמוד לקבל החלטות בחירה מתוך מחשבה של עורך.",
+      "video": {
+        "id": "3Xs8Jc4IRpw",
+        "title": "Real Exposures: David H. Wells",
+        "channel": "B&H Photo Video Pro Audio",
+        "url": "https://www.youtube.com/watch?v=3Xs8Jc4IRpw",
+        "durationSeconds": 927,
+        "publishedAt": "2014-06-26",
+        "language": "אנגלית",
+        "level": "בינוני",
+        "description": "David H. Wells מציג את עבודתו במסות צילומיות, ובהן תיעוד בתים שנותרו לאחר משבר עיקולים.",
+        "why": "דוגמה ממוקדת לחיבור בין סוגיה חברתית לבין עדויות חזותיות מתוך עבודות אמת.",
+        "sourceUrl": "https://www.youtube.com/watch?v=3Xs8Jc4IRpw",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 26,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-07",
+      "title": "לחשוב כמו עורך תמונה",
+      "level": "בינוני",
+      "topic": "בחירה ונרטיב",
+      "objective": "לבחון מה כל פריים תורם ולהתחיל את החשיבה העריכתית עוד לפני הצילום.",
+      "learning": [
+        "תחקיר כהכנה לאפשרויות צילומיות, לא כתסריט שחייב להתממש.",
+        "בחירה לפי מידע, רגע, קשר ומגוון ולא רק טכניקה.",
+        "הבדל בין הזיכרון האישי של הצילום לבין מה שקורא רואה.",
+        "זיהוי כיסוי חסר והשלמתו בביקור נוסף במקום חזרה על תמונות דומות."
+      ],
+      "importance": "הצלם הוא לעיתים גם העורך של עצמו; בחירה ביקורתית מונעת סדרה ארוכה וחזרתית.",
+      "concepts": [
+        {
+          "term": "Photo Editing",
+          "definition": "בחירה והצבת תמונות בהקשר, בנפרד מעיבוד פיקסלים."
+        },
+        {
+          "term": "Coverage",
+          "definition": "מכלול המידע והרגעים הנחוץ להבנת הנושא."
+        }
+      ],
+      "summary": [
+        "עריכה מתחילה בתחקיר.",
+        "פריים מרשים אינו בהכרח נחוץ.",
+        "פערי סיפור יכולים לכוון את החזרה לשטח."
+      ],
+      "next": "לבחון רצף מתמשך מתוך פרויקט רחוב שהפך לספר.",
+      "video": {
+        "id": "aqpoAbGHXoI",
+        "title": "Optic 2016: How to Think Like an Editor with Krista Rossow",
+        "channel": "B&H Photo Video Pro Audio",
+        "url": "https://www.youtube.com/watch?v=aqpoAbGHXoI",
+        "durationSeconds": 2775,
+        "publishedAt": "2016-06-14",
+        "language": "אנגלית",
+        "level": "בינוני",
+        "description": "Krista Rossow מציגה את נקודת המבט של צלמת ושל עורכת לשעבר ב־National Geographic Traveler.",
+        "why": "מחבר תכנון, צילום בשטח ובחירה לאחריו לתהליך מקצועי אחד.",
+        "sourceUrl": "https://www.youtube.com/watch?v=aqpoAbGHXoI",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 27,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-07",
+      "title": "רצף, פתיחה וסיום בפרויקט רחוב",
+      "level": "בינוני",
+      "topic": "Sequencing",
+      "objective": "להבין כיצד מוטיב, קצב ושכנות בין תמונות הופכים תיעוד מצטבר לסדרה אישית.",
+      "learning": [
+        "חזרה לאזור לאורך זמן וזיהוי מאפיינים שמתחילים לקשור את החומר.",
+        "תפקיד פתיחה המזמינה קריאה וסיום המשאיר תחושה או שאלה.",
+        "קצב בין פריימים צפופים, שקטים, קרובים ורחבים.",
+        "בדיקת הקשרים שיוצרת סמיכות בין תמונות, בלי להמציא רצף אירועים."
+      ],
+      "importance": "סדר התמונות משפיע על המשמעות גם כאשר כל תמונה בודדת נשארת ללא שינוי.",
+      "concepts": [
+        {
+          "term": "Sequencing",
+          "definition": "סידור תצלומים מתוך מחשבה על קריאה, קצב וקשרים."
+        },
+        {
+          "term": "Visual Motif",
+          "definition": "רכיב חוזר המחבר דימויים בלי להפוך אותם לזהים."
+        }
+      ],
+      "summary": [
+        "שכנות יוצרת משמעות.",
+        "פתיחה וסיום אינם חייבים להיות כרונולוגיים.",
+        "קצב זקוק גם למנוחה חזותית."
+      ],
+      "next": "לעבור מרצף קיים לניסוח נושא שאפשר לפתח לאורך זמן.",
+      "video": {
+        "id": "2x3klDk0NN8",
+        "title": "Personal Photography Projects and Publishing (feat. Joshua K. Jackson)",
+        "channel": "Sean Tucker",
+        "url": "https://www.youtube.com/watch?v=2x3klDk0NN8",
+        "durationSeconds": 1370,
+        "publishedAt": "2020-11-01",
+        "language": "אנגלית",
+        "level": "בינוני",
+        "description": "Joshua K. Jackson משוחח עם Sean Tucker על פרויקט הלילה Sleepless in Soho, רצף ועבודה מול מו״ל.",
+        "why": "מקרה בוחן קונקרטי של צילום רחוב שהצטבר לפרויקט וספר, עם דיון בבחירות היוצר.",
+        "sourceUrl": "https://www.youtube.com/watch?v=2x3klDk0NN8",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 28,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills",
+      "exercise": {
+        "title": "סיפור מקומי בשלוש תמונות",
+        "goal": "להבין כיצד סדר וקנה מידה משנים את קריאת הסיפור.",
+        "steps": [
+          "בחר פעילות יומיומית נגישה בירושלים, כגון פתיחת חנות או המתנה בתחנה, בלי לחסום את המרחב.",
+          "צלם תמונת הקשר, רגע אנושי ופרט תומך. אם אדם הוא נושא מרכזי, הסבר את מטרת הלמידה וכבד סירוב.",
+          "בחר שלוש תמונות שונות בתפקידן וסדר אותן בשתי גרסאות.",
+          "כתוב לכל גרסה משפט המתאר מה השתנה בקריאת הסיפור."
+        ],
+        "equipment": [
+          "Sony A7 V",
+          "Sigma 24–70mm, ללא צורך בציוד נוסף"
+        ],
+        "deliverable": "רצף של שלושה תצלומים ושתי חלופות סדר, עם הסבר קצר.",
+        "criteria": [
+          "לכל תמונה תפקיד שאינו חוזר על קודמתה",
+          "הרצף מובן גם בלי תיאור ארוך",
+          "הסדר אינו יוצר קשר עובדתי מטעה",
+          "הקשר אנושי נשמר מעבר ליופי של כל תמונה"
+        ]
+      }
+    },
+    {
+      "moduleKey": "doc-08",
+      "title": "משאלה כללית לפרויקט שאפשר לפתח",
+      "level": "בינוני",
+      "topic": "פיתוח נושא והצהרת כוונות",
+      "objective": "להגדיר מוקד, גישה וגבולות לפרויקט במקום להסתפק בנושא רחב.",
+      "learning": [
+        "הבדל בין תחום עניין, שאלה צילומית ופרויקט בעל מסגרת.",
+        "בניית כוונה שאפשר לבחון מול התמונות ולא רק מול טקסט.",
+        "בחירת גישה לפי זמינות, יחסים וזמן חזרה.",
+        "שינוי הגדרה כאשר השטח מגלה נושא אחר מן המתוכנן."
+      ],
+      "importance": "מסגרת ברורה חוסכת צילום אקראי, אך צריכה להשאיר מקום לגילוי ולהפתעה.",
+      "concepts": [
+        {
+          "term": "Project Scope",
+          "definition": "גבולות הנושא, המקום והזמן שהפרויקט מבקש לחקור."
+        },
+        {
+          "term": "Statement of Intent",
+          "definition": "ניסוח של המניע, השאלה והגישה המתוכננת לצילום."
+        }
+      ],
+      "summary": [
+        "נושא אינו עדיין פרויקט.",
+        "הכוונה צריכה להתבטא בבחירות.",
+        "מותר לעדכן את המסגרת מתוך ממצאים."
+      ],
+      "next": "לבדוק מה אפשר ללמוד מהתמדה היסטורית וגם ממגבלות המבט של הצלם.",
+      "video": {
+        "id": "Uj9S3kE2LKE",
+        "title": "Developing Your Photo Projects | Adam Marelli",
+        "channel": "B&H Photo Video Pro Audio",
+        "url": "https://www.youtube.com/watch?v=Uj9S3kE2LKE",
+        "durationSeconds": 4068,
+        "publishedAt": "2018-11-07",
+        "language": "אנגלית",
+        "level": "בינוני",
+        "description": "Adam Marelli מפרק שלבי פיתוח של פרויקט מתוך עבודתו וניסיונו בהצגת גופי עבודה.",
+        "why": "הרצאה מלאה שעוסקת במעבר מתצלומים בודדים לפרויקט מוגדר ומפותח.",
+        "sourceUrl": "https://www.youtube.com/watch?v=Uj9S3kE2LKE",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 29,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-08",
+      "title": "התמדה, מחקר ומגבלות המבט ההיסטורי",
+      "level": "מתקדם",
+      "topic": "פרויקט ארוך־טווח",
+      "objective": "ללמוד משך והתמדה מתוך דוגמה היסטורית, תוך בחינה ביקורתית של נקודת המבט.",
+      "learning": [
+        "כיצד מחויבות לנושא משנה את סוגי המפגשים והידע שנצברים.",
+        "הבדל בין הערכת היקף של עבודה לבין קבלת כל טענותיה על קהילה.",
+        "הצורך לברר מי מספר, למי ולשם מה.",
+        "תכנון פרויקט בר־ביצוע קרוב לבית במקום חיקוי מסע יקר."
+      ],
+      "importance": "התמדה היא כלי מחקרי, אך אינה פוטרת מהטיות, יחסי כוח או בדיקת הייצוג.",
+      "concepts": [
+        {
+          "term": "Long-term Project",
+          "definition": "גוף עבודה הנבנה באמצעות מפגש חוזר והצטברות ידע לאורך זמן."
+        },
+        {
+          "term": "Positionality",
+          "definition": "מודעות להשפעת הרקע והמעמד של הצלם על המפגש והייצוג."
+        }
+      ],
+      "summary": [
+        "משך מאפשר העמקה.",
+        "ארכיון מצריך גם קריאה ביקורתית.",
+        "קרבה גאוגרפית יכולה לאפשר מחויבות אמיתית."
+      ],
+      "next": "לבחון פרויקט שבו הקשר האישי הוא חלק בלתי נפרד מן התיעוד.",
+      "video": {
+        "id": "LQJW2petnG4",
+        "title": "What I learned about Photography Projects from Edward S. Curtis",
+        "channel": "Sean Tucker",
+        "url": "https://www.youtube.com/watch?v=LQJW2petnG4",
+        "durationSeconds": 1126,
+        "publishedAt": "2021-03-20",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "Sean Tucker דן בהתמדה ובמחויבות לפרויקט דרך עבודתו של Edward S. Curtis.",
+        "why": "מקור לחשיבה על התמדה; ההסבר המצורף דורש קריאה ביקורתית ואינו מציג את הפרויקט כייצוג ניטרלי או מודל לחיקוי.",
+        "sourceUrl": "https://www.youtube.com/watch?v=LQJW2petnG4",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 30,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-08",
+      "title": "מחקר אישי ותיעוד מתוך יחסים קרובים",
+      "level": "מתקדם",
+      "topic": "פרויקט אישי דוקומנטרי",
+      "objective": "להבין כיצד קרבה מעניקה גישה אך גם מחייבת גבולות והכרה במעורבות הצלם.",
+      "learning": [
+        "הפיכת חוויה אישית לשאלה המעניינת גם צופה שאינו מכיר את המשפחה.",
+        "איסוף רגעי יומיום לצד אירועים בולטים.",
+        "הצורך לבדוק מחדש גבולות צילום ושימוש לאורך התפתחות המצב.",
+        "עיבוד פערים בין תפקיד בן משפחה לתפקיד מתעד."
+      ],
+      "importance": "פרויקט אישי יכול להיות עמוק ונגיש, אך הקשר אינו מעניק רשות אוטומטית לצלם ולפרסם הכול.",
+      "concepts": [
+        {
+          "term": "Insider Perspective",
+          "definition": "מבט של מי שנמצא בתוך הקהילה או הקשר המתועד."
+        },
+        {
+          "term": "Ongoing Access",
+          "definition": "גישה שנבנית ונבדקת לאורך זמן, ולא אישור חד־פעמי בלבד."
+        }
+      ],
+      "summary": [
+        "קרבה היא מקור לידע וגם להטיה.",
+        "יומיום יכול לשאת משקל סיפורי.",
+        "גבולות נשארים רלוונטיים גם במשפחה."
+      ],
+      "next": "ללמוד כיצד חזרה לאותה קהילה משנה את החומר ואת הספר שנבנה ממנו.",
+      "contentNote": "כולל דיון במחלה, טיפול ואובדן.",
+      "video": {
+        "id": "jVqefx7Ov00",
+        "title": "The Making of a Personal Project with Nancy Borowick",
+        "channel": "B&H Photo Video Pro Audio",
+        "url": "https://www.youtube.com/watch?v=jVqefx7Ov00",
+        "durationSeconds": 4465,
+        "publishedAt": "2016-03-28",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "Nancy Borowick מתארת את התפתחות פרויקט Cancer Family, Ongoing ואת המעבר מתיעוד משפחתי לעבודה שפורסמה.",
+        "why": "תיאור מפורט של התפתחות, יחסים והחלטות בפרויקט תיעודי אישי אמיתי.",
+        "sourceUrl": "https://www.youtube.com/watch?v=jVqefx7Ov00",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 31,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-08",
+      "title": "לחזור למקום ולתת לפרויקט להשתנות",
+      "level": "מתקדם",
+      "topic": "עבודה מתמשכת בקהילה",
+      "objective": "לבנות תהליך של צילום, סקירה וחזרה המאפשר לסיפור להתפתח.",
+      "learning": [
+        "כניסה לסביבה שאינה שלך באמצעות זמן, קשר וקשב.",
+        "הבדל בין ביקור המציג אקזוטיקה לבין חזרה המגלה יחסים.",
+        "זיהוי תמונות חסרות לאחר סקירת החומר.",
+        "בחירה בסיפור מסוים בלי לטעון שהוא מייצג לבדו קהילה שלמה."
+      ],
+      "importance": "החזרה מאפשרת לעבור מתגובות ראשוניות לידע, ומצמצמת הסתמכות על דימויים צפויים.",
+      "concepts": [
+        {
+          "term": "Iterative Process",
+          "definition": "מחזורי צילום, בחינה ועדכון כיוון."
+        },
+        {
+          "term": "Outsider Gaze",
+          "definition": "מבט של מי שאינו חלק מהקבוצה, הדורש מודעות לפערי הקשר."
+        }
+      ],
+      "summary": [
+        "צילום חוזר אינו צילום זהה.",
+        "קשרים משנים את המבט.",
+        "עריכה יכולה להגדיר שאלות חדשות לשטח."
+      ],
+      "next": "לברר את האחריות הנלווית לגישה, לקשר ולכוח של הדימוי.",
+      "video": {
+        "id": "Xf0ZHkTL9Hw",
+        "title": "The Documentary Project: A Longterm Engagement That Culminates in a Book",
+        "channel": "B&H Photo Video Pro Audio",
+        "url": "https://www.youtube.com/watch?v=Xf0ZHkTL9Hw",
+        "durationSeconds": 3277,
+        "publishedAt": "2013-01-11",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "Magdalena Solé מציגה את פרויקט Mississippi Delta שהתפתח לספר New Delta Rising, כולל קשר למצולמים ובחירת סיפור.",
+        "why": "מקרה בוחן מלא המחבר בין עבודה מתמשכת, גישה לקהילה ועריכה. התוכן ותיק אך העקרונות אינם תלויים בממשק תוכנה.",
+        "sourceUrl": "https://www.youtube.com/watch?v=Xf0ZHkTL9Hw",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 32,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills",
+      "exercise": {
+        "title": "שני ביקורים, שאלה אחת",
+        "goal": "לבחון אם נושא מחזיק מעבר להתרשמות ראשונית.",
+        "steps": [
+          "בחר מקום קרוב שאפשר לחזור אליו: רחוב, עסק מסכים או מרחב קהילתי נגיש.",
+          "כתוב כוונה של 100–150 מילים: מה מסקרן אותך, את מי תרצה להבין ומה אינך יודע עדיין.",
+          "בצע שני ביקורים בתנאים שונים ותעד זמן, הקשר ודברים שהפריכו את הציפיות שלך.",
+          "לאחר כל ביקור בחר ארבע תמונות והגדר איזה מידע עדיין חסר.",
+          "עדכן את הכוונה בלי להכריח את התמונות להוכיח את ההשערה המקורית."
+        ],
+        "equipment": [
+          "המצלמה וה־24–70mm",
+          "מחברת או הערות בטלפון"
+        ],
+        "deliverable": "כוונה ראשונית ומעודכנת, שמונה תצלומים ויומן תצפית קצר.",
+        "criteria": [
+          "אפשר לחזור לנושא באופן מציאותי",
+          "יש שאלה מעבר ל'מקום יפה'",
+          "המחקר השפיע על הבחירות",
+          "נשמרו פרטים עובדתיים וכבוד האנשים"
+        ]
+      }
+    },
+    {
+      "moduleKey": "doc-09",
+      "title": "אתיקה אישית, מרחב ציבורי ודין ישראלי",
+      "level": "מתקדם",
+      "topic": "אתיקה לעומת חוק",
+      "objective": "להפריד בין זכות או הגנה משפטית אפשרית לבין החלטה ראויה כלפי אדם מסוים.",
+      "learning": [
+        "בחינת מטרת הצילום, יחסי הכוח והנזק האפשרי לפני הלחיצה.",
+        "זיהוי הבדל בין תיעוד, מעקב מטריד, שימוש ופרסום.",
+        "בישראל, צילום ברשות היחיד ופרסום משפיל או מבזה נכללים בפגיעות המנויות בחוק; ההקשר וההגנות דורשים בדיקה.",
+        "הסרטון הוא דיון אתי בינלאומי, ואינו ייעוץ בדין הישראלי. במצב רגיש יש לבדוק את הדין והנסיבות."
+      ],
+      "importance": "אמירה ש'מותר לצלם ברחוב' אינה מספיקה להחלטה אחראית על צילום או שימוש בתמונה.",
+      "concepts": [
+        {
+          "term": "Ethical Responsibility",
+          "definition": "בחינת ההשלכות כלפי המצולמים והציבור גם מעבר לשאלת החוק."
+        },
+        {
+          "term": "Jurisdiction",
+          "definition": "תחום השיפוט שלפיו בודקים את הדין החל."
+        }
+      ],
+      "summary": [
+        "חוק ואתיקה אינם אותה שאלה.",
+        "צילום ופרסום נבחנים בנפרד.",
+        "הקשר ישראלי נבדק במקור ישראלי."
+      ],
+      "next": "להעמיק במצבים שבהם קרבה, פגיעוּת ופרסום דורשים רגישות מיוחדת.",
+      "video": {
+        "id": "CA0yt5848CE",
+        "title": "Leica Akademie Webinar, Ethics in Street and Documentary Photography w/ Simon King (13/01/2021)",
+        "channel": "Simon King",
+        "url": "https://www.youtube.com/watch?v=CA0yt5848CE",
+        "durationSeconds": 6697,
+        "publishedAt": "2021-08-01",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "Simon King מציג סדנת Leica Akademie על תיאוריה ופרקטיקה אתית בצילום רחוב ודוקומנטרי, מתוך אמפתיה ואחריות אישית.",
+        "why": "סדנה ארוכה וממוקדת שמאפשרת להגדיר עמדה אישית; המקורות הישראליים המצורפים משלימים את תחום השיפוט.",
+        "sourceUrl": "https://www.youtube.com/watch?v=CA0yt5848CE",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [
+        {
+          "title": "חוק הגנת הפרטיות, התשמ״א–1981, מאגר החקיקה הלאומי",
+          "url": "https://main.knesset.gov.il/APPS/legislation/main/laws/2000234",
+          "summary": "עוגן לחקיקה הישראלית. יש להבחין בין צילום, פרסום ושימוש מסחרי ובין רשות היחיד לרשות הרבים; ההכרעה תלויה בנסיבות ובהגנות שבדין.",
+          "jurisdiction": "ישראל",
+          "checkedAt": "2026-11-06"
+        },
+        {
+          "title": "נעים להכיר: הזכות לפרטיות, הרשות להגנת הפרטיות",
+          "url": "https://www.gov.il/he/pages/right_to_privacy",
+          "summary": "הסבר רשמי: צילום ברשות היחיד ופרסום משפיל או מבזה עשויים לפגוע בפרטיות. מרחב ציבורי אינו היתר גורף לכל צילום או פרסום.",
+          "jurisdiction": "ישראל",
+          "checkedAt": "2026-11-06"
+        }
+      ],
+      "software": "ללא",
+      "localNumber": 33,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-09",
+      "title": "מצבים רגישים, הסכמה ובחירת גבול",
+      "level": "מתקדם",
+      "topic": "Consent and Dignity",
+      "objective": "להבין כיצד לספר סיפור אנושי בלי להניח שהעניין הציבורי או הקרבה מתירים כל פעולה.",
+      "learning": [
+        "הצורך לשוב ולבחון גישה כאשר נסיבות החיים והיכולת להסכים משתנות.",
+        "שמירה על כבוד ועצמאות המצולם גם אם התמונה עשויה להיות חזקה.",
+        "התאמת הסבר השימוש וההפצה לאדם המסוים.",
+        "לפי גילוי דעת הרשות בישראל, הסכמה צריכה להיות מדעת וחופשית; שתיקה לבדה אינה מספיקה. העמוד אינו קובע שבכל צילום נדרשת הסכמה."
+      ],
+      "importance": "מצולמים במצב רגיש עלולים לשאת השלכות שהצלם או הצופה אינם חווים.",
+      "concepts": [
+        {
+          "term": "Informed Consent",
+          "definition": "הסכמה לאחר הבנת הפעולה, מטרתה והשלכותיה הרלוונטיות."
+        },
+        {
+          "term": "Dignity",
+          "definition": "הצגת אדם כבעל קול וערך ולא רק כנושא של סבל."
+        }
+      ],
+      "summary": [
+        "רגישות אינה חולשה של הסיפור.",
+        "אין להסיק הסכמה משתיקה בלבד.",
+        "יש לבחון מחדש את ההסבר ואת גבולות השימוש."
+      ],
+      "next": "להקשיב לצלמות המתארות שיתוף פעולה, ארכיון וסיפורים שאין להם סוף פשוט.",
+      "contentNote": "כולל דיון במחלה, אימהות ואובדן.",
+      "video": {
+        "id": "1XXfMnM1HHE",
+        "title": "Documenting Sensitive Stories | with Nancy Borowick",
+        "channel": "B&H Event Space",
+        "url": "https://www.youtube.com/watch?v=1XXfMnM1HHE",
+        "durationSeconds": 2841,
+        "publishedAt": "2026-10-14",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "Nancy Borowick מציגה את דרכה בתיעוד סיפורים אישיים רגישים, התפתחות הפרויקט והשפעת המשפחה על המבט.",
+        "why": "הרצאה עדכנית עם פרויקטים ממשיים, המשמשת מקרה בוחן לשאלות אחריות. המקור הישראלי משלים את ההסבר על הסכמה.",
+        "sourceUrl": "https://www.youtube.com/watch?v=1XXfMnM1HHE",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [
+        {
+          "title": "גילוי דעת בנושא הסכמה בדיני הגנת הפרטיות, 25.2.2026",
+          "url": "https://www.gov.il/he/pages/consent-2026",
+          "summary": "הסכמה תקפה מחייבת הבנת מטרה והשלכות ובחירה חופשית. גילוי הדעת מבהיר את איכות ההסכמה; אינו קובע שבכל מצב חובה לבקשה.",
+          "jurisdiction": "ישראל",
+          "checkedAt": "2026-11-06"
+        }
+      ],
+      "software": "ללא",
+      "localNumber": 34,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-09",
+      "title": "ייצוג, קול ואחריות חברתית",
+      "level": "מתקדם",
+      "topic": "Representation and Social Responsibility",
+      "objective": "לבחון את האחריות הטמונה בסיפור של אחרים ואת מגבלות ההשפעה של תצלום יחיד.",
+      "learning": [
+        "קריאת הקשר בין פרויקט אישי לבין פעילות חברתית ושיח ציבורי.",
+        "בחינת מי מופיע, מי מדבר ומי קובע כיצד הסיפור מוצג.",
+        "מודעות למבט מגדרי ותרבותי ולחלקים של המציאות שהוא מדגיש או מסתיר.",
+        "שימוש בעדויות, ארכיון והקשר כדי לא להעמיס על תמונה יחידה טענה שאינה יכולה לשאת."
+      ],
+      "importance": "תצלום בעל כוח אינו תחליף ליחסים, למחקר ולפעולה אחראית כלפי מי שסיפורו מסופר.",
+      "concepts": [
+        {
+          "term": "Representation",
+          "definition": "האופן שבו אדם או קבוצה מוצגים והכוח הכרוך בבחירה."
+        },
+        {
+          "term": "Visual Culture",
+          "definition": "הדימויים וההרגלים החזותיים המעצבים את הדרך שבה אנו מבינים את עצמנו ואחרים."
+        }
+      ],
+      "summary": [
+        "תצלום יחיד אינו סיפור שלם.",
+        "ייצוג קשור ליחסי כוח.",
+        "השפעה נבחנת גם בהקשר ובשימוש בתמונה."
+      ],
+      "next": "לבחון כיצד גוף מקצועי מעריך משמעות, כבוד וייצוג בעבודות אמת.",
+      "video": {
+        "id": "1lr1fWKy2Hs",
+        "title": "“One Photograph Cannot Change the World” — Greta Rico on Photography & Activism",
+        "channel": "Leica Camera",
+        "url": "https://www.youtube.com/watch?v=1lr1fWKy2Hs",
+        "durationSeconds": 4340,
+        "publishedAt": "2026-08-18",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "Greta Rico משוחחת עם Louise Goldstone בערוץ Leica Camera על הפרויקטים Urban Midwives ו־Substitute Mother, ייצוג, אחריות וארכיון.",
+        "why": "מקור ישיר של צלמת דוקומנטרית על המשמעות והאחריות של עבודתה. מוסיף מבט מגדרי ותרבותי מעבר לדיון טכני.",
+        "sourceUrl": "https://www.youtube.com/watch?v=1lr1fWKy2Hs",
+        "recommendedParts": "פרקי השיחה מפרידים בין הפרויקטים, הייצוג והאתיקה. הקטע 55:51–59:26 עוסק בקשר למותג Leica ואפשר לדלג עליו; אין צורך בציוד המותג.",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response; description and supplied chapters reviewed. Not a full viewing of the entire interview."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 35,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills",
+      "contentNote": "השיחה כוללת דיון באלימות מגדרית, אובדן וזכויות רבייה."
+    },
+    {
+      "moduleKey": "doc-09",
+      "title": "שיפוט תיעודי מעבר לתמונה המזעזעת",
+      "level": "מתקדם",
+      "topic": "אמינות, ייצוג וקריטריונים מקצועיים",
+      "objective": "להעריך תצלומים גם לפי משמעותם, הקשרם והוגנות הייצוג שלהם.",
+      "learning": [
+        "קריאת נקודות המבט של חברי שיפוט ממקומות שונים.",
+        "זיהוי היחס בין חשיבות הסיפור, החלטות חזותיות ונגישות לצופה.",
+        "בדיקת כיתובים והקשר לפני מסקנות על האנשים בתמונה.",
+        "הבחנה בין כללי גוף מקצועי כמו World Press Photo לבין חקיקה מחייבת."
+      ],
+      "importance": "עוצמה חזותית לבדה אינה מבטיחה סיפור מדויק, הוגן או בעל ערך.",
+      "concepts": [
+        {
+          "term": "Contextual Accuracy",
+          "definition": "אמינות הנובעת גם מהכיתוב, הבחירה והמסגרת שבה מוצגת התמונה."
+        },
+        {
+          "term": "Representation",
+          "definition": "האופן שבו אדם או קבוצה מוצגים והמשמעויות המיוחסות להם."
+        }
+      ],
+      "summary": [
+        "יש לבדוק את ההקשר.",
+        "מבט יחיד אינו ממצה סיפור.",
+        "כללי תחרות הם אמת מידה מוגדרת, לא חוק אוניברסלי."
+      ],
+      "next": "לחבר את החלטות התוכן למיון ולעיבוד מבוקר ב־Lightroom Classic.",
+      "contentNote": "עשויים להופיע תצלומי חדשות, עימות וסבל.",
+      "video": {
+        "id": "QxgiYTwdnxs",
+        "title": "2026 World Press Photo Contest Jury Perspectives",
+        "channel": "World Press Photo",
+        "url": "https://www.youtube.com/watch?v=QxgiYTwdnxs",
+        "durationSeconds": 1180,
+        "publishedAt": "2026-04-09",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "חברי חבר השופטים של World Press Photo 2026 מציגים שיקולים וקריאות של הסיפורים שנבחרו.",
+        "why": "מקור ראשוני עדכני המאפשר להשוות שפות ביקורת והערכת סיפורים, לצד קריאת קוד האתיקה.",
+        "sourceUrl": "https://www.youtube.com/watch?v=QxgiYTwdnxs",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [
+        {
+          "title": "World Press Photo: Code of Ethics",
+          "url": "https://www.worldpressphoto.org/contest/code-of-ethics",
+          "summary": "אמת מידה מקצועית לתחרות, ולא דין ישראלי או כלל משפטי אוניברסלי; כבוד המצולמים, טיפול בהסכמה, שקיפות וכיתוב מדויק.",
+          "jurisdiction": "כללי גוף מקצועי, לא חקיקה",
+          "checkedAt": "2026-11-06"
+        }
+      ],
+      "software": "ללא",
+      "localNumber": 36,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills",
+      "exercise": {
+        "title": "דיוקן בהסכמה והחלטת פרסום",
+        "goal": "לתרגל הסבר ברור של כוונה ושימוש לפני יצירת תמונה.",
+        "steps": [
+          "בחר אדם בגיר שאתה מכיר ומסכים להשתתף בתרגיל לימודי פשוט, ללא מצב רגיש.",
+          "הסבר היכן התמונה תישמר והאם תוצג בכיתה; אל תפרסם ברשת בלי הסכמה מתאימה.",
+          "צלם דיוקן סביבתי אחד והראה אותו למצולם.",
+          "כתוב בנפרד מה מותר במסגרת ההסכמה ומה לדעתך ראוי לעשות, ובדוק אם הכיתוב מוסיף עובדות שלא ידעת.",
+          "אם המצולם מבקש שינוי או אי־שימוש, תעד את הבקשה וכבד אותה במסגרת התרגיל."
+        ],
+        "equipment": [
+          "Sony A7 V עם אחת העדשות הקיימות",
+          "הערה כתובה המתעדת את מטרת השימוש והסכמת המשתתף"
+        ],
+        "deliverable": "דיוקן אחד, כיתוב עובדתי וניתוח אתי קצר. אין חובה לפרסמו.",
+        "criteria": [
+          "ההסכמה ניתנה לאחר הבנת השימוש",
+          "אין לחץ להשתתף",
+          "הכיתוב מדויק",
+          "צילום ופרסום נבדקו בנפרד",
+          "הניתוח אינו מסתמך על 'ברחוב הכול מותר'"
+        ]
+      }
+    },
+    {
+      "moduleKey": "doc-10",
+      "title": "להשוות פריימים בלי לאבד את הרגע",
+      "level": "בינוני",
+      "topic": "Compare and Survey in Lightroom Classic",
+      "objective": "לבחור מתוך רצף פריימים לפי מחווה, קשר ורקע לצד איכות טכנית.",
+      "learning": [
+        "שימוש ב־Compare לבחינה של מועמדים דומים.",
+        "Survey לבדיקת קבוצה והקשרים בין תמונות.",
+        "בחירת הבדל משמעותי במחווה או ביחסים ולא רק הבדל בחדות.",
+        "שמירת המועמדים והמקור כדי לאפשר בחירה מחדש לאחר הפסקה."
+      ],
+      "importance": "כלים יעילים מפנים קשב להחלטה הנרטיבית ומצמצמים בחירה שרירותית מתוך מאות קבצים.",
+      "concepts": [
+        {
+          "term": "Compare View",
+          "definition": "תצוגת השוואה בין שתי תמונות ב־Lightroom Classic."
+        },
+        {
+          "term": "Survey View",
+          "definition": "תצוגת מספר תמונות לצורך השוואה קבוצתית ובחירה."
+        }
+      ],
+      "summary": [
+        "השוואה היא החלטה חזותית.",
+        "המחווה עשויה להכריע בין פריימים.",
+        "בחירה זמנית אינה מחייבת מחיקת המקור."
+      ],
+      "next": "לארגן את הבחירה לגרסאות רצף שאפשר לשנות.",
+      "video": {
+        "id": "ta3mNndFT7k",
+        "title": "Using Compare and Survey View in Lightroom Classic",
+        "channel": "Julieanne Kost",
+        "url": "https://www.youtube.com/watch?v=ta3mNndFT7k",
+        "durationSeconds": 309,
+        "publishedAt": "2024-06-19",
+        "language": "אנגלית",
+        "level": "בינוני",
+        "description": "Julieanne Kost מדגימה Compare ו־Survey לבחירה והשוואה ב־Lightroom Classic.",
+        "why": "מדריך קצר, מדויק ובתוכנת Adobe הנכונה; מספק את הכלים בלי להחליף את שיקול הדעת של העורך.",
+        "sourceUrl": "https://www.youtube.com/watch?v=ta3mNndFT7k",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "Adobe Lightroom Classic",
+      "localNumber": 37,
+      "prerequisitesText": "השיעור הקודם במסלול; במודול העריכה נדרשת היכרות עם יבוא תמונות ל־Lightroom Classic.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-10",
+      "title": "אוספים וגרסאות לרצף דוקומנטרי",
+      "level": "בינוני",
+      "topic": "Collections in Lightroom Classic",
+      "objective": "לבנות כמה חלופות עריכה בלי לשכפל את קובצי המקור.",
+      "learning": [
+        "הבדל בין תיקייה פיזית לבין Collection לוגי.",
+        "Quick Collection לאיסוף ראשוני ו־Collection Sets להפרדת שלבי העבודה.",
+        "שמירת רצף מועמדים, עריכה ראשונה ועריכה סופית כאוספים נפרדים.",
+        "הצורך בגיבוי מקורי וקיטלוג גם כאשר העבודה באוספים אינה הרסנית."
+      ],
+      "importance": "עריכה נרטיבית דורשת ניסיונות ושינוי סדר; ארגון ברור מאפשר לחזור להחלטות בלי לאבד קבצים.",
+      "concepts": [
+        {
+          "term": "Collection",
+          "definition": "קבוצת הפניות לתמונות בקטלוג, שאינה מחייבת העתקתן לתיקייה חדשה."
+        },
+        {
+          "term": "Collection Set",
+          "definition": "מבנה ארגון המכיל אוספים קשורים."
+        }
+      ],
+      "summary": [
+        "אוסף אינו עותק נוסף של RAW.",
+        "אפשר לשמור חלופות רצף.",
+        "קטלוג ואוספים אינם תחליף לגיבוי."
+      ],
+      "next": "לבצע תיקוני קריאות תוך בחינה של ההיסטוגרמה ושל המשמעות.",
+      "video": {
+        "id": "w_14uapM-xk",
+        "title": "Organizing Photos using Collections in Lightroom Classic",
+        "channel": "Julieanne Kost",
+        "url": "https://www.youtube.com/watch?v=w_14uapM-xk",
+        "durationSeconds": 538,
+        "publishedAt": "2024-06-26",
+        "language": "אנגלית",
+        "level": "בינוני",
+        "description": "הסבר על Quick Collection, Collections ו־Collection Sets ב־Lightroom Classic.",
+        "why": "כלי עבודה ישיר לניהול עריכות חלופיות של אותה סדרה, בלי כפילות קבצים.",
+        "sourceUrl": "https://www.youtube.com/watch?v=w_14uapM-xk",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "Adobe Lightroom Classic",
+      "localNumber": 38,
+      "prerequisitesText": "השיעור הקודם במסלול; במודול העריכה נדרשת היכרות עם יבוא תמונות ל־Lightroom Classic.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-10",
+      "title": "תיקוני חשיפה שמשרתים קריאה",
+      "level": "בינוני",
+      "topic": "Basic Panel and Histogram",
+      "objective": "לשפר את קריאות התצלום בלי לתת לעיבוד להחליף את המידע המקורי.",
+      "learning": [
+        "קשר בין אזורי ההיסטוגרמה לבין חשיפה וקונטרסט.",
+        "שימוש ב־Highlights, Shadows ובאזהרות חיתוך לזיהוי אובדן פרטים.",
+        "בדיקת הבדלים בין תמונות תחת תנאי תאורה משתנים.",
+        "השוואה למקור ובחינה אם שינויים מקומיים מסתירים פרט המשפיע על הסיפור."
+      ],
+      "importance": "תיקון צבע וטון הוא חלק מתהליך הצילום הדיגיטלי, אך תוצאה נקייה אינה מצדיקה שינוי משמעות תיעודית.",
+      "concepts": [
+        {
+          "term": "Histogram",
+          "definition": "ייצוג חלוקת ערכי הבהירות בתמונה."
+        },
+        {
+          "term": "Clipping",
+          "definition": "אובדן הבחנה בפרטים בקצה הבהיר או הכהה של הטווח."
+        }
+      ],
+      "summary": [
+        "היסטוגרמה היא כלי עזר, לא מטרה אסתטית.",
+        "יש לבחון את הפרטים שנשמרו.",
+        "תיקון מבוקר נבדק מול המקור."
+      ],
+      "next": "לראות דוגמאות שבהן עיבוד צבע כבר משנה את אמינות התצלום.",
+      "video": {
+        "id": "5Tc417ue-DQ",
+        "title": "Using the Basic Panel and Histogram to Adjust Exposure and Contrast in Lightroom Classic",
+        "channel": "Julieanne Kost",
+        "url": "https://www.youtube.com/watch?v=5Tc417ue-DQ",
+        "durationSeconds": 420,
+        "publishedAt": "2024-08-06",
+        "language": "אנגלית",
+        "level": "בינוני",
+        "description": "הדגמת Basic Panel, Histogram ואזהרות חיתוך לתיקוני חשיפה וקונטרסט ב־Lightroom Classic.",
+        "why": "מחבר עקרונות טון לכלי Adobe בצורה ממוקדת, עם אפשרות לביקורת על גבולות העיבוד.",
+        "sourceUrl": "https://www.youtube.com/watch?v=5Tc417ue-DQ",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "Adobe Lightroom Classic",
+      "localNumber": 39,
+      "prerequisitesText": "השיעור הקודם במסלול; במודול העריכה נדרשת היכרות עם יבוא תמונות ל־Lightroom Classic.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-10",
+      "title": "הגבול בין עיבוד למניפולציה",
+      "level": "מתקדם",
+      "topic": "Documentary Integrity",
+      "objective": "להבחין בין התאמת טון וצבע לבין העלמה או המצאה של מידע בתצלום.",
+      "learning": [
+        "דוגמאות חזותיות של שינוי צבע המשנה את משמעות המידע.",
+        "השפעת קונטרסט כהה או רוויה חזקה על קריאת אנשים ופרטים.",
+        "כללי World Press Photo אינם אוסרים כל עיבוד; הם קובעים גבול לשינוי תוכן והסתרת מידע.",
+        "שמירת RAW, היסטוריית פיתוח וגילוי תהליך כאשר מסגרת ההצגה דורשת זאת."
+      ],
+      "importance": "תיעוד אמין תלוי גם בהחלטות בחדר העריכה וביכולת להסביר את התהליך.",
+      "concepts": [
+        {
+          "term": "Content Alteration",
+          "definition": "שינוי המידע שהמצלמה תיעדה, מעבר להתאמה שאינה משנה אותו מהותית."
+        },
+        {
+          "term": "Transparency",
+          "definition": "הצגה ברורה של התהליך ומגבלותיו כאשר הם משפיעים על קריאת העבודה."
+        }
+      ],
+      "summary": [
+        "לא כל עיבוד הוא הטעיה.",
+        "גם צבע וטון יכולים להסתיר מידע.",
+        "הכללים תלויים במסגרת והמקור נשמר."
+      ],
+      "next": "ליישם את אמות המידה בקריאה של ארבע גישות תיעוד שונות.",
+      "video": {
+        "id": "rIbO2EpYOoE",
+        "title": "Manipulation Rules - Color",
+        "channel": "World Press Photo",
+        "url": "https://www.youtube.com/watch?v=rIbO2EpYOoE",
+        "durationSeconds": 108,
+        "publishedAt": "2024-11-26",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "World Press Photo מציג דוגמאות קצרות לשינויי צבע וטון החורגים מגבולות האמינות בתחרות.",
+        "why": "הדגמה ראשונית ומדויקת לגבול שקשה להסביר רק במילים; העמוד המצורף מרחיב גם להוספה ולהסרה.",
+        "sourceUrl": "https://www.youtube.com/watch?v=rIbO2EpYOoE",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [
+        {
+          "title": "World Press Photo: What counts as manipulation",
+          "url": "https://www.worldpressphoto.org/contest/verification-process/what-counts-as-manipulation",
+          "summary": "העמוד העדכני מציג כללי תחרות 2027. הם משמשים מקרה בוחן מחמיר לאמינות: אין להוסיף או להסיר תוכן, ועיבוד מותר אינו אמור להסתיר מידע מהותי.",
+          "jurisdiction": "כללי גוף מקצועי, לא חקיקה",
+          "checkedAt": "2026-11-06"
+        }
+      ],
+      "software": "ללא",
+      "localNumber": 40,
+      "prerequisitesText": "השיעור הקודם במסלול; במודול העריכה נדרשת היכרות עם יבוא תמונות ל־Lightroom Classic.",
+      "scope": "stills",
+      "exercise": {
+        "title": "מ־30 פריימים לשש תמונות",
+        "goal": "להצדיק בחירה על בסיס הסיפור ולא רק חדות או רושם.",
+        "steps": [
+          "השתמש בחומר שצילמת במודולים הקודמים; השאר את קובצי המקור ללא מחיקה.",
+          "בחר 30 מועמדים והשתמש ב־Compare ו־Survey להשוואה.",
+          "בנה Collection עם שש תמונות ורצף חלופי נוסף.",
+          "התאם חשיפה וצבע במתינות והשווה למקור; אל תסיר או תוסיף פרטים מהותיים.",
+          "כתוב סיבת בחירה לכל תמונה וסיבת הוצאה לשני פריימים חזקים שלא נכנסו."
+        ],
+        "equipment": [
+          "MacBook Pro",
+          "Adobe Lightroom Classic",
+          "חומר קיים מן התרגילים"
+        ],
+        "deliverable": "Collection של שש תמונות, רצף חלופי והחלטות בחירה כתובות.",
+        "criteria": [
+          "אין כפילות של תפקידים",
+          "הפריים החזק משרת את הנושא",
+          "קובצי המקור שמורים",
+          "העיבוד אינו מסתיר מידע מהותי",
+          "בחירת הסדר ניתנת להסבר"
+        ]
+      }
+    },
+    {
+      "moduleKey": "doc-11",
+      "title": "Matt Black: מקום, עוני ומבנה חברתי",
+      "level": "מתקדם",
+      "topic": "מקרה בוחן American Geography",
+      "objective": "לבחון כיצד חזרה, עקביות חזותית וגאוגרפיה קושרות תצלומים לטענה רחבה.",
+      "learning": [
+        "יחס בין מפגש מסוים לבין מערכת חברתית שאינה נראית ישירות.",
+        "תפקיד מקומות, פרטים ודמויות בסדרה אחת.",
+        "השפעת השחור־לבן והקונטרסט על תחושת העולם המתועד.",
+        "קריאה ביקורתית: מה מוכיחה התמונה עצמה ומה מגיע ממחקר וכיתוב."
+      ],
+      "importance": "הניתוח מדגים כיצד פרויקט רחב נבנה מעדויות מקומיות בלי להפוך כל פריים להוכחה מלאה.",
+      "concepts": [
+        {
+          "term": "Visual Consistency",
+          "definition": "אחידות של החלטות חזותיות המסייעת לקרוא גוף עבודה."
+        },
+        {
+          "term": "Social Context",
+          "definition": "המידע החברתי וההיסטורי שמסביב למפגש המתועד."
+        }
+      ],
+      "summary": [
+        "מקום יכול להיות חלק מהטיעון.",
+        "אחידות משפיעה על פרשנות.",
+        "יש להבדיל בין עדות חזותית למידע נלווה."
+      ],
+      "next": "להשוות לגישה של Gordon Parks במסה על פשע וייצוג.",
+      "video": {
+        "id": "0fFrAwzPU7w",
+        "title": "Matt Black American Geography",
+        "channel": "Matt Black",
+        "url": "https://www.youtube.com/watch?v=0fFrAwzPU7w",
+        "durationSeconds": 954,
+        "publishedAt": "2022-11-06",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "Matt Black מציג את American Geography בסרט המשלב את חומרי המסע שלו. מוקד השיעור הוא סדרת הסטילס והמבנה שלה, לא יצירת סרטים.",
+        "why": "מקור של היוצר עצמו על פרויקט ארוך־טווח. הניתוח המצורף ממקד במפורש בתצלומים ולא בטכניקות וידאו.",
+        "sourceUrl": "https://www.youtube.com/watch?v=0fFrAwzPU7w",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 41,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-11",
+      "title": "Gordon Parks: אמירה חברתית דרך בחירה",
+      "level": "מתקדם",
+      "topic": "מקרה בוחן The Atmosphere of Crime",
+      "objective": "לנתח כיצד מרחק, אור וייצוג יכולים לערער דימוי חברתי צפוי.",
+      "learning": [
+        "התבוננות באופן שבו אדם מוצג ולא רק במה שקורה לו.",
+        "זיהוי יחסי אור, סביבה ומרחק במסה צילומית.",
+        "ההבדל בין הנושא המוצהר של הכתבה לבין האמירה העולה מן התמונות.",
+        "קריאת פרשנות אוצרותית מול עדות חזותית בתצלומים עצמם."
+      ],
+      "importance": "תצלום עיתונאי יכול לשרת או לערער תפיסה ציבורית; הבחירות החזותיות הן חלק מהאחריות.",
+      "concepts": [
+        {
+          "term": "Photo Essay Context",
+          "definition": "היחס בין התמונה, הכיתוב, הכתבה וסדר הופעתם."
+        },
+        {
+          "term": "Critical Reading",
+          "definition": "פרשנות המבוססת על פרטים לצד בדיקת הנחות ומידע חסר."
+        }
+      ],
+      "summary": [
+        "ייצוג הוא החלטה.",
+        "אור ומרחק נושאים משמעות.",
+        "אפשר להשוות בין הפרשנות לתמונה עצמה."
+      ],
+      "next": "לבחון את היחס בין תצלום, מצולם והקשר משתנה אצל Susan Meiselas.",
+      "video": {
+        "id": "vIm-ZsDLXjI",
+        "title": "The camera was his weapon of choice | Gordon Parks | UNIQLO ARTSPEAKS",
+        "channel": "The Museum of Modern Art",
+        "url": "https://www.youtube.com/watch?v=vIm-ZsDLXjI",
+        "durationSeconds": 221,
+        "publishedAt": "2020-12-04",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "אוצרת הצילום Sarah Meister מ־MoMA קוראת תצלומים מתוך The Atmosphere of Crime של Gordon Parks.",
+        "why": "ניתוח קצר וממוקד של עבודה מזוהה, ממקור מוזיאלי מקצועי, המתאים לקריאה חוזרת של הפרטים.",
+        "sourceUrl": "https://www.youtube.com/watch?v=vIm-ZsDLXjI",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 42,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-11",
+      "title": "Susan Meiselas: לתמונה יש חיים אחרי הצילום",
+      "level": "מתקדם",
+      "topic": "מקרה בוחן תיעוד והקשר",
+      "objective": "להבין כיצד משמעות תצלום משתנה דרך שימוש, עדות וחזרה לאנשים ולמקומות.",
+      "learning": [
+        "הקשר בין מפגש הצילום לבין הדרך שבה הדימוי מופץ ונקרא.",
+        "תפקיד עדויות וקולות הנלווים לתצלום.",
+        "מתח בין עדות היסטורית לבין חיי היומיום של האדם המצולם.",
+        "הצורך לבדוק מה התצלום אינו מספר במקום להסתפק באייקון המוכר."
+      ],
+      "importance": "אחריות הצלם אינה מסתיימת ברגע הלחיצה, במיוחד כשדימוי מייצג אירוע או קהילה לאורך שנים.",
+      "concepts": [
+        {
+          "term": "Recontextualization",
+          "definition": "שינוי משמעות באמצעות מסגרת, זמן או שימוש חדשים."
+        },
+        {
+          "term": "Testimony",
+          "definition": "עדות המוסיפה קול והקשר לתצלום בלי להחליף אותו."
+        }
+      ],
+      "summary": [
+        "שימוש משנה קריאה.",
+        "קולות נוספים מעמיקים הקשר.",
+        "תמונה מוכרת אינה סיפור שלם."
+      ],
+      "next": "להשוות למבט מתוך קהילה ומשפחה בעבודתה של LaToya Ruby Frazier.",
+      "video": {
+        "id": "ip4EC11_Z7Q",
+        "title": "Susan Meiselas",
+        "channel": "National Gallery of Art",
+        "url": "https://www.youtube.com/watch?v=ip4EC11_Z7Q",
+        "durationSeconds": 505,
+        "publishedAt": "2018-03-02",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "National Gallery of Art מציג את עבודתה של Susan Meiselas במסגרת סדרת Women Behind the Camera.",
+        "why": "מקור מוזיאלי ראשוני קצר שמאפשר לבחון את המבט התיעודי ואת הקשרי התמונות בלי מדריך נוסחאות.",
+        "sourceUrl": "https://www.youtube.com/watch?v=ip4EC11_Z7Q",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 43,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-11",
+      "title": "LaToya Ruby Frazier: משפחה, קהילה ומבני כוח",
+      "level": "מתקדם",
+      "topic": "מקרה בוחן צילום חברתי שיתופי",
+      "objective": "לנתח כיצד סיפור אישי יכול לפגוש שאלות של בריאות, עבודה והיסטוריה חברתית.",
+      "learning": [
+        "צילום מתוך קרבה והיכרות לעומת מבט מבקר מבחוץ.",
+        "יחס בין דיוקן, מרחב מגורים ותהליכים חברתיים רחבים.",
+        "הצבת השאלה מי מדבר ומי מחזיק בכוח ההצגה.",
+        "בניית מסקנות מתוך כמה תצלומים והקשר, לא מתוך סמל יחיד."
+      ],
+      "importance": "המקרה מרחיב את הצילום הדוקומנטרי מעבר לחיפוש אירוע חריג ומחזק חשיבה על חיי יומיום וקהילה.",
+      "concepts": [
+        {
+          "term": "Community Narrative",
+          "definition": "סיפור שנקודת המבט הקהילתית והקשרים שבתוכה מהותיים להבנתו."
+        },
+        {
+          "term": "Structural Context",
+          "definition": "מערכות חברתיות וכלכליות המשפיעות על חייהם של אנשים מסוימים."
+        }
+      ],
+      "summary": [
+        "אישי וחברתי יכולים להתחבר.",
+        "קרבה משנה את שאלות הצילום.",
+        "ייצוג דורש תשומת לב למי שמדבר."
+      ],
+      "next": "להגדיר פרויקט עצמאי הנובע מסקרנות ומגישה אמיתית שלך.",
+      "video": {
+        "id": "m1q3EqvDzXM",
+        "title": "LaToya Ruby Frazier in Conversation with Dawoud Bey",
+        "channel": "Aperture",
+        "url": "https://www.youtube.com/watch?v=m1q3EqvDzXM",
+        "durationSeconds": 4454,
+        "publishedAt": "2018-03-22",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "LaToya Ruby Frazier בשיחה עם Dawoud Bey ב־Aperture על עבודתה הצילומית ומבטה החברתי.",
+        "why": "שיחה ממושכת בין יוצרים מקצועיים, עם עומק רעיוני החיוני לשלב המתקדם של המסלול.",
+        "sourceUrl": "https://www.youtube.com/watch?v=m1q3EqvDzXM",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 44,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills",
+      "exercise": {
+        "title": "שאלה דומה, שפה משלך",
+        "goal": "להעביר עיקרון מעבודת אמן למצב מקומי בלי לשחזר את הדימוי שלו.",
+        "steps": [
+          "בחר עיקרון אחד מתוך מקרי הבוחן: קשר בין בית לחברה, מרחק מכבד, רצף או שיתוף המצולמים.",
+          "רשום מה העיקרון משרת מבחינת משמעות, לא רק מראה.",
+          "צלם ארבע תמונות בסביבה נגישה בירושלים שעונות לשאלה משלך.",
+          "השווה את החלטותיך למקור: מה אימצת, מה שינית ומה נובע מן ההקשר המקומי."
+        ],
+        "equipment": [
+          "Sony A7 V עם 24–70mm או 70–200mm לפי מידת הקרבה המתאימה",
+          "ללא צורך בציוד נוסף"
+        ],
+        "deliverable": "ארבע תמונות ופסקת השוואה הכוללת קרדיט והפניה למקור ההשראה.",
+        "criteria": [
+          "יש שאלה אישית",
+          "ההשראה מוסברת ולא מועתקת",
+          "התצלומים מוסיפים הקשר מקומי",
+          "הפרשנות מבוססת על פרטים שאפשר לראות"
+        ]
+      }
+    },
+    {
+      "moduleKey": "doc-12",
+      "title": "גמר: לבחור שאלה ולנסח כוונה",
+      "level": "מתקדם",
+      "topic": "פיתוח פרויקט אישי",
+      "objective": "לנסח פרויקט נגיש ומסוים שמבטא סקרנות ולא רק חיקוי של עבודות שנלמדו.",
+      "learning": [
+        "בחירת נושא שאפשר לבנות אליו קשר ולחזור אליו.",
+        "ניסוח שאלה, מניע אישי וקהל אפשרי.",
+        "חיבור מקור השראה לעיקרון עבודה בלי לשחזר את התמונה שלו.",
+        "הגדרת גבולות גישה, הסכמה ושימוש לפני תחילת הסבבים."
+      ],
+      "importance": "פרויקט בר־ביצוע נשען על קשר, כוונה וזמן ולא על רכישת ציוד או בחירת אתר אקזוטי.",
+      "concepts": [
+        {
+          "term": "Personal Project",
+          "definition": "גוף עבודה שהנושא והגישה שלו נובעים מהשאלות והמחויבות של הצלם."
+        },
+        {
+          "term": "Research Question",
+          "definition": "שאלה פתוחה שהצילום והמחקר מבקשים לחקור."
+        }
+      ],
+      "summary": [
+        "גישה מתמשכת חשובה מריגוש חד־פעמי.",
+        "הכוונה משאירה מקום לגילוי.",
+        "השאלה צריכה להיות ניתנת לצילום."
+      ],
+      "next": "ללמוד כיצד פרויקט רחוב מתפתח באמצעות עבודה ובחירה חוזרות.",
+      "video": {
+        "id": "pYRCDtCrXcU",
+        "title": "How to Find Your Personal Photography Project | B&H Event Space",
+        "channel": "B&H Photo Video Pro Audio",
+        "url": "https://www.youtube.com/watch?v=pYRCDtCrXcU",
+        "durationSeconds": 3794,
+        "publishedAt": "2020-03-27",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "Dotan Saguy מציג גישה למציאת פרויקט אישי מתוך עניין, סיפור ותשוקה לצילום רחוב.",
+        "why": "גשר ברור מהשראה למסגרת עבודה עצמאית, עם ניסיון של יוצר פרויקטים וספרים.",
+        "sourceUrl": "https://www.youtube.com/watch?v=pYRCDtCrXcU",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 45,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-12",
+      "title": "גמר: סבבי צילום, פערים וחזרה",
+      "level": "מתקדם",
+      "topic": "איטרציה בשטח",
+      "objective": "לנהל מחזורי צילום וסקירה כך שכל חזרה לשטח תענה על שאלה שהתעוררה בחומר.",
+      "learning": [
+        "הבדל בין צבירת עוד תמונות לבין העמקת גוף העבודה.",
+        "יצירת רשימת פערים אחרי סקירה: קשרים, מידע או מצבים שטרם נראו.",
+        "עדכון תכנון הצילום תוך שמירה על פתיחות למקריות.",
+        "תיעוד שינויי הכוונה והיחסים בין תחילת העבודה לסיומה."
+      ],
+      "importance": "הפרויקט מתחזק כאשר העריכה חוזרת ומשפיעה על הצילום הבא במקום להידחות לסוף.",
+      "concepts": [
+        {
+          "term": "Working Edit",
+          "definition": "עריכה זמנית שמטרתה ללמוד מהחומר ולכוון המשך צילום."
+        },
+        {
+          "term": "Iteration",
+          "definition": "סבב נוסף הנבנה מתוך משוב וממצאים מהסבב הקודם."
+        }
+      ],
+      "summary": [
+        "כל סבב צריך להוסיף ידע.",
+        "פערים מכוונים חזרה.",
+        "שינוי כיוון יכול להעיד על למידה."
+      ],
+      "next": "לבחון את המועמדים במילים ברורות ולבחור 10–15 תמונות לסדרה.",
+      "video": {
+        "id": "sJchbw5I1zU",
+        "title": "From Street Photography to a Successfully Published Book | Dotan Saguy",
+        "channel": "B&H Photo Video Pro Audio",
+        "url": "https://www.youtube.com/watch?v=sJchbw5I1zU",
+        "durationSeconds": 2927,
+        "publishedAt": "2017-11-09",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "Dotan Saguy מתאר את ההתפתחות מצילום רחוב לספר שפורסם, כמקרה בוחן להתמדה ולבניית גוף עבודה.",
+        "why": "המשך מקצועי ממוקד לפרויקט אישי, עם תהליך אמיתי שאפשר להשוות אליו את סבבי העבודה שלך.",
+        "sourceUrl": "https://www.youtube.com/watch?v=sJchbw5I1zU",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 46,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-12",
+      "title": "גמר: ביקורת ובחירה לסדרה מצומצמת",
+      "level": "מתקדם",
+      "topic": "Critique and Final Edit",
+      "objective": "לבחור 10–15 תצלומים ולהצדיק כל אחד לפי תפקידו ולא לפי זיכרון הצילום.",
+      "learning": [
+        "תיאור מה רואים לפני קביעה אם התמונה טובה.",
+        "דיון בכוונה, מבנה, קשר ותגובה רגשית בעזרת פרטים מהתצלום.",
+        "הפרדה בין העדפה אישית לבין בעיה בסיפור או בייצוג.",
+        "בניית שתי חלופות רצף והסרת תמונות יפות שאינן מוסיפות לסדרה."
+      ],
+      "importance": "שפה ביקורתית מדויקת מאפשרת להחליף תגובות כלליות בהחלטות עריכה שאפשר להסביר ולשפר.",
+      "concepts": [
+        {
+          "term": "Constructive Critique",
+          "definition": "משוב שמבוסס על פרטים, כוונה והשפעה ומאפשר החלטה הבאה."
+        },
+        {
+          "term": "Final Edit",
+          "definition": "בחירה מצומצמת של תצלומים שכל אחד מהם חיוני לגוף העבודה."
+        }
+      ],
+      "summary": [
+        "תיאור קודם לשיפוט.",
+        "הטיעון נשען על פרטים.",
+        "הוצאה של תמונה יכולה לחזק סדרה."
+      ],
+      "next": "לחבר את הרצף לטקסט מלווה ולהצגה עקבית.",
+      "video": {
+        "id": "46KOBAs9oPE",
+        "title": "Learn the Language of Photography Through Critique |  Eileen Rafferty",
+        "channel": "B&H Photo Video Pro Audio",
+        "url": "https://www.youtube.com/watch?v=46KOBAs9oPE",
+        "durationSeconds": 5173,
+        "publishedAt": "2017-09-18",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "Eileen Rafferty מלמדת שפה לדיון בתצלומים ומשוב בונה על עבודות צילום.",
+        "why": "מספק מסגרת לביקורת עצמית לפני עריכת הגמר, ולא דירוג או מבחן טכני.",
+        "sourceUrl": "https://www.youtube.com/watch?v=46KOBAs9oPE",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 47,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills"
+    },
+    {
+      "moduleKey": "doc-12",
+      "title": "גמר: טקסט, רצף והצגת גוף העבודה",
+      "level": "מתקדם",
+      "topic": "הצגת סדרה דוקומנטרית",
+      "objective": "להציג את הסדרה בצורה קריאה עם טקסט וכיתובים שמוסיפים הקשר בלי להכתיב כל תחושה.",
+      "learning": [
+        "בחינת היחס בין תמונות פתיחה וסיום לבין הרושם הכולל.",
+        "טקסט מלווה המסביר נושא, כוונה, מקום וגבולות התהליך.",
+        "כיתובים שמבדילים בין עובדה, פרשנות והנחיה שניתנה למצולם.",
+        "הכנת הצגה דיגיטלית עקבית ושמירת גרסה סופית לצד מקורות וגרסאות קודמות."
+      ],
+      "importance": "אופן ההצגה משפיע על הקריאה ועל אמינות העבודה; אין צורך בספר מודפס כדי להשלים סדרה מקצועית.",
+      "concepts": [
+        {
+          "term": "Artist Statement",
+          "definition": "טקסט המסביר את השאלה, המניע והגישה של גוף העבודה."
+        },
+        {
+          "term": "Caption",
+          "definition": "טקסט עובדתי הנלווה לתצלום ומוסיף מידע שאינו נראה בפריים."
+        }
+      ],
+      "summary": [
+        "הטקסט מוסיף הקשר.",
+        "כיתוב נבדק כעובדה.",
+        "סדרה שלמה אינה מחייבת פרסום או רכישה."
+      ],
+      "next": "אפשר לחזור לתרגיל הגמר, לסמן צפייה ותרגיל בנפרד ולשמור גרסה נוספת לאחר משוב.",
+      "video": {
+        "id": "YSsuHHugLNQ",
+        "title": "Making your Photobook: Lessons Learned and Shared | Meryl Meisler",
+        "channel": "B&H Photo Video Pro Audio",
+        "url": "https://www.youtube.com/watch?v=YSsuHHugLNQ",
+        "durationSeconds": 2221,
+        "publishedAt": "2017-05-30",
+        "language": "אנגלית",
+        "level": "מתקדם",
+        "description": "Meryl Meisler משתפת לקחים מתכנון, עריכה והצגה של ספרי צילום המבוססים על גופי עבודה מתמשכים.",
+        "why": "מקרה מקצועי המחבר בין חומר מצולם להצגה שלמה; היישום בקורס יכול להיות דיגיטלי ואינו דורש הפקת ספר.",
+        "sourceUrl": "https://www.youtube.com/watch?v=YSsuHHugLNQ",
+        "verification": {
+          "checkedAt": "2026-11-06",
+          "metadata": true,
+          "availability": "OK; listed as available in Israel by YouTube watch-page metadata",
+          "embeddable": true,
+          "method": "YouTube public watch-page player response: videoDetails, microformat and playabilityStatus. Topic reviewed through official descriptions and linked institutional pages; not a full viewing of each lecture."
+        }
+      },
+      "references": [],
+      "software": "ללא",
+      "localNumber": 48,
+      "prerequisitesText": "השיעורים הקודמים במסלול לפי הסדר.",
+      "scope": "stills",
+      "exercise": {
+        "title": "סדרה דוקומנטרית שלמה",
+        "goal": "ליצור אמירה מצולמת המבוססת על מחקר ומפגש מתמשך, ללא חובת פרסום פומבי.",
+        "steps": [
+          "בחר נושא נגיש ובטוח שאפשר לחזור אליו ונסח הצהרת כוונות בת 150–250 מילים.",
+          "אסוף שלושה מקורות השראה או הקשר, עם קרדיט ופרטי מקור, והגדר הסכמה וגבולות גישה.",
+          "תכנן לפחות שלושה סבבי צילום, עם מרווח שמאפשר צפייה בחומר לפני הסבב הבא.",
+          "לאחר כל סבב בחר מועמדים, כתוב מה חסר ועדכן את תכנון החזרה.",
+          "בחר 10–15 תצלומים, בנה שתי חלופות רצף והסר תמונות שחוזרות על אותו תפקיד.",
+          "בצע עיבוד עקבי ב־Lightroom Classic, שמור RAW וגרסאות ואל תשנה תוכן תיעודי.",
+          "כתוב טקסט מלווה וכיתובים עובדתיים; ציין פורטרטים מבוימים או מגבלות גישה כשזה רלוונטי.",
+          "הצג את הסדרה כתיקייה ממוספרת, PDF או מצגת לבחירתך; אין דרישה להדפיס, לקנות ציוד או לפרסם."
+        ],
+        "equipment": [
+          "Sony A7 V",
+          "24–70mm כעדשה מרכזית; 70–200mm כאשר המרחק משרת את הסיפור",
+          "Lightroom Classic ו־MacBook הקיימים"
+        ],
+        "deliverable": "10–15 תמונות סופיות ברצף, הצהרת כוונות, טקסט מלווה, כיתובים ותיעוד קצר של השינויים בין סבבי הצילום.",
+        "criteria": [
+          "כוונה ניתנת לזיהוי בתמונות",
+          "כל פריים מוסיף דבר אחר",
+          "קיימים הקשר, רגעים אנושיים ופרטים תומכים",
+          "הסדרה אינה נשענת על סטריאוטיפים",
+          "העריכה והכיתובים אמינים",
+          "ניכרת התפתחות בעקבות חזרה לשטח",
+          "הוצגו מקורות, הסכמות ומגבלות רלוונטיות"
+        ]
+      }
+    }
+  ],
+  "verificationDisclaimer": "אומתו כותרות, ערוצים, תאריכים, משכים, מצב OK והרשאת הטמעה לפי מטא־דאטה של עמודי YouTube ב־6.11.2026. ההתאמה הפדגוגית נבדקה בתיאורי היוצרים, בפרקים ובמקורות מוסדיים; לא בוצעה צפייה מלאה בכל ההרצאות. הזמינות וההטמעה עשויות להשתנות."
+}
