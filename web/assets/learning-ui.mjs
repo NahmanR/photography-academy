@@ -1,3 +1,4 @@
+import {planLabel} from './plan-ui.mjs';
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#039;');
 const norm=x=>String(x||'').normalize('NFKD').toLowerCase().replace(/[\u0591-\u05c7]/g,'').trim();
 const url=x=>{try{const u=new URL(x);return u.protocol==='https:'?u.href:'';}catch{return '';}};
@@ -148,6 +149,7 @@ export function createLearningUI(ctx) {
       '<details '+(ctx.storage.options.localOnly?'open':'')+'><summary>עותקים מקומיים</summary>'+backups.local.slice().reverse().slice(0,20).map(b=>'<div class="snapshot-row"><span>'+esc(b.reason)+' · '+new Date(b.createdAt).toLocaleString('he-IL')+'</span>'+(b.data?.progress?button('preview-backup','עיון ושחזור','data-id="'+esc(b.id)+'"'):'')+button('download-local','הורדה','data-id="'+esc(b.id)+'"')+'</div>').join('')+'</details></div>';
   }
   function recordLabel(key) {
+    if(key.startsWith('work:plan-'))return planLabel(key.slice(5));
     if(key.startsWith('work:ps-quiz-')||key.startsWith('work:psv2-quiz-'))return 'בדיקת הבנה ב־Photoshop';
     if(key.startsWith('work:ps-image-'))return 'תמונת תצוגה ב־Photoshop';
     const parts=key.split(':'),kind=parts[0],lesson=ctx.lessons.find(l=>l.number===Number(parts[1]));
@@ -156,6 +158,9 @@ export function createLearningUI(ctx) {
     return ({conflict:'גרסאות שנשמרו לבדיקה',work:'רשומה במחברת הצלם',setting:'העדפת תצוגה',bookmark:'פריט שמור',resume:'נקודת המשך',device:'העדפת מכשיר'}[kind]||'פריט אישי');
   }
   function recordText(value) {
+    if(value?.type==='plan-task')return [value.custom?.title,value.done?'בוצע':'',value.removed?'הוסר':'',Number.isInteger(value.week)?'שבוע '+(value.week+1):'',value.note].filter(Boolean).join(' · ')||'לא בוצע';
+    if(value?.type==='plan-settings')return 'תאריך התחלה '+value.start;
+    if(value?.type==='plan-shift')return 'יום עבודה '+value.date;
     if(value?.type==='photoshop-image')return 'עותק תצוגה · '+(value.side==='before'?'לפני':'אחרי')+' · שיעור '+value.lessonId+' · '+value.width+'×'+value.height;
     if(value?.type==='photoshop-quiz')return 'תשובות שנשמרו: '+Object.entries(value.answers||{}).map(([q,a])=>'שאלה '+(Number(q)+1)+': אפשרות '+(Number(a)+1)).join(' · ')+(value.checked?' · נבדקו':' · טרם נבדקו');
     if(value?.source && value?.key)return recordLabel(value.key)+'\nגרסה מקומית: '+recordText(value.local)+'\nגרסה נוספת: '+recordText(value.remote);

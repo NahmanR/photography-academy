@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 const root=path.resolve(import.meta.dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
-const MODULES=['edition','state-core','claude-cloud','github-cloud','storage','learning-ui','photoshop-continuity','photoshop-ui'];
+const MODULES=['edition','state-core','claude-cloud','github-cloud','storage','plan-data','plan-scenes','plan-ui','learning-ui','photoshop-continuity','photoshop-ui'];
 const DATA=['course-data.js','expansion-data.js','enhancements.js','photoshop-data.js','photoshop-photo.js'];
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const inline=code=>code.replace(/<\/script/gi,'<\\/script').replace(/<!--/g,'<\\!--');
@@ -49,6 +49,7 @@ export function build(edition) {
   <link rel="icon" href="${icon}">
   <style>${read('web/assets/styles.css')}</style>
   <style>${read('web/assets/photoshop.css')}</style>
+  <style>${read('web/assets/plan.css')}</style>
   <script>
     (() => {
       try {

@@ -1,0 +1,63 @@
+/* Semester-break board: one frame, one task, everything else folded. */
+@media(min-width:901px){.workspace.plan-view{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"main"!important}.workspace.plan-view .side-nav{display:none!important}}
+.plan-page{--paper:#262b35;--pencil:#8a94a6;max-width:1180px}
+:root[data-theme="light"] .plan-page{--paper:#fff;--pencil:#8a93a3}
+.plan-head{display:flex;gap:24px;align-items:flex-start;justify-content:space-between;margin-block-end:24px}
+.plan-head p{margin:0}.plan-head h1{margin:2px 0 6px}
+.plan-stage{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,52px);align-items:center}
+.plan-scene{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--paper,#262b35)}
+.plan-scene .s{fill:var(--paper);stroke:var(--pencil);stroke-width:1.2;stroke-linejoin:round}
+.plan-scene .l{fill:none;stroke:var(--pencil);stroke-width:1.2;stroke-linecap:round}
+.plan-scene .g{display:none}
+.plan-scene .on .s{fill:var(--c);stroke:none}.plan-scene .on .l{stroke:var(--c);stroke-width:var(--w)}.plan-scene .on .g{display:block;fill:var(--c)}
+.plan-scene .fresh{animation:plan-paint 900ms ease-out}@keyframes plan-paint{from{opacity:0}}
+.plan-frame{margin:0}.plan-frame .plan-scene{border-radius:var(--radius);box-shadow:0 0 0 1px var(--line)}
+.plan-frame figcaption{margin-block-start:10px;color:var(--muted);font-size:.88rem}
+.plan-now{display:grid;gap:18px;justify-items:start}
+.plan-mode .segmented-button{min-height:44px;padding:4px 18px;font-size:.92rem;font-weight:700}
+.plan-mode .segmented-button.is-active{background:var(--accent-soft);border-color:var(--accent-border);color:var(--accent-strong)}
+.plan-task h2{margin:4px 0 8px}.plan-task p{margin:0;max-width:46ch}
+.plan-kind{color:var(--accent-strong);font-size:.88rem;font-weight:700}
+.plan-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.plan-page .button{min-height:44px}
+.plan-now .plan-actions .button.primary{min-height:48px;padding-inline:24px;font-size:.98rem}
+.plan-days{display:flex;flex-wrap:wrap;gap:4px;align-items:center;color:var(--muted);font-size:.84rem}.plan-days span{margin-inline-end:6px}
+.plan-days button{width:40px;height:44px;padding:0;border:1px solid transparent;border-radius:10px;background:none;color:var(--muted-strong);font-size:.88rem;cursor:pointer}
+.plan-days button:hover{background:var(--surface-raised)}.plan-days .is-today{border-color:var(--line)}.plan-days [aria-pressed=true]{background:var(--surface-raised);border-color:var(--accent-border);color:var(--accent-strong);font-weight:800}
+.plan-tip{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0;color:var(--muted-strong);font-size:.88rem}
+.plan-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,1.4vw,16px);margin-block-start:40px}
+.plan-strip button{display:grid;gap:8px;align-content:start;padding:0;border:0;background:none;color:var(--muted-strong);font-size:.88rem;text-align:start;cursor:pointer}
+.plan-strip .plan-scene{border-radius:8px;box-shadow:0 0 0 1px var(--line)}.plan-strip button:hover .plan-scene{box-shadow:0 0 0 2px var(--muted)}
+.plan-strip [aria-current] .plan-scene{box-shadow:0 0 0 2px var(--accent)}.plan-strip [aria-current]{color:var(--text)}
+.plan-ticks{display:flex;gap:3px}.plan-ticks i{flex:1;height:4px;border-radius:2px;background:var(--line)}.plan-ticks .on{background:var(--success)}
+.plan-film{margin:10px 0 0;text-align:end}
+.plan-list{margin-block-start:36px}.plan-list>p{margin:0 0 8px;font-size:.88rem}.plan-list-head{display:flex;gap:16px;align-items:baseline;justify-content:space-between;margin-block-end:8px}.plan-list-head h2{margin:0}
+.plan-list ul{margin:0 0 8px;padding:0;list-style:none}
+.plan-row{border-block-end:1px solid var(--line-soft)}.plan-line{display:flex;align-items:center}
+.plan-check{display:grid;flex:0 0 44px;height:52px;padding:0;place-items:center;border:0;background:none;cursor:pointer}
+.plan-check .icon{width:24px;height:24px;padding:3px;border:2px solid var(--muted);border-radius:50%;color:transparent;flex:none}.plan-check:hover .icon{border-color:var(--success)}
+.plan-check[aria-checked=true] .icon{border-color:var(--success);background:var(--success);color:var(--bg)}
+.plan-open{display:grid;grid-template-columns:118px minmax(0,1fr) auto 18px;flex:1;gap:12px;align-items:center;min-width:0;min-height:56px;padding:6px 4px;border:0;background:none;text-align:start;cursor:pointer}
+.plan-open:hover .plan-name{color:var(--accent-strong)}.plan-name{font-weight:600;overflow-wrap:anywhere}.plan-name small,.plan-meta small{color:var(--muted);font-weight:400;font-size:.82rem}
+.plan-meta{color:var(--muted);font-size:.86rem;text-align:end;white-space:nowrap}.plan-meta small{display:block}
+.plan-open>.icon,.plan-topic>button>.icon{width:18px;height:18px;color:var(--muted);transition:transform var(--ease)}[aria-expanded=true]>.icon{transform:rotate(-90deg)}
+.is-done .plan-name{color:var(--muted);font-weight:400}
+.plan-details{max-width:74ch;padding:4px 44px 24px 12px}.plan-details p{margin:0 0 14px}.plan-details h4{margin:0 0 6px;font-size:.95rem}
+.plan-details ol,.plan-details ul{margin:0 0 16px;padding-inline-start:20px;list-style:revert}.plan-details li{margin-block-end:4px}
+.plan-prompt{margin-block-end:14px}.plan-prompt summary{min-height:44px;padding-block:10px;color:var(--accent-strong);cursor:pointer}.plan-prompt pre{margin:0;padding:14px;border-radius:10px;background:var(--surface-raised);font:inherit;font-size:.92rem;white-space:pre-wrap;overflow-wrap:anywhere;text-align:left}
+.plan-field{display:grid;gap:6px;margin-block:14px;color:var(--muted-strong);font-size:.88rem}.plan-field textarea,.plan-field .plan-input,.plan-field .select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font-size:1rem;resize:vertical}
+.plan-actions.quiet{justify-content:space-between;color:var(--muted);font-size:.86rem}.plan-actions.quiet .select{width:auto;max-width:210px;min-height:44px}
+.plan-topic{border-block-end:1px solid var(--line-soft)}.plan-topic>button{display:grid;grid-template-columns:minmax(0,1fr) auto 18px;gap:12px;align-items:center;width:100%;min-height:56px;padding:6px 4px;border:0;background:none;font-weight:600;text-align:start;cursor:pointer}.plan-topic>button:hover{color:var(--accent-strong)}.plan-topic small{color:var(--muted);font-size:.86rem;font-weight:400}
+.plan-topic ul{padding-inline-start:12px}.plan-topic .plan-open{grid-template-columns:minmax(0,1fr) auto 18px}.plan-topic .plan-line .plan-kind{display:none}.plan-topic .plan-row:last-child{border:0}
+.plan-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.plan-removed{margin:0;padding:0;list-style:none}.plan-removed li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding-block:6px}
+.home-resume.plan-home{border-color:var(--line);background:var(--surface)}
+.plan-cinema{--paper:#262b35;--pencil:#8a94a6;background:#000}.plan-cinema section{display:grid;gap:18px;justify-items:center;width:min(1100px,100%)}.plan-screen{width:100%;overflow:hidden}.plan-screen .plan-scene{animation:plan-push 2.8s linear}.plan-cinema p{margin:0;color:#f2f3f5;font-size:1.15rem;text-align:center}@keyframes plan-push{to{transform:scale(1.035)}}
+@media(max-width:900px){.plan-stage{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){
+  .plan-head{gap:12px;margin-block-end:18px}.plan-stage{gap:22px}.plan-now{justify-items:stretch}.plan-mode{display:grid;grid-template-columns:1fr 1fr}
+  .plan-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}.plan-days span{grid-column:1/-1}.plan-days button{width:auto}
+  .plan-strip{margin-block-start:30px}.plan-strip-name span{display:none}.plan-strip button{text-align:center}.plan-ticks{gap:2px}
+  .plan-open{grid-template-columns:minmax(0,1fr) auto 18px;gap:2px 10px}.plan-open .plan-kind{grid-column:1/-1;font-size:.8rem}.plan-open .plan-name{grid-column:1}.plan-topic .plan-open{gap:10px}
+  .plan-details{padding-inline:8px}
+}
+@media(prefers-reduced-motion:reduce){.plan-scene .fresh,.plan-screen .plan-scene{animation:none}}
+@media print{.plan-now,.plan-film,.plan-actions{display:none}}

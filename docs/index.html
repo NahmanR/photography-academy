@@ -3093,6 +3093,70 @@ a.segment-button { display: inline-flex; gap: 5px; align-items: center; text-dec
 .ps-legacy>summary{font-size:18px;font-weight:600;cursor:pointer}.ps-legacy-record{padding:16px 0;border-top:1px solid var(--line-soft)}
 .ps-legacy-record details{margin:10px 0}.ps-legacy-record .ps-image-button{max-width:400px;margin:12px 0}.ps-legacy-record img{max-width:100%;height:auto}
 </style>
+  <style>/* Semester-break board: one frame, one task, everything else folded. */
+@media(min-width:901px){.workspace.plan-view{grid-template-columns:minmax(0,1fr)!important;grid-template-areas:"main"!important}.workspace.plan-view .side-nav{display:none!important}}
+.plan-page{--paper:#262b35;--pencil:#8a94a6;max-width:1180px}
+:root[data-theme="light"] .plan-page{--paper:#fff;--pencil:#8a93a3}
+.plan-head{display:flex;gap:24px;align-items:flex-start;justify-content:space-between;margin-block-end:24px}
+.plan-head p{margin:0}.plan-head h1{margin:2px 0 6px}
+.plan-stage{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,52px);align-items:center}
+.plan-scene{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--paper,#262b35)}
+.plan-scene .s{fill:var(--paper);stroke:var(--pencil);stroke-width:1.2;stroke-linejoin:round}
+.plan-scene .l{fill:none;stroke:var(--pencil);stroke-width:1.2;stroke-linecap:round}
+.plan-scene .g{display:none}
+.plan-scene .on .s{fill:var(--c);stroke:none}.plan-scene .on .l{stroke:var(--c);stroke-width:var(--w)}.plan-scene .on .g{display:block;fill:var(--c)}
+.plan-scene .fresh{animation:plan-paint 900ms ease-out}@keyframes plan-paint{from{opacity:0}}
+.plan-frame{margin:0}.plan-frame .plan-scene{border-radius:var(--radius);box-shadow:0 0 0 1px var(--line)}
+.plan-frame figcaption{margin-block-start:10px;color:var(--muted);font-size:.88rem}
+.plan-now{display:grid;gap:18px;justify-items:start}
+.plan-mode .segmented-button{min-height:44px;padding:4px 18px;font-size:.92rem;font-weight:700}
+.plan-mode .segmented-button.is-active{background:var(--accent-soft);border-color:var(--accent-border);color:var(--accent-strong)}
+.plan-task h2{margin:4px 0 8px}.plan-task p{margin:0;max-width:46ch}
+.plan-kind{color:var(--accent-strong);font-size:.88rem;font-weight:700}
+.plan-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.plan-page .button{min-height:44px}
+.plan-now .plan-actions .button.primary{min-height:48px;padding-inline:24px;font-size:.98rem}
+.plan-days{display:flex;flex-wrap:wrap;gap:4px;align-items:center;color:var(--muted);font-size:.84rem}.plan-days span{margin-inline-end:6px}
+.plan-days button{width:40px;height:44px;padding:0;border:1px solid transparent;border-radius:10px;background:none;color:var(--muted-strong);font-size:.88rem;cursor:pointer}
+.plan-days button:hover{background:var(--surface-raised)}.plan-days .is-today{border-color:var(--line)}.plan-days [aria-pressed=true]{background:var(--surface-raised);border-color:var(--accent-border);color:var(--accent-strong);font-weight:800}
+.plan-tip{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:0;color:var(--muted-strong);font-size:.88rem}
+.plan-strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(6px,1.4vw,16px);margin-block-start:40px}
+.plan-strip button{display:grid;gap:8px;align-content:start;padding:0;border:0;background:none;color:var(--muted-strong);font-size:.88rem;text-align:start;cursor:pointer}
+.plan-strip .plan-scene{border-radius:8px;box-shadow:0 0 0 1px var(--line)}.plan-strip button:hover .plan-scene{box-shadow:0 0 0 2px var(--muted)}
+.plan-strip [aria-current] .plan-scene{box-shadow:0 0 0 2px var(--accent)}.plan-strip [aria-current]{color:var(--text)}
+.plan-ticks{display:flex;gap:3px}.plan-ticks i{flex:1;height:4px;border-radius:2px;background:var(--line)}.plan-ticks .on{background:var(--success)}
+.plan-film{margin:10px 0 0;text-align:end}
+.plan-list{margin-block-start:36px}.plan-list>p{margin:0 0 8px;font-size:.88rem}.plan-list-head{display:flex;gap:16px;align-items:baseline;justify-content:space-between;margin-block-end:8px}.plan-list-head h2{margin:0}
+.plan-list ul{margin:0 0 8px;padding:0;list-style:none}
+.plan-row{border-block-end:1px solid var(--line-soft)}.plan-line{display:flex;align-items:center}
+.plan-check{display:grid;flex:0 0 44px;height:52px;padding:0;place-items:center;border:0;background:none;cursor:pointer}
+.plan-check .icon{width:24px;height:24px;padding:3px;border:2px solid var(--muted);border-radius:50%;color:transparent;flex:none}.plan-check:hover .icon{border-color:var(--success)}
+.plan-check[aria-checked=true] .icon{border-color:var(--success);background:var(--success);color:var(--bg)}
+.plan-open{display:grid;grid-template-columns:118px minmax(0,1fr) auto 18px;flex:1;gap:12px;align-items:center;min-width:0;min-height:56px;padding:6px 4px;border:0;background:none;text-align:start;cursor:pointer}
+.plan-open:hover .plan-name{color:var(--accent-strong)}.plan-name{font-weight:600;overflow-wrap:anywhere}.plan-name small,.plan-meta small{color:var(--muted);font-weight:400;font-size:.82rem}
+.plan-meta{color:var(--muted);font-size:.86rem;text-align:end;white-space:nowrap}.plan-meta small{display:block}
+.plan-open>.icon,.plan-topic>button>.icon{width:18px;height:18px;color:var(--muted);transition:transform var(--ease)}[aria-expanded=true]>.icon{transform:rotate(-90deg)}
+.is-done .plan-name{color:var(--muted);font-weight:400}
+.plan-details{max-width:74ch;padding:4px 44px 24px 12px}.plan-details p{margin:0 0 14px}.plan-details h4{margin:0 0 6px;font-size:.95rem}
+.plan-details ol,.plan-details ul{margin:0 0 16px;padding-inline-start:20px;list-style:revert}.plan-details li{margin-block-end:4px}
+.plan-prompt{margin-block-end:14px}.plan-prompt summary{min-height:44px;padding-block:10px;color:var(--accent-strong);cursor:pointer}.plan-prompt pre{margin:0;padding:14px;border-radius:10px;background:var(--surface-raised);font:inherit;font-size:.92rem;white-space:pre-wrap;overflow-wrap:anywhere;text-align:left}
+.plan-field{display:grid;gap:6px;margin-block:14px;color:var(--muted-strong);font-size:.88rem}.plan-field textarea,.plan-field .plan-input,.plan-field .select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--text);font-size:1rem;resize:vertical}
+.plan-actions.quiet{justify-content:space-between;color:var(--muted);font-size:.86rem}.plan-actions.quiet .select{width:auto;max-width:210px;min-height:44px}
+.plan-topic{border-block-end:1px solid var(--line-soft)}.plan-topic>button{display:grid;grid-template-columns:minmax(0,1fr) auto 18px;gap:12px;align-items:center;width:100%;min-height:56px;padding:6px 4px;border:0;background:none;font-weight:600;text-align:start;cursor:pointer}.plan-topic>button:hover{color:var(--accent-strong)}.plan-topic small{color:var(--muted);font-size:.86rem;font-weight:400}
+.plan-topic ul{padding-inline-start:12px}.plan-topic .plan-open{grid-template-columns:minmax(0,1fr) auto 18px}.plan-topic .plan-line .plan-kind{display:none}.plan-topic .plan-row:last-child{border:0}
+.plan-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.plan-removed{margin:0;padding:0;list-style:none}.plan-removed li{display:flex;gap:12px;align-items:center;justify-content:space-between;padding-block:6px}
+.home-resume.plan-home{border-color:var(--line);background:var(--surface)}
+.plan-cinema{--paper:#262b35;--pencil:#8a94a6;background:#000}.plan-cinema section{display:grid;gap:18px;justify-items:center;width:min(1100px,100%)}.plan-screen{width:100%;overflow:hidden}.plan-screen .plan-scene{animation:plan-push 2.8s linear}.plan-cinema p{margin:0;color:#f2f3f5;font-size:1.15rem;text-align:center}@keyframes plan-push{to{transform:scale(1.035)}}
+@media(max-width:900px){.plan-stage{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:680px){
+  .plan-head{gap:12px;margin-block-end:18px}.plan-stage{gap:22px}.plan-now{justify-items:stretch}.plan-mode{display:grid;grid-template-columns:1fr 1fr}
+  .plan-days{display:grid;grid-template-columns:repeat(7,minmax(0,1fr))}.plan-days span{grid-column:1/-1}.plan-days button{width:auto}
+  .plan-strip{margin-block-start:30px}.plan-strip-name span{display:none}.plan-strip button{text-align:center}.plan-ticks{gap:2px}
+  .plan-open{grid-template-columns:minmax(0,1fr) auto 18px;gap:2px 10px}.plan-open .plan-kind{grid-column:1/-1;font-size:.8rem}.plan-open .plan-name{grid-column:1}.plan-topic .plan-open{gap:10px}
+  .plan-details{padding-inline:8px}
+}
+@media(prefers-reduced-motion:reduce){.plan-scene .fresh,.plan-screen .plan-scene{animation:none}}
+@media print{.plan-now,.plan-film,.plan-actions{display:none}}
+</style>
   <script>
     (() => {
       try {
@@ -49774,7 +49838,373 @@ class AcademyStore extends EventTarget {
 
 return {selectSyncOperations,AcademyStore};
 })();
+__academyModules["plan-data.mjs"]=(()=>{
+// The semester-break plan: five weekly themes, each built from the same five steps. General learning content only;
+// what a learner did, wrote, moved or added is saved in the workbench records and never here.
+const PLAN_START='2027-01-24';
+const PLAN_STEPS={learn:'לומדים',plan:'מתכננים',edit:'עורכים',speak:'מדברים אנגלית',shoot:'מצלמים'};
+const talk=(topic,questions)=>`Let's have a spoken conversation in English. My level is B1. You are an interviewer on a film set. Topic: ${topic}
+Ask me one question at a time and wait for my answer. Start with these: ${questions}
+Keep your sentences short. If I get stuck, give me a hint, not the answer.
+Talk for about 6 minutes. Do not correct me during the interview.
+At the end give me: (1) my three most important grammar mistakes, each with a corrected sentence, (2) five useful words for this topic, (3) one sentence to say again until it is correct.`;
+// at: 'work' can be done on a shift with a computer; 'free' needs a camera and free time.
+const PLAN_TOPICS={story:'סיפור ותכנון',shoot:'צילום',edit:'עריכה וצבע',sound:'סאונד',light:'תאורה',photo:'Photoshop',english:'אנגלית'};
+const LE='https://learnenglish.britishcouncil.org/free-resources/';
+const written=(what)=>`I am a film student and my English level is B1. I wrote this text: ${what}
+First tell me what is clear. Then show my five most important mistakes in a list: what I wrote, the correct sentence, and a short rule. Do not rewrite the whole text. Ask me to fix it myself and send it again.
+
+My text:
+`;
+const PLAN_WEEKS=[
+  {id:'w1',title:'סיפור לפני מצלמה',idea:'מישהו רוצה משהו, משהו מפריע, ובסוף משהו השתנה. השבוע בונים את זה בחמישה שוטים.',tasks:[
+    {id:'w1-learn',step:'learn',at:'work',lesson:30,title:'מבנה סיפור: רצון, מכשול ושינוי'},
+    {id:'w1-plan',step:'plan',at:'work',minutes:30,title:'לפרק סצנה של דקה עד שתיים',text:'בוחרים סצנה מסרט שאוהבים וצופים בה פעמיים. בפעם השנייה בלי קול.',
+      steps:['רושמים כל שוט בשורה אחת: גודל, זווית, תנועה, משך.','ליד כל שוט כותבים מה הצופה מגלה בו.','מסמנים את השוט שבו משהו משתנה.','כותבים משפט אחד: מה היה נעלם אם היינו מורידים אותו.'],
+      check:['כל שוט ברשימה מוסיף מידע או רגש','נקודת השינוי מסומנת'],send:'את רשימת השוטים ואת המשפט המסכם.'},
+    {id:'w1-edit',step:'edit',at:'work',minutes:50,title:'סיפור של 30 שניות מחומר קיים',text:'לוקחים חומר מטיול או מצילום ישן ובונים ממנו רצף עם התחלה, אמצע ושינוי. בלי לצלם כלום.',
+      steps:['כותבים לפני שפותחים את Premiere: מי, מה הוא רוצה, מה השתנה.','מסמנים In ו־Out לעשרה קליפים בלבד.','מסדרים שישה עד שמונה על ציר הזמן.','צופים בלי קול ומורידים שוט אחד מיותר.'],
+      check:['אפשר להבין את הסיפור בלי קול','השוט הראשון מציג מקום או אדם','השוט האחרון שונה במשמעות מהראשון'],send:'סרטון של 30 שניות ואת משפט הסיפור.'},
+    {id:'w1-speak',step:'speak',at:'work',minutes:15,title:'להציג רעיון לסרט',text:'שיחה קולית עם AI. מעתיקים את ההנחיה, פותחים מצב קולי ומדברים.',prompt:talk('pitching a short film with no dialogue.','Who is the main character? What does he or she want? What stops them? What is different at the end?'),
+      check:['ענית במשפטים שלמים','סיפרת את הסוף בזמן עבר'],send:'את שלוש הטעויות שקיבלת בסוף.'},
+    {id:'w1-shoot',step:'shoot',at:'free',minutes:60,title:'פעולה אחת בחמישה שוטים',text:'אדם אחד, מקום אחד, פעולה פשוטה כמו הכנת קפה. חצובה, עדשת 24–70, חמישה שוטים בלבד.',
+      steps:['מציירים חמש משבצות עם גודל שוט בכל אחת.','קובעים ציר ונשארים בצד אחד שלו.','מצלמים: רחב, בינוני, תקריב ידיים, תקריב פנים, שוט סיום.','משאירים שלוש שניות לפני הפעולה ואחריה.'],
+      check:['קו 180 נשמר','הגדלים שונים זה מזה באופן ברור','החשיפה ואיזון הלבן קבועים בכל השוטים'],send:'את חמשת הפריימים ואת הסטוריבורד.'}],
+    bank:{story:[31,32,33,{id:'w1-x1',at:'work',minutes:20,title:'שלושה סופים לאותו סיפור',text:'לוקחים את הסיפור מתרגיל העריכה וכותבים לו עוד שני סופים.',steps:['סוף שמח, סוף עצוב וסוף פתוח.','לכל סוף בוחרים שוט אחד שמספיק לספר אותו.','מסמנים את הסוף שהכי פחות צפוי.'],send:'שלושה משפטים ושוט לכל סוף.'}],
+      shoot:[13,14,12,3006,3001],edit:[43,45,{id:'w1-x2',at:'work',minutes:30,title:'להתחיל מהסוף',text:'משכפלים את הסרטון של 30 השניות ופותחים בשוט האחרון.',steps:['השוט האחרון עובר להתחלה.','מסדרים את השאר כך שיסביר איך הגענו לשם.','מקצרים כל שוט שכבר לא נחוץ.'],check:['הסיפור עדיין מובן','הסקרנות גדולה יותר מהגרסה הראשונה'],send:'את שתי הגרסאות.'}],
+      photo:[4013,4015,{id:'w1-x3',at:'work',minutes:30,title:'דף סטוריבורד בשכבות',text:'בונים ב־Photoshop דף של שש משבצות שאפשר למלא מחדש בכל פרויקט.',steps:['קבוצה נפרדת לכל משבצת.','שכבת מסגרת, שכבת תמונה ושכבת טקסט.','שמות ברורים לכל שכבה.','שומרים PSD כתבנית.'],send:'צילום מסך עם חלונית השכבות.'}],
+      english:[{id:'w1-x4',at:'work',minutes:25,title:'לשמור על שיחה: סרטון ותרגילים',text:'שיעור B1 של British Council. מקשיבים, עונים, ואז חוזרים בקול על המשפטים.',url:LE+'speaking/b1/keeping-conversation-going'},{id:'w1-x5',at:'work',minutes:20,title:'תקציר סרט ב־100 מילים',text:'כותבים באנגלית מי הדמות, מה היא רוצה ומה קורה. בזמן הווה.',prompt:written('a 100-word synopsis of a short film.')}]}},
+  {id:'w2',title:'אור שמספר',idea:'אותו אדם ואותו חלון, ושני רגשות שונים. השבוע שולטים בחשיפה ובצד המוצל של הפנים.',tasks:[
+    {id:'w2-learn',step:'learn',at:'work',lesson:7,title:'חשיפה ואיזון לבן בווידאו'},
+    {id:'w2-plan',step:'plan',at:'work',minutes:25,title:'לזהות את האור בשלושה פריימים',text:'עוצרים סרט בשלושה פריימים של פנים, באווירות שונות.',
+      steps:['מסמנים מאיפה האור מגיע לפי הצל של האף.','קובעים אם קצה הצל חד או רך.','מעריכים כמה הצד המוצל כהה מהצד המואר.','כותבים מה האור אומר על הדמות.'],
+      check:['כיוון האור מסומן בכל פריים','הרגש מנומק דרך האור ולא דרך העלילה'],send:'שלושה פריימים עם שורה על כל אחד.'},
+    {id:'w2-edit',step:'edit',at:'work',minutes:45,title:'תיקון חשיפה וצבע לחמישה קליפים',text:'חמישה קליפים מאותו יום. מתקנים, בלי לתת עדיין סגנון.',
+      steps:['פותחים Waveform ו־Vectorscope ב־Lumetri.','מתקנים קודם חשיפה, אחר כך איזון לבן, ובסוף רוויה.','משווים כל קליפ לקליפ שבחרת כבסיס.','בודקים שוב אחרי הפסקה של חמש דקות.'],
+      check:['אין אזור חשוב שרוף או חסום','החומר נראה מאותו יום','לא השתמשת ב־LUT כתחליף לתיקון'],send:'צילום מסך של ציר הזמן עם ה־Scopes, לפני ואחרי.'},
+    {id:'w2-speak',step:'speak',at:'work',minutes:15,title:'להסביר הגדרות ותאורה',text:'שיחה קולית עם AI, כמו הסבר לעוזר צלם.',prompt:talk('explaining my camera settings and my lighting to a camera assistant.','Which shutter speed do you use for video, and why? Where is the window? How do you make the shadow softer? What do you change when the sun moves?'),
+      check:['השתמשת ב־because לפחות פעמיים','הסברת פעולה לפי סדר: first, then, finally'],send:'את שלוש הטעויות שקיבלת בסוף.'},
+    {id:'w2-shoot',step:'shoot',at:'free',minutes:50,title:'פורטרט אחד, שני רגשות',text:'חלון אחד, מנורת בית אחת, ודף לבן או סדין כמחזיר אור.',
+      steps:['מושיבים את האדם בצד החלון ומכבים את אור החדר.','מצלמים 15 שניות עם דף לבן בצד המוצל.','מצלמים 15 שניות עם בד כהה באותו מקום.','מנסים את המנורה כאור יחיד ובודקים איזון לבן ידני.'],
+      check:['החשיפה נעולה לפי העור','ההבדל בין שתי הגרסאות נראה מיד','אין ערבוב לא מכוון של צבעי אור'],send:'פריים מכל גרסה ואת ההגדרות שבחרת.'}],
+    bank:{light:[2001,2002,2004,2005,2007,2008,2009,24,25,27,{id:'w2-x1',at:'free',minutes:45,title:'מוצר אחד על שולחן',text:'אור רציף אחד: מנורת בית. חפץ קטן, רקע פשוט, חצובה.',steps:['מתחילים כשהמנורה מהצד ומאחור מעט.','מוסיפים דף לבן בצד המוצל.','מרחיקים ומקרבים את המנורה ובודקים את קצה הצל.','מצלמים 10 שניות מכל מצב.'],check:['הצורה של החפץ ברורה','ההשתקפויות לא מסתירות את החומר','הרקע לא מתחרה בחפץ'],send:'שלושה פריימים והבחירה שלך.'}],
+      shoot:[8,9,3004,2003,{id:'w2-x2',at:'free',minutes:30,title:'אור אחד, שלושה מרחקים',text:'אותו אדם במרחק חצי מטר, מטר ושני מטר מהחלון.',steps:['נועלים חשיפה לפי העור בכל מצב.','שומרים אותו גודל פנים בפריים.','משווים כמה הרקע כהה בכל מרחק.'],send:'שלושה פריימים זה לצד זה.'}],
+      edit:[62,61],photo:[4016,4025,4028,{id:'w2-x3',at:'work',minutes:35,title:'צילום יום שהופך לערב',text:'משתמשים רק ב־Adjustment Layers ובמסכות. שכבת הצילום לא משתנה.',steps:['מכהים עם Curves.','מקררים את הצללים עם Color Balance.','משאירים אזור אחד חם בעזרת מסכה.'],check:['אפשר לבטל כל שינוי בלחיצה','הגבול של המסכה לא נראה'],send:'לפני, אחרי וחלונית השכבות.'}],
+      english:[{id:'w2-x4',at:'work',minutes:25,title:'Present perfect: הסבר ותרגול',text:'דקדוק B1–B2 של British Council. בסוף כותבים חמישה משפטים על מה שכבר צילמת.',url:LE+'grammar/b1-b2/present-perfect'},{id:'w2-x5',at:'work',minutes:20,title:'לתאר תמונה בכתב',text:'בוחרים פריים שצילמת ומתארים אותו ב־100 מילים: מקום, אור, הבעה.',prompt:written('a 100-word description of a photo and its light.')}]}},
+  {id:'w3',title:'תנועה עם סיבה',idea:'המצלמה זזה רק כשמשהו בסיפור זז. השבוע מתרגלים גימבל, ומחליטים מתי להשאיר אותו במקום.',tasks:[
+    {id:'w3-learn',step:'learn',at:'work',lesson:18,title:'מתי לזוז ומתי להישאר'},
+    {id:'w3-plan',step:'plan',at:'work',minutes:30,title:'סטוריבורד לסצנה בתנועה',text:'דמות נכנסת למקום, מחפשת משהו ומוצאת אותו. ארבעה שוטים.',
+      steps:['מציירים ארבע משבצות. דמויות מקל מספיקות.','מוסיפים חץ לתנועת הדמות וחץ נפרד לתנועת המצלמה.','כותבים מתחת לכל תנועה את הסיבה שלה.','מחליפים תנועה בלי סיבה בשוט סטטי.'],
+      check:['לכל תנועה יש סיבה במשפט אחד','לפחות שוט אחד סטטי','ברור איך עוברים משוט לשוט'],send:'את הסטוריבורד, גם בצילום מהטלפון.'},
+    {id:'w3-edit',step:'edit',at:'work',minutes:45,title:'לחתוך בתוך התנועה',text:'חומר קיים שיש בו הליכה, רכבת, ידיים או כל תנועה ברורה.',
+      steps:['בוחרים שמונה קליפים עם תנועה.','מחברים אותם כך שכיוון התנועה נמשך מקליפ לקליפ.','מזיזים כל חיתוך בפריימים בודדים עם Ripple ו־Roll.','עובדים מהמקלדת בלבד במשך עשר דקות.'],
+      check:['העין לא קופצת בין הצדדים','החיתוך קורה באמצע פעולה ולא אחריה','אין מעבר שנועד להסתיר חיתוך חלש'],send:'סרטון של 20 שניות.'},
+    {id:'w3-speak',step:'speak',at:'work',minutes:15,title:'להדריך צוות בזמן צילום',text:'שיחה קולית עם AI. אתם הצלמים, הוא מפעיל הגימבל.',prompt:talk('directing a gimbal operator on set. You are the operator and I am the camera person.','What is the first shot? Where should I start and stop? How fast should I walk? What do we do if the actor stops?'),
+      check:['נתת הוראות קצרות וברורות','שאלת לפחות שתי שאלות בעצמך'],send:'את שלוש הטעויות שקיבלת בסוף.'},
+    {id:'w3-shoot',step:'shoot',at:'free',minutes:70,title:'אותה פעולה, שלוש מצלמות',text:'אדם הולך לדלת ופותח אותה. מצלמים שלוש פעמים, בכל פעם עם מצלמה אחרת.',
+      steps:['מאזנים את הגימבל לפני שמדליקים אותו.','גרסה ראשונה: חצובה, בלי תנועה.','גרסה שנייה: התקרבות איטית אל הדמות.','גרסה שלישית: הליכה אחרי הדמות, בברכיים כפופות.'],
+      check:['אופק ישר','התחלה ועצירה חלקות','ברור איזו גרסה מתאימה לסיפור, ולמה'],send:'את שלוש הגרסאות ומשפט על הבחירה.'}],
+    bank:{shoot:[17,19,20,21,15,3007,3010,{id:'w3-x1',at:'free',minutes:20,title:'עשר דקות אימון גימבל',text:'בלי סיפור, רק תנועות. אפשר לחזור על זה בכל יום פנוי.',steps:['הליכה ישרה, חמש פעמים.','חצי עיגול סביב חפץ, משני הצדדים.','עלייה מרצפה לגובה עיניים.','עצירה חלקה על נקודה שבחרת מראש.'],check:['העצירה באותו מקום בכל פעם','אין קפיצות של צעדים'],send:'את התנועה הכי טובה ואת הכי קשה.'}],
+      edit:[34,44,46,57,{id:'w3-x2',at:'work',minutes:30,title:'שינוי מהירות אחד, עם סיבה',text:'קליפ אחד שבו האטה או האצה מדגישה רגע.',steps:['מסמנים את הרגע החשוב.','מוסיפים שני Keyframes ב־Time Remapping.','מרככים את המעבר.','משווים לגרסה בלי שינוי.'],check:['ברור למה המהירות משתנה','המעבר חלק'],send:'שתי הגרסאות.'}],
+      photo:[4023,4019,4021,{id:'w3-x3',at:'work',minutes:35,title:'להחליף רקע בלי שיראו',text:'בוחרים אדם או חפץ מצילום אחד ומעבירים לרקע אחר עם מסכה.',steps:['מתחילים בבחירה אוטומטית ומתקנים ביד.','מסתירים עם מסכה ולא מוחקים.','מתאימים בהירות וצבע לרקע.','מוסיפים צל פשוט.'],check:['הקצוות טובים גם בהגדלה של 100%','כיוון האור מתאים'],send:'את התוצאה ואת המסכה.'}],
+      light:[2006,2011],
+      english:[{id:'w3-x4',at:'work',minutes:25,title:'לבקש עזרה: סרטון ותרגילים',text:'שיעור B1 של British Council. מתאים לבקשות מצוות או משחקן.',url:LE+'speaking/b1/asking-favour'},{id:'w3-x5',at:'work',minutes:20,title:'הוראות צילום בכתב',text:'כותבים לעוזר צלם שמונה הוראות לסצנה אחת, לפי הסדר.',prompt:written('eight written instructions for a camera assistant.')}]}},
+  {id:'w4',title:'קצב וסאונד',idea:'אותם שוטים יכולים להרגיע או להלחיץ. השבוע הקצב והסאונד מחליטים, לא התמונה.',tasks:[
+    {id:'w4-learn',step:'learn',at:'work',lesson:54,title:'קצב, נקודת מבט ומוזיקה מול דרמה'},
+    {id:'w4-plan',step:'plan',at:'work',minutes:25,title:'להקשיב לסצנה בעיניים עצומות',text:'דקה אחת מסרט, בלי תמונה. אחר כך צופים בה שוב.',
+      steps:['רושמים כל צליל ששמעת.','מחלקים לדיבור, רעשי פעולה, אווירה ומוזיקה.','מסמנים איפה יש שקט ומה הוא עושה.','בודקים איזה צליל מגיע לפני התמונה שלו.'],
+      check:['לפחות שמונה צלילים ברשימה','זיהית גשר סאונד או שימוש בשקט'],send:'את הרשימה ואת הרגע הכי חזק.'},
+    {id:'w4-edit',step:'edit',at:'work',minutes:60,title:'חומר אחד, שני קצבים',text:'אותם קליפים בדיוק בשתי גרסאות של 20 שניות: רגועה ומתוחה.',
+      steps:['משכפלים את הסיקוונס לפני שמתחילים.','ברגועה משאירים שוטים ארוכים ונותנים לפעולה להסתיים.','במתוחה חותכים מוקדם ומקצרים בהדרגה.','מעבירים לפחות שני חיתוכים ל־J או L.'],
+      check:['ההבדל מורגש גם בלי מוזיקה','לכל שוט יש זמן להיקרא','הדיאלוג או הצליל המרכזי לא נבלעים'],send:'את שתי הגרסאות.'},
+    {id:'w4-speak',step:'speak',at:'work',minutes:15,title:'לדבר על הקלטת סאונד',text:'שיחה קולית עם AI, עם אוצר המילים של סאונד.',prompt:talk('recording sound for a short film. Use words such as gain, clipping, room tone, boom, background noise and dialogue.','How do you check the sound before you record? What is room tone? What do you do about a noisy fridge? Why is bad sound worse than a bad picture?'),
+      check:['השתמשת בחמש מילים מקצועיות','הסברת מונח אחד במילים פשוטות'],send:'את שלוש הטעויות שקיבלת בסוף.'},
+    {id:'w4-shoot',step:'shoot',at:'free',minutes:45,title:'מקום אחד דרך שישה צלילים',text:'מקליטים עם מה שיש: המצלמה או הטלפון. בונים מהצלילים רצף של 20 שניות.',
+      steps:['מקליטים 30 שניות של המקום בלי לזוז ובלי לדבר.','מקליטים חמישה צלילים מקרוב, כל אחד בנפרד.','בודקים שהעוצמה לא מגיעה לאדום.','מצלמים שוט אחד לכל צליל.'],
+      check:['אפשר לזהות את המקום בעיניים עצומות','אין עיוות או רעש רוח','רעש הרקע רציף בין החיתוכים'],send:'קובץ קול או סרטון של 20 שניות.'}],
+    bank:{sound:[37,38,39,40,52,76,77,78,{id:'w4-x1',at:'work',minutes:45,title:'פסקול מאפס',text:'לוקחים קליפ של 20 שניות, משתיקים אותו ובונים את כל הסאונד מחדש.',steps:['אווירה אחת לכל אורך הקטע.','צליל לכל פעולה שרואים.','צליל אחד של משהו שלא רואים.','רגע אחד של שקט.'],check:['הצלילים מסונכרנים','האווירה נשמעת כמו מקום אחד'],send:'את הסרטון.'},{id:'w4-x2',at:'work',minutes:30,title:'לנקות הקלטה רועשת',text:'מקליטים משפט ליד מזגן או רחוב, ומנקים אותו.',steps:['שומרים עותק של המקור.','מפחיתים רעש במידה קטנה.','מוסיפים EQ עדין וקומפרסור.','משווים באותה עוצמה.'],check:['הקול לא נשמע מתכתי','כל מילה מובנת'],send:'לפני ואחרי.'}],
+      edit:[53,55,59,{id:'w4-x3',at:'work',minutes:40,title:'טריילר של 15 שניות',text:'לוקחים סרטון שכבר ערכת והופכים אותו לטריילר.',steps:['שלוש שניות ראשונות עם שאלה.','קיצור הדרגתי של השוטים.','עצירה פתאומית לפני הסוף.'],check:['הסוף לא נחשף','הקצב עולה גם בלי מוזיקה'],send:'את הטריילר.'}],
+      photo:[4018,4037,4038],
+      english:[{id:'w4-x4',at:'work',minutes:25,title:'Past perfect: הסבר ותרגול',text:'דקדוק B1–B2 של British Council. עוזר לספר מה קרה לפני מה.',url:LE+'grammar/b1-b2/past-perfect'},{id:'w4-x5',at:'work',minutes:20,title:'לתאר מקום דרך צלילים',text:'100 מילים על מקום אחד, בלי לכתוב מה רואים.',prompt:written('a 100-word description of a place using only sounds.')}]}},
+  {id:'w5',title:'סרטון אחד שלם',idea:'מחברים הכול לסרטון של 30–60 שניות. קטן, גמור, ומתוכנן לפני שמצלמים.',tasks:[
+    {id:'w5-learn',step:'learn',at:'work',lesson:35,title:'לחשוב עריכה בזמן הצילום'},
+    {id:'w5-plan',step:'plan',at:'work',minutes:40,title:'תוכנית צילום בעמוד אחד',text:'כל ההחלטות לפני היציאה: סיפור, שוטים, אור וסאונד.',
+      steps:['משפט אחד: מי, מה הוא רוצה, מה השתנה.','סטוריבורד של שמונה משבצות לכל היותר.','רשימת שוטים לפי סדר הצילום ולא לפי סדר הסיפור.','ליד כל שוט: מקור האור, תנועה וצליל.'],
+      check:['אפשר לצלם את הכול במקום אחד ובשעתיים','יש שוט פתיחה ושוט סיום','יש רשימת ציוד קצרה'],send:'את העמוד לפני שמצלמים.'},
+    {id:'w5-shoot',step:'shoot',at:'free',minutes:120,title:'לצלם את הסרטון',text:'עובדים לפי הרשימה. קודם השוטים שבלעדיהם אין סיפור.',
+      steps:['מתחילים בשוט הפתיחה ובשוט הסיום.','נועלים חשיפה ואיזון לבן בכל עמדה.','מוסיפים שני שוטי השלמה לכל רגע חשוב.','מקליטים 30 שניות של רעש המקום.'],
+      check:['כל השוטים ברשימה סומנו','לכל שוט יש שתי טייקים טובים','הסאונד נבדק באוזניות במקום'],send:'תמונה אחת מכל שוט, לפני העריכה.'},
+    {id:'w5-edit',step:'edit',at:'work',minutes:90,title:'לערוך ולסיים',text:'שלושה סבבים קצרים: סיפור, קצב, גימור.',
+      steps:['סבב ראשון: רק סדר השוטים, בלי מוזיקה.','סבב שני: קצב וחיתוכי J ו־L.','סבב שלישי: צבע, עוצמות וקול נקי.','מייצאים, צופים בטלפון ומתקנים דבר אחד.'],
+      check:['30–60 שניות','אדם שלא ראה את התוכנית מבין מה השתנה','הצבע והעוצמה אחידים'],send:'את הסרטון הגמור.'},
+    {id:'w5-speak',step:'speak',at:'work',minutes:15,title:'להציג את הסרטון',text:'שיחה קולית עם AI, כמו הצגה בכיתה.',prompt:talk('presenting my finished short film to a class.','What is your film about? What was the hardest shot? What did you change in the edit? What would you do differently next time?'),
+      check:['סיפרת על תהליך בזמן עבר','השתמשת ב־would לפחות פעם אחת'],send:'את שלוש הטעויות ומה השתפר מהשבוע הראשון.'}],
+    bank:{edit:[56,47,60,63,64,65,66,{id:'w5-x1',at:'work',minutes:30,title:'גרסה של 15 שניות',text:'אותו סרטון, רק מה שחייבים.',steps:['משכפלים את הסיקוונס.','מורידים שוטים עד שהסיפור נשבר, ומחזירים אחד.','מתאימים גם ליחס 9:16.'],check:['הסיפור מובן','הנושא נשאר בפריים גם לאורך'],send:'את שתי הגרסאות.'}],
+      light:[28,26,2012,2014,2015,{id:'w5-x2',at:'free',minutes:45,title:'פורטרט ומוצר באותה מנורה',text:'מנורה אחת לשתי משימות. מזיזים רק אותה, את המחזיר ואת הרקע.',steps:['פורטרט: המנורה מעל גובה העיניים, 45 מעלות.','מוצר: המנורה מהצד ומאחור.','רושמים מה הזזת ולמה.'],check:['לכל צילום יש צד מואר וצד מוצל ברורים','איזון הלבן זהה'],send:'שני צילומים ושרטוט קטן של העמדה.'}],
+      photo:[4017,4022,4024,4055,4059,{id:'w5-x3',at:'work',minutes:60,title:'פוסטר לסרטון',text:'פריים אחד מהסרטון, שם וקו הסבר. שכבות, בחירה ומסכה.',steps:['בוחרים פריים עם מקום לטקסט.','מפרידים את הדמות מהרקע במסכה.','שמים את השם מאחורי הדמות או לידה.','מאחדים צבע בשכבת התאמה אחת.'],check:['השם נקרא גם בגודל קטן','כל שכבה ניתנת לעריכה'],send:'את הפוסטר ואת חלונית השכבות.'}],
+      english:[{id:'w5-x4',at:'work',minutes:30,title:'כתיבה ברמת B1: לבחור שיעור אחד',text:'שיעורי הכתיבה של British Council. בוחרים אחד וכותבים את המשימה שבסופו.',url:LE+'writing/b1'},{id:'w5-x5',at:'work',minutes:25,title:'הצהרת יוצר ב־120 מילים',text:'על מה הסרטון, למה בחרת בו, ומה למדת.',prompt:written('a 120-word artist statement about my short film.')}]}}
+];
+
+return {PLAN_START,PLAN_STEPS,PLAN_TOPICS,PLAN_WEEKS};
+})();
+__academyModules["plan-scenes.mjs"]=(()=>{
+// One small film in five shots, one shot per week. Every shape starts as a storyboard drawing on paper; each finished
+// step paints the next layer: 1 sky and room, 2 place, 3 character, 4 light, 5 the red kite.
+const s=(d,c)=>`<path class="s" style="--c:${c}" d="${d}"/>`,o=(x,y,r,c,ry=r)=>`<ellipse class="s" style="--c:${c}" cx="${x}" cy="${y}" rx="${r}" ry="${ry}"/>`;
+const l=(d,c,w=1.6)=>`<path class="l" style="--c:${c};--w:${w}" d="${d}"/>`,g=(d,c,a=1)=>`<path class="g" style="--c:${c};opacity:${a}" d="${d}"/>`;
+const kite=(x,y,k,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})">${s('M0-30 20 0 0 38-20 0Z','#E4442F')}${g('M0-30V38L-20 0Z','#B92E20')}${l('M0-30V38M-20 0H20','#7E1C13',1.2)}</g>`;
+const mast=(x,top,bottom)=>l(`M${x} ${bottom}V${top}M${x-13} ${top+7}h22M${x-10} ${top+15}h16M${x-7} ${top+23}h10M${x} ${bottom-18}l-9 18M${x} ${bottom-18}l9 18`,'#3A3148',2.2);
+const SKY='M0 0H480V270H0Z';
+const windows=(x,y,cols,rows,c)=>g(Array.from({length:cols*rows},(_,i)=>(i*7+x)%3?`M${x+(i%cols)*13} ${y+Math.floor(i/cols)*17}h6v8h-6Z`:'').join(''),c);
+const SCENES=[
+  // Wide: someone on a roof, the kite caught on a far mast.
+  [s(SKY,'#F0A27A')+g('M0 0H480V96Q240 128 0 90Z','#5E7FA3')+g('M0 90Q240 128 480 96V136Q240 166 0 132Z','#A9929A')+o(352,176,30,'#FFE0A6'),
+    s('M0 178H52V150H96V188H140V134H176V196H222V164H262V206H480V270H0Z','#8C6F83')+s('M268 270V146H300V126H338V146H372V270Z','#5A4B67')+s('M372 270V188H420V172H480V270Z','#6F5A74')+s('M0 222H250V270H0Z','#332F46')+s('M0 214H258V224H0Z','#4B445F')+mast(320,42,126),
+    s('M96 214V188Q95 170 110 169Q125 170 124 188V214Z','#1F6F78')+s('M100 214H107V221H100ZM113 214H120V221H113Z','#1C1A29')+o(110,158,9.500,'#C98B66',10.500)+s('M100 158Q99 146 110 146Q122 146 120 159Q117 151 110 151Q103 151 100 158Z','#241C28')+s('M121 178L142 168L144 172L124 187Z','#1F6F78'),
+    windows(276,156,7,5,'#FFD98A')+windows(382,198,7,3,'#FFD98A')+g('M124 176V214H119V178Z','#FFC78A')+g('M80 224H110L60 270H12Z','#1B1829',.45),
+    kite(332,56,.62,24)+l('M330 78Q316 104 338 120','#E4442F',1.6)],
+  // Portrait at the window: the light decides the feeling.
+  [s(SKY,'#39404F')+g('M0 0H480V270H0Z','#2C3240',.6)+s('M34 0H206V212H34Z','#EBC9A0'),
+    s('M34 118L62 100H86V84H112V112H140V96H168V120H206V212H34Z','#B58E8B')+l('M120 0V212M34 104H206','#20242F',7)+s('M24 210H218V224H24Z','#20242F')+s('M206 0H252Q240 100 262 236H206Z','#596377')+l('M220 0Q214 120 226 230M236 0Q228 120 246 232','#444D5F',2),
+    s('M250 270Q254 216 304 204L352 200Q412 214 424 270Z','#1F6F78')+s('M308 176L350 172L354 212Q330 226 306 210Z','#B77A58')+s('M288 92Q290 58 330 58Q366 60 366 104Q366 146 344 170Q328 184 308 178Q292 172 291 152L280 142Q278 138 288 124Z','#D29A74')+s('M282 98Q278 50 326 42Q386 40 386 104Q386 138 364 162Q366 124 352 104Q326 104 312 84Q300 96 282 98Z','#241C28')+l('M296 110Q303 105 311 109M302 119V122M295 156Q302 157 309 154','#3A221C',2.6),
+    g('M333 112L350 104Q364 122 361 148Q356 160 344 170Q330 182 316 179Q336 150 333 112Z','#8C553F',.7)+g('M34 0H206L300 270H120Z','#FFE3B0',.13)+g('M250 270Q254 216 304 204L300 216Q270 230 268 270Z','#5BB0AE')+g('M288 98L299 95Q295 122 299 150L291 152L280 142Q278 138 288 124Z','#FFDDB5',.85),
+    kite(90,54,.42,-20)+l('M94 70Q104 92 92 108','#E4442F',1.4)],
+  // Following shot up the stairs.
+  [s(SKY,'#C9B9A6')+g('M0 0H480V52Q220 70 0 120Z','#E9DAC2'),
+    s('M0 270V244H70V216H140V188H210V160H280V132H350V104H420V76H480V270Z','#7C6F72')+g('M0 244H70V250H0ZM70 216H140V222H70ZM140 188H210V194H140ZM210 160H280V166H210ZM280 132H350V138H280ZM350 104H420V110H350ZM420 76H480V82H420Z','#A99A94')+l('M20 176L430 12M55 162V240M125 134V214M195 106V186M335 50V130M405 22V102','#3C3640',3.200)+s('M408 0H480V76H408Z','#F6E9C8'),
+    s('M232 92Q250 78 268 90L262 128Q246 138 228 128Z','#1F6F78')+o(268,72,11,'#C98B66',12)+s('M256 72Q254 58 270 58Q282 60 280 70Q272 64 264 70L258 82Q240 84 236 76Q248 80 256 72Z','#241C28')+s('M232 122L258 128L284 134L276 158L268 156L271 142L244 140L214 164L222 178L214 182L202 162Z','#262338')+s('M262 94L286 102L300 88L304 93L288 111L262 106ZM234 96L216 114L226 128L221 132L207 114L228 90Z','#1F6F78'),
+    g('M408 0H480V76L200 270H60Z','#FFF3D2',.17)+g('M140 188H210L190 200H140ZM210 160H256L236 174H210Z','#4D4348',.6)+g('M262 90L268 90L262 128L256 130Z','#6FC3BE'),
+    kite(446,34,.44,14)+l('M446 52Q436 66 444 76','#E4442F',1.6)],
+  // Close-up: the hand, the line and the wind.
+  [s(SKY,'#6E8FB0')+g('M0 150Q240 110 480 160V270H0Z','#C7B2AE')+g('M0 206Q240 176 480 212V270H0Z','#EFB48E'),
+    s('M0 250H44V226H92V254H150V236H214V270H0Z','#7A6580')+s('M330 270V240H380V222H424V246H480V270Z','#7A6580')+mast(446,150,246),
+    s('M480 196L346 158Q322 152 312 172L306 206Q310 226 336 226L480 262Z','#1F6F78')+s('M330 158L262 130Q246 124 236 134L204 150Q194 158 204 166L240 162L210 178Q202 188 214 192L246 184L226 200Q222 210 234 210L268 200Q290 212 314 212Z','#D29A74')+l('M240 162L262 156M246 184L264 176','#9A6146',2.2),
+    g('M306 206Q310 226 336 226L480 262V240L338 206Q316 200 312 172Z','#12474E',.8)+g('M330 158L262 130Q246 124 236 134L228 138Q250 134 264 140L324 168Z','#FFE0BE',.8)+windows(8,256,3,1,'#FFD98A')+windows(158,246,4,1,'#FFD98A'),
+    l('M234 152Q190 120 160 84Q130 48 96 40','#F4EFE6',2)+kite(84,52,.95,-34)+l('M104 84Q136 104 122 134','#E4442F',2.2)],
+  // Final wide: the same roof, and the kite is flying.
+  [s(SKY,'#F7C59A')+g('M0 0H480V110Q240 150 0 100Z','#4F7FA8')+g('M0 100Q240 150 480 110V150Q240 190 0 146Z','#C6A9A4')+o(84,184,34,'#FFF0C4'),
+    s('M0 206H40V178H86V212H130V190H170V220H230V196H270V270H0Z','#94788A')+s('M470 270V170H430V148H396V186H350V270Z','#6B5872')+s('M250 226H480V270H250Z','#332F46')+s('M242 218H480V228H242Z','#4B445F')+mast(414,70,148),
+    s('M322 218V192Q321 174 336 173Q351 174 350 192V218Z','#1F6F78')+s('M326 218H333V225H326ZM339 218H346V225H339Z','#1C1A29')+o(336,162,9.500,'#C98B66',10.500)+s('M326 162Q325 150 336 150Q348 150 346 163Q343 155 336 155Q329 155 326 162Z','#241C28')+s('M326 180L302 158L306 154L331 174Z','#1F6F78'),
+    windows(358,196,7,2,'#FFD98A')+windows(4,216,9,3,'#FFD98A')+g('M322 192Q321 178 330 174L327 218H322Z','#FFD9A6')+g('M336 228H360L420 270H372Z','#1B1829',.45),
+    l('M304 156Q250 110 206 74','#F4EFE6',1.4)+kite(196,62,1.05,-38)+l('M218 96Q246 112 238 140','#E4442F',2.200)]
+];
+const SHOTS=['על הגג, מישהו מחפש משהו.','הוא תקוע רחוק, מעבר לחלון.','אז יוצאים אליו.','יד אחת, חוט אחד, ורוח.','אותו גג. הכול השתנה.'];
+function sceneSvg(index,layers,fresh=false) {
+  return `<svg class="plan-scene" viewBox="0 0 480 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${SCENES[index].map((body,i)=>`<g class="k${i<layers?' on':''}${fresh&&i===layers-1?' fresh':''}">${body}</g>`).join('')}</svg>`;
+}
+
+return {SHOTS,sceneSvg};
+})();
+__academyModules["plan-ui.mjs"]=(()=>{
+const {PLAN_START,PLAN_STEPS,PLAN_TOPICS,PLAN_WEEKS}=__academyModules["plan-data.mjs"];
+const {SHOTS,sceneSvg}=__academyModules["plan-scenes.mjs"];
+// The semester-break board. Everything the learner changes is a workbench record, so it is saved, synced, backed up
+// and restored together with the rest of the academy.
+const esc=value=>String(value??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#039;');
+const PLAN_DAYS=33;
+const SETTINGS_KEY='plan-settings';
+const taskKey=id=>'plan-task-'+id;
+const shiftKey=date=>'plan-shift-'+date;
+const DAY=['א׳','ב׳','ג׳','ד׳','ה׳','ו׳','ש׳'],DAY_NAME=['ראשון','שני','שלישי','רביעי','חמישי','שישי','שבת'];
+const MONTH=['בינואר','בפברואר','במרץ','באפריל','במאי','ביוני','ביולי','באוגוסט','בספטמבר','באוקטובר','בנובמבר','בדצמבר'];
+const isoDate=date=>date.getFullYear()+'-'+String(date.getMonth()+1).padStart(2,'0')+'-'+String(date.getDate()).padStart(2,'0');
+function parseDate(text) {
+  const parts=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(text||''));if(!parts)return null;
+  const date=new Date(+parts[1],parts[2]-1,+parts[3]);
+  return isoDate(date)===text?date:null;
+}
+const addDays=(text,count)=>{const date=parseDate(text);date.setDate(date.getDate()+count);return isoDate(date);};
+const planStart=state=>{const saved=state.workbench?.[SETTINGS_KEY]?.start;return parseDate(saved)?saved:PLAN_START;};
+function weekDates(start,index) {
+  return Array.from({length:Math.min(7,PLAN_DAYS-index*7)},(_,i)=>addDays(start,index*7+i));
+}
+// Days are counted in calendar days, so a clock change cannot move a week.
+function planPosition(start,today) {
+  const a=parseDate(start),b=parseDate(today),day=Math.round((Date.UTC(b.getFullYear(),b.getMonth(),b.getDate())-Date.UTC(a.getFullYear(),a.getMonth(),a.getDate()))/86400000);
+  return {day,week:Math.max(0,Math.min(PLAN_WEEKS.length-1,Math.floor(day/7))),phase:day<0?'before':day>=PLAN_DAYS?'after':'during'};
+}
+const BASE=PLAN_WEEKS.flatMap((week,index)=>[
+  ...week.tasks.map((task,order)=>({...task,home:index,order,core:true})),
+  ...Object.entries(week.bank).flatMap(([topic,items],group)=>items.map((item,order)=>typeof item==='number'?{id:week.id+'-l'+item,lesson:item,at:'work',topic,home:index,order:100+group*20+order,core:false}:{...item,topic,home:index,order:100+group*20+order,core:false}))
+]);
+function planTasks(state,lessonOf,lessonDone) {
+  const work=state.workbench||{};
+  const own=Object.values(work).filter(row=>row?.type==='plan-task'&&row.custom).map(row=>({id:row.id,title:String(row.custom.title||''),text:String(row.custom.text||''),minutes:Number(row.custom.minutes)||0,at:row.custom.at==='free'?'free':'work',lesson:null,home:0,order:50,core:true,own:true}));
+  return [...BASE,...own].map(task=>{
+    const saved=work[taskKey(task.id)]||{},lesson=task.lesson?lessonOf(task.lesson):null;
+    const week=Number.isInteger(saved.week)&&PLAN_WEEKS[saved.week]?saved.week:task.home;
+    const finished=lesson?lessonDone(task.lesson):false;
+    return {...task,title:task.title||lesson?.title||'',minutes:task.minutes||(lesson?Math.max(1,Math.round((lesson.durationSeconds||0)/60)):0),week,moved:week!==task.home&&!task.own,done:typeof saved.done==='boolean'?saved.done:finished,note:String(saved.note||''),removed:Boolean(saved.removed)};
+  }).sort((a,b)=>a.week-b.week||a.order-b.order);
+}
+function weekProgress(tasks,week) {
+  const core=tasks.filter(task=>task.week===week&&task.core&&!task.removed),done=core.filter(task=>task.done).length;
+  return {done,total:core.length,left:core.filter(task=>!task.done).reduce((sum,task)=>sum+task.minutes,0),layers:core.length?Math.floor(done/core.length*5):0};
+}
+// What fits right now. A shift leaves out whatever needs a camera; free time starts with it.
+function nextTasks(tasks,week,mode) {
+  const open=tasks.filter(task=>!task.done&&!task.removed&&(mode==='free'||task.at==='work'));
+  const camera=list=>mode==='free'?[...list.filter(task=>task.at==='free'),...list.filter(task=>task.at!=='free')]:list;
+  return [...camera(open.filter(task=>task.core&&task.week===week)),...camera(open.filter(task=>task.core&&task.week<week)),...camera(open.filter(task=>!task.core&&task.week===week)),...camera(open.filter(task=>!task.core&&task.week<week))];
+}
+const planLabel=key=>key===SETTINGS_KEY?'תוכנית חופשה: הגדרות':key.startsWith('plan-shift-')?'תוכנית חופשה: יום עבודה':'תוכנית חופשה: '+(BASE.find(task=>taskKey(task.id)===key)?.title||'משימה');
+const length=minutes=>!minutes?'':minutes<60?minutes+' דק׳':minutes%60?Math.floor(minutes/60)+':'+String(minutes%60).padStart(2,'0')+' שע׳':minutes===60?'שעה':minutes===120?'שעתיים':minutes/60+' שעות';
+
+function createPlanUI(ctx) {
+  const state=()=>ctx.getState(),icon=ctx.icon;
+  const view={week:null,mode:null,skip:0,open:null,bank:{},fresh:null};
+  let film=null;
+  // Only the latest message stays, so a run of finished tasks does not cover the page.
+  const say=(...message)=>{document.getElementById('toast-region')?.replaceChildren();ctx.toast(...message);};
+  const today=()=>isoDate(ctx.now?ctx.now():new Date());
+  const lessonOf=number=>ctx.lesson(number);
+  const all=()=>planTasks(state(),lessonOf,number=>ctx.lessonStatus(number)==='completed');
+  const position=()=>planPosition(planStart(state()),today());
+  const shownWeek=()=>view.week??position().week;
+  const working=date=>Boolean(state().workbench?.[shiftKey(date)]);
+  const mode=()=>view.mode??(working(today())?'work':'free');
+  const find=id=>all().find(task=>task.id===id);
+  const button=(action,label,attrs='',kind='')=>`<button type="button" class="button ${kind}" data-action="plan-${action}" ${attrs}>${label}</button>`;
+  const href=task=>'#/lesson/'+task.lesson;
+  function change(id,values) {
+    const work=state().workbench,key=taskKey(id);
+    work[key]={...(work[key]||{}),id,type:'plan-task',...values,updatedAt:new Date().toISOString()};
+    return ctx.persist();
+  }
+  const kind=task=>task.own?'משימה שלי':task.step?PLAN_STEPS[task.step]:PLAN_TOPICS[task.topic];
+  const range=index=>{const days=weekDates(planStart(state()),index),a=parseDate(days[0]),b=parseDate(days.at(-1));return a.getMonth()===b.getMonth()?`${a.getDate()}–${b.getDate()} ${MONTH[b.getMonth()]}`:`${a.getDate()} ${MONTH[a.getMonth()]} – ${b.getDate()} ${MONTH[b.getMonth()]}`;};
+
+  function details(task) {
+    const list=(title,items,tag='ul')=>items?.length?`<h4>${title}</h4><${tag}>${items.map(item=>`<li>${esc(item)}</li>`).join('')}</${tag}>`:'';
+    return `<div class="plan-details" id="plan-panel-${esc(task.id)}">
+      ${task.text?`<p>${esc(task.text)}</p>`:''}${list('מה עושים',task.steps,'ol')}${list('בדיקה עצמית',task.check)}
+      ${task.send?`<p><strong>למשוב מ־Claude:</strong> ${esc(task.send)}</p>`:''}
+      ${task.prompt?`<details class="plan-prompt"><summary>ההנחיה לשיחה</summary><pre dir="ltr" lang="en">${esc(task.prompt)}</pre></details>`:''}
+      <div class="plan-actions">${task.lesson?`<a class="button" href="${href(task)}">${icon('play')} לשיעור</a>`:''}${task.url?`<a class="button" href="${esc(task.url)}" target="_blank" rel="noopener noreferrer">${icon('external')} לאתר British Council</a>`:''}${task.prompt?button('copy','העתקת ההנחיה',`data-id="${esc(task.id)}"`):''}</div>
+      <label class="plan-field" for="plan-note-${esc(task.id)}">הערה<textarea id="plan-note-${esc(task.id)}" data-plan-note="${esc(task.id)}" rows="2" maxlength="20000">${esc(task.note)}</textarea></label>
+      <div class="plan-actions quiet"><label for="plan-move-${esc(task.id)}">שבוע <select id="plan-move-${esc(task.id)}" class="select" data-plan-move="${esc(task.id)}">${PLAN_WEEKS.map((week,i)=>`<option value="${i}"${i===task.week?' selected':''}>${i+1}. ${esc(week.title)}</option>`).join('')}</select></label>${button('remove','הסרה',`data-id="${esc(task.id)}"`,'ghost')}</div>
+    </div>`;
+  }
+  function row(task) {
+    const open=view.open===task.id;
+    return `<li class="plan-row${task.done?' is-done':''}${open?' is-open':''}" id="plan-row-${esc(task.id)}"><div class="plan-line">
+      <button type="button" class="plan-check" id="plan-check-${esc(task.id)}" data-action="plan-done" data-id="${esc(task.id)}" role="checkbox" aria-checked="${task.done}" aria-label="בוצע: ${esc(task.title)}">${icon('check')}</button>
+      <button type="button" class="plan-open" id="plan-open-${esc(task.id)}" data-action="plan-toggle" data-id="${esc(task.id)}" aria-expanded="${open}"${open?` aria-controls="plan-panel-${esc(task.id)}"`:''}><span class="plan-kind">${esc(kind(task))}</span><span class="plan-name">${esc(task.title)}${task.note?' <small>יש הערה</small>':''}</span><span class="plan-meta">${length(task.minutes)}${task.at==='free'?'<small>עם מצלמה</small>':''}</span>${icon('chevronLeft')}</button></div>${open?details(task):''}</li>`;
+  }
+  function nowCard(tasks,week,progress) {
+    const choices=nextTasks(tasks,week,mode()),task=choices[choices.length?view.skip%choices.length:0];
+    const dates=weekDates(planStart(state()),week),onlyWork=week<PLAN_WEEKS.length-1&&dates.filter(working).length>=5&&tasks.find(item=>item.week===week&&item.step==='shoot'&&!item.done&&!item.removed);
+    const place=!task?'':!task.core?'בונוס':task.week!==week?'משבוע '+(task.week+1):'';
+    return `<section class="plan-now" aria-label="מה עושים עכשיו">
+      <div class="segmented plan-mode" role="group" aria-label="איפה אני עכשיו">${[['work','אני בעבודה'],['free','אני פנוי']].map(([key,label])=>`<button type="button" id="plan-mode-${key}" class="segmented-button${mode()===key?' is-active':''}" aria-pressed="${mode()===key}" data-action="plan-mode" data-mode="${key}">${label}</button>`).join('')}</div>
+      ${task?`<div class="plan-task"><p class="plan-kind">${esc(kind(task))}${task.minutes?' · '+length(task.minutes):''}${place?' · '+place:''}</p><h2>${esc(task.title)}</h2>${task.text?`<p class="muted">${esc(task.text)}</p>`:''}</div>
+      <div class="plan-actions">${task.lesson?`<a class="button primary" href="${href(task)}">${icon('play')} לשיעור</a>`:button('show','להתחיל',`data-id="${esc(task.id)}"`,'primary')}${button('done','בוצע',`data-id="${esc(task.id)}" id="plan-now-done"`)}${choices.length>1?button('skip','משימה אחרת','id="plan-skip"','ghost'):''}</div>`
+      :`<div class="plan-task"><h2>${progress.done===progress.total?'הכול הושלם':'נשאר רק הצילום'}</h2><p class="muted">${progress.done===progress.total?'אין עוד משימות פתוחות לשבוע הזה.':'כשיהיה זמן פנוי, המשימה תחכה כאן.'}</p></div>`}
+      <div class="plan-days" role="group" aria-label="ימי עבודה השבוע"><span>ימי עבודה</span>${dates.map(date=>{const d=parseDate(date),on=working(date);return `<button type="button" id="plan-day-${date}" data-action="plan-shift" data-date="${date}" aria-pressed="${on}" class="${date===today()?'is-today':''}" aria-label="יום ${DAY_NAME[d.getDay()]}, ${d.getDate()} ${MONTH[d.getMonth()]}">${DAY[d.getDay()]}</button>`;}).join('')}</div>
+      ${onlyWork?`<p class="plan-tip">שבוע עמוס בעבודה. ${button('later','להעביר את הצילום לשבוע הבא',`data-id="${esc(onlyWork.id)}"`,'ghost')}</p>`:''}
+    </section>`;
+  }
+  function page() {
+    const tasks=all(),place=position(),week=shownWeek(),info=PLAN_WEEKS[week],progress=weekProgress(tasks,week),here=tasks.filter(task=>task.week===week&&!task.removed);
+    const core=here.filter(task=>task.core),extra=here.filter(task=>!task.core),extraMinutes=extra.reduce((sum,task)=>sum+task.minutes,0);
+    const start=parseDate(planStart(state())),fresh=view.fresh===week;view.fresh=null;
+    const when=place.phase==='before'?`מתחילים ב־${start.getDate()} ${MONTH[start.getMonth()]}`:place.phase==='after'?'החופשה הסתיימה':week===place.week?'השבוע':'';
+    return `<main id="main-content" class="main-panel"><div class="page plan-page">
+      <header class="plan-head"><div><p class="muted">שבוע ${week+1} מתוך ${PLAN_WEEKS.length} · ${range(week)}${when?' · '+when:''}</p><h1>${esc(info.title)}</h1><p class="lead">${esc(info.idea)}</p></div><button type="button" class="icon-button" data-action="plan-settings" aria-label="הגדרות התוכנית" title="הגדרות התוכנית">${icon('settings')}</button></header>
+      <div class="plan-stage"><figure class="plan-frame">${sceneSvg(week,progress.layers,fresh)}<figcaption>${progress.total&&progress.done===progress.total?esc(SHOTS[week]):`${progress.done} מתוך ${progress.total} הושלמו`}</figcaption></figure>${nowCard(tasks,week,progress)}</div>
+      <nav class="plan-strip" aria-label="שבועות התוכנית">${PLAN_WEEKS.map((item,i)=>{const p=weekProgress(tasks,i);return `<button type="button" id="plan-week-${i}" data-action="plan-week" data-week="${i}" ${i===week?'aria-current="true"':''} aria-label="שבוע ${i+1}: ${esc(item.title)}, ${p.done} מתוך ${p.total}">${sceneSvg(i,p.layers)}<span class="plan-ticks">${Array.from({length:p.total},(_,n)=>`<i${n<p.done?' class="on"':''}></i>`).join('')}</span><span class="plan-strip-name"><b>${i+1}</b> <span>${esc(item.title)}</span></span></button>`;}).join('')}</nav>
+      <p class="plan-film">${button('film',`${icon('play')} להקרין את הסרט`,'','ghost')}</p>
+      <section class="plan-list" aria-labelledby="plan-core-title"><div class="plan-list-head"><h2 id="plan-core-title">מבנה השבוע</h2><span class="muted">${progress.left?'נשארו '+length(progress.left):progress.total?'המינימום הושלם':''}</span></div>
+        <ul>${core.map(row).join('')}</ul>${button('add',`הוספת משימה`,'','ghost')}</section>
+      <section class="plan-list" aria-labelledby="plan-extra-title"><div class="plan-list-head"><h2 id="plan-extra-title">ללמוד יותר</h2><span class="muted">${extra.length} פריטים · ${length(Math.round(extraMinutes/60)*60)||length(extraMinutes)}</span></div>
+        <p class="muted">רשות בלבד. לא נספר במינימום השבועי.</p>
+        ${Object.entries(PLAN_TOPICS).map(([topic,label])=>{const list=extra.filter(task=>task.topic===topic);if(!list.length)return '';const open=Boolean(view.bank[week+topic])||list.some(task=>task.id===view.open);return `<div class="plan-topic"><button type="button" id="plan-topic-${topic}" data-action="plan-topic" data-topic="${topic}" aria-expanded="${open}"><span>${label}</span><small>${list.filter(task=>task.done).length}/${list.length} · ${length(list.reduce((sum,task)=>sum+task.minutes,0))}</small>${icon('chevronLeft')}</button>${open?`<ul>${list.map(row).join('')}</ul>`:''}</div>`;}).join('')}</section>
+    </div></main>`;
+  }
+  // One line for the home page.
+  function homeCard() {
+    const place=position(),tasks=all(),progress=weekProgress(tasks,place.week);
+    if(place.phase==='after')return '';
+    const start=parseDate(planStart(state()));
+    return `<div class="home-resume plan-home"><div><span class="small muted">תוכנית חופשה · ${place.phase==='before'?`מתחילים ב־${start.getDate()} ${MONTH[start.getMonth()]}`:`שבוע ${place.week+1} · ${progress.done} מתוך ${progress.total}`}</span><h2>${esc(PLAN_WEEKS[place.week].title)}</h2></div><a class="button" href="#/plan">לתוכנית</a></div>`;
+  }
+  function modal(title,body,footer='') {
+    ctx.modalRoot.innerHTML=`<div class="modal-backdrop" data-action="close-modal-backdrop"><section class="modal" role="dialog" aria-modal="true" aria-labelledby="plan-modal-title"><header class="modal-header"><h2 id="plan-modal-title">${title}</h2><button class="icon-button" type="button" data-action="close-modal" aria-label="סגירה">${icon('close')}</button></header><div class="modal-body">${body}</div>${footer?`<footer class="modal-footer">${footer}</footer>`:''}</section></div>`;
+  }
+  function settingsModal() {
+    const removed=all().filter(task=>task.removed);
+    modal('הגדרות התוכנית',`<label class="plan-field" for="plan-start">תאריך התחלה<input class="plan-input" type="date" id="plan-start" data-plan-start value="${planStart(state())}"></label><p class="small muted">חמשת השבועות זזים יחד איתו. הסימונים וההערות נשארים.</p>
+      ${removed.length?`<h3>משימות שהוסרו</h3><ul class="plan-removed">${removed.map(task=>`<li><span>${esc(task.title)}</span>${button('restore','החזרה',`data-id="${esc(task.id)}"`,'small-button')}</li>`).join('')}</ul>`:''}`);
+  }
+  function addModal() {
+    modal('משימה חדשה',`<label class="plan-field" for="plan-new-title">מה עושים<input class="plan-input" id="plan-new-title" maxlength="200" autocomplete="off"></label><label class="plan-field" for="plan-new-text">פרטים<textarea id="plan-new-text" rows="3" maxlength="5000"></textarea></label>
+      <div class="plan-pair"><label class="plan-field" for="plan-new-minutes">דקות<input class="plan-input" id="plan-new-minutes" type="number" inputmode="numeric" min="0" max="600"></label><label class="plan-field" for="plan-new-at">מתי אפשר<select class="select" id="plan-new-at"><option value="work">גם בעבודה</option><option value="free">רק בזמן פנוי</option></select></label></div>`,
+      button('save-new','הוספה','','primary')+'<button type="button" class="button" data-action="close-modal">ביטול</button>');
+  }
+  function playFilm() {
+    clearInterval(film);
+    const tasks=all(),layers=PLAN_WEEKS.map((_,i)=>weekProgress(tasks,i).layers);let shot=0;
+    ctx.modalRoot.innerHTML=`<div class="modal-backdrop plan-cinema" data-action="close-modal-backdrop"><section role="dialog" aria-modal="true" aria-label="הסרט של החופשה"><div class="plan-screen"></div><p role="status"></p><button type="button" class="button" data-action="close-modal">סגירה</button></section></div>`;
+    const draw=()=>{const screen=ctx.modalRoot.querySelector('.plan-screen');if(!screen)return clearInterval(film);if(shot>=PLAN_WEEKS.length){clearInterval(film);return;}screen.innerHTML=sceneSvg(shot,layers[shot]);screen.nextElementSibling.textContent=SHOTS[shot];shot++;};
+    draw();film=setInterval(draw,2600);
+  }
+  async function handle(action,node) {
+    const name=action.slice(5),id=node.dataset.id,task=id?find(id):null;
+    if(name==='mode'){view.mode=node.dataset.mode;view.skip=0;return ctx.render();}
+    if(name==='week'){view.week=Number(node.dataset.week);view.skip=0;view.open=null;return ctx.render();}
+    if(name==='skip'){view.skip++;return ctx.render();}
+    if(name==='topic'){const key=shownWeek()+node.dataset.topic,open=node.getAttribute('aria-expanded')==='true';view.bank[key]=!open;if(open&&find(view.open)?.topic===node.dataset.topic)view.open=null;return ctx.render();}
+    if(name==='toggle'){view.open=view.open===id?null:id;return ctx.render();}
+    if(name==='show'){
+      view.week??=shownWeek();if(task.week!==shownWeek())view.week=task.week;
+      view.open=id;ctx.render();const target=document.getElementById('plan-row-'+id);target?.scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});document.getElementById('plan-open-'+id)?.focus({preventScroll:true});return;
+    }
+    if(name==='done'){
+      const before=weekProgress(all(),task.week),ok=change(id,{done:!task.done}),after=weekProgress(all(),task.week);
+      if(after.layers>before.layers)view.fresh=task.week;
+      if(node.id==='plan-now-done')view.skip=0;
+      ctx.render();
+      if(!task.done)say(task.core&&after.done===after.total&&task.week===shownWeek()?'המינימום השבועי הושלם.':'סומן כבוצע.','success',{label:'ביטול',run:()=>{change(id,{done:false});ctx.render();}});
+      if(!await ok)say('השינוי לא נשמר במכשיר.','warning');return;
+    }
+    if(name==='shift'){
+      const key=shiftKey(node.dataset.date),work=state().workbench;
+      if(work[key])delete work[key];else work[key]={id:key,type:'plan-shift',date:node.dataset.date,updatedAt:new Date().toISOString()};
+      if(node.dataset.date===today())view.mode=null;
+      await ctx.persist();return ctx.render();
+    }
+    if(name==='later'){await change(id,{week:Math.min(PLAN_WEEKS.length-1,task.week+1)});ctx.render();say('הצילום עבר לשבוע הבא.','success',{label:'ביטול',run:()=>{change(id,{week:task.week});ctx.render();}});return;}
+    if(name==='remove'){await change(id,{removed:true});view.open=null;view.skip=0;ctx.render();say('המשימה הוסרה.','',{label:'ביטול',run:()=>{change(id,{removed:false});ctx.render();}});return;}
+    if(name==='restore'){await change(id,{removed:false});ctx.render();settingsModal();return;}
+    if(name==='copy'){try{await navigator.clipboard.writeText(task.prompt);say('ההנחיה הועתקה.','success');}catch{const box=document.querySelector('#plan-panel-'+id+' .plan-prompt');if(box){box.open=true;getSelection().selectAllChildren(box.querySelector('pre'));}say('הטקסט מסומן. אפשר להעתיק אותו.','warning');}return;}
+    if(name==='settings')return settingsModal();
+    if(name==='add')return addModal();
+    if(name==='film')return playFilm();
+    if(name==='save-new'){
+      const value=field=>document.getElementById('plan-new-'+field).value.trim(),title=value('title');
+      if(!title){document.getElementById('plan-new-title').focus();say('יש לכתוב מה עושים.','warning');return;}
+      const key='own-'+crypto.randomUUID();
+      await change(key,{week:shownWeek(),custom:{title,text:value('text'),minutes:Math.max(0,Math.min(600,Math.round(Number(value('minutes'))||0))),at:value('at')==='free'?'free':'work'}});
+      ctx.closeModal();ctx.render();
+    }
+  }
+  function input(target) {
+    if(!target.dataset.planNote)return false;
+    change(target.dataset.planNote,{note:target.value});return true;
+  }
+  function onChange(target) {
+    if(target.dataset.planNote)return true;
+    if(target.dataset.planMove){const id=target.dataset.planMove,week=Number(target.value),before=find(id).week;change(id,{week});view.open=null;ctx.render();say('המשימה עברה לשבוע '+(week+1)+'.','success',{label:'ביטול',run:()=>{change(id,{week:before});ctx.render();}});return true;}
+    if('planStart' in target.dataset){if(!parseDate(target.value))return true;state().workbench[SETTINGS_KEY]={id:SETTINGS_KEY,type:'plan-settings',start:target.value,updatedAt:new Date().toISOString()};view.week=null;ctx.persist();ctx.render();return true;}
+    return false;
+  }
+  return {page,homeCard,handle,input,change:onChange};
+}
+
+return {PLAN_DAYS,SETTINGS_KEY,taskKey,shiftKey,isoDate,parseDate,planStart,weekDates,planPosition,planTasks,weekProgress,nextTasks,planLabel,createPlanUI};
+})();
 __academyModules["learning-ui.mjs"]=(()=>{
+const {planLabel}=__academyModules["plan-ui.mjs"];
 const esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'",'&#039;');
 const norm=x=>String(x||'').normalize('NFKD').toLowerCase().replace(/[\u0591-\u05c7]/g,'').trim();
 const url=x=>{try{const u=new URL(x);return u.protocol==='https:'?u.href:'';}catch{return '';}};
@@ -49925,6 +50355,7 @@ function createLearningUI(ctx) {
       '<details '+(ctx.storage.options.localOnly?'open':'')+'><summary>עותקים מקומיים</summary>'+backups.local.slice().reverse().slice(0,20).map(b=>'<div class="snapshot-row"><span>'+esc(b.reason)+' · '+new Date(b.createdAt).toLocaleString('he-IL')+'</span>'+(b.data?.progress?button('preview-backup','עיון ושחזור','data-id="'+esc(b.id)+'"'):'')+button('download-local','הורדה','data-id="'+esc(b.id)+'"')+'</div>').join('')+'</details></div>';
   }
   function recordLabel(key) {
+    if(key.startsWith('work:plan-'))return planLabel(key.slice(5));
     if(key.startsWith('work:ps-quiz-')||key.startsWith('work:psv2-quiz-'))return 'בדיקת הבנה ב־Photoshop';
     if(key.startsWith('work:ps-image-'))return 'תמונת תצוגה ב־Photoshop';
     const parts=key.split(':'),kind=parts[0],lesson=ctx.lessons.find(l=>l.number===Number(parts[1]));
@@ -49933,6 +50364,9 @@ function createLearningUI(ctx) {
     return ({conflict:'גרסאות שנשמרו לבדיקה',work:'רשומה במחברת הצלם',setting:'העדפת תצוגה',bookmark:'פריט שמור',resume:'נקודת המשך',device:'העדפת מכשיר'}[kind]||'פריט אישי');
   }
   function recordText(value) {
+    if(value?.type==='plan-task')return [value.custom?.title,value.done?'בוצע':'',value.removed?'הוסר':'',Number.isInteger(value.week)?'שבוע '+(value.week+1):'',value.note].filter(Boolean).join(' · ')||'לא בוצע';
+    if(value?.type==='plan-settings')return 'תאריך התחלה '+value.start;
+    if(value?.type==='plan-shift')return 'יום עבודה '+value.date;
     if(value?.type==='photoshop-image')return 'עותק תצוגה · '+(value.side==='before'?'לפני':'אחרי')+' · שיעור '+value.lessonId+' · '+value.width+'×'+value.height;
     if(value?.type==='photoshop-quiz')return 'תשובות שנשמרו: '+Object.entries(value.answers||{}).map(([q,a])=>'שאלה '+(Number(q)+1)+': אפשרות '+(Number(a)+1)).join(' · ')+(value.checked?' · נבדקו':' · טרם נבדקו');
     if(value?.source && value?.key)return recordLabel(value.key)+'\nגרסה מקומית: '+recordText(value.local)+'\nגרסה נוספת: '+recordText(value.remote);
@@ -50391,6 +50825,7 @@ return {shortcutSearch,previewKey,quizKey,validPreview,assessQuiz,studyOverview,
   const {mergeBackup,parseTimeTokens} = __academyModules["state-core.mjs"];
   const {createLearningUI} = __academyModules["learning-ui.mjs"];
   const {createPhotoshopUI} = __academyModules["photoshop-ui.mjs"];
+  const {createPlanUI} = __academyModules["plan-ui.mjs"];
   const {mergedLessonStatus,canonicalLessonNumber,PS_VIDEO_VERSION} = __academyModules["photoshop-continuity.mjs"];
   const {createClaudeCloud} = __academyModules["claude-cloud.mjs"];
   const {createGithubCloud} = __academyModules["github-cloud.mjs"];
@@ -50627,7 +51062,7 @@ return {shortcutSearch,previewKey,quizKey,validPreview,assessQuiz,studyOverview,
           </button>
         </div>
         <div class="top-actions">
-          ${!['dashboard','settings','notes','saved','studio','glossary','practice','conflicts','photoshop-reference'].includes(route.page)?`<div class="top-progress" aria-label="התקדמות במסלול ${escapeAttr(DATA.course.label)}">${progressBar(progress.percent)}<span class="top-progress-copy">${formatPercent(progress.percent)}</span></div>`:''}
+          ${!['dashboard','settings','notes','saved','studio','glossary','practice','conflicts','plan','photoshop-reference'].includes(route.page)?`<div class="top-progress" aria-label="התקדמות במסלול ${escapeAttr(DATA.course.label)}">${progressBar(progress.percent)}<span class="top-progress-copy">${formatPercent(progress.percent)}</span></div>`:''}
           <a class="sync-badge" href="#/conflicts" data-conflict-badge ${Object.keys(state.conflicts||{}).length?'':'hidden'}><span data-conflict-label>גרסאות לבדיקה</span></a><a class="sync-badge" href="#/settings" aria-label="מצב שמירה"><span data-sync-label>${features.cloudLabel()}</span></a>
           ${lesson?`<button class="icon-button" data-action="toggle-focus" aria-label="מצב למידה ממוקד" title="מצב למידה ממוקד">${icon('eye')}</button>`:''}
           ${lesson ? `<button class="icon-button" type="button" data-action="toggle-tools" aria-label="פתיחת כלי השיעור" title="כלי השיעור">${icon('panel')}</button>` : ''}
@@ -50641,6 +51076,7 @@ return {shortcutSearch,previewKey,quizKey,validPreview,assessQuiz,studyOverview,
 
   const MAIN_NAV = [
     ['dashboard', 'home', 'כל המסלולים'],
+    ...(SYNCED ? [['plan', 'list', 'תוכנית חופשה']] : []),
     ['course', 'play', 'מסך המסלול'],
     ['modules', 'modules', 'כל השיעורים'],
     ['videos', 'library', 'ספריית הסרטונים'],
@@ -50775,6 +51211,7 @@ return {shortcutSearch,previewKey,quizKey,validPreview,assessQuiz,studyOverview,
       ${showAddressNotice ? `<div class="home-resume"><div><h2>כתובת האתר עודכנה</h2><p class="small muted">אם כבר למדת בכתובת הקודמת, יש לייבא את גיבוי ה־JSON שלה כדי להמשיך מהנתונים הקיימים.</p></div><a class="button" href="#/settings">ייבוא גיבוי קודם</a></div>` : ''}
       ${last ? `<div class="home-resume"><div><span class="small muted">${isNext?'השיעור הבא':last.ps?'המשך למידה':'המשך צפייה'} · ${escapeHtml(coursesById.get(last.courseId).course.label)}</span><h2>${escapeHtml(last.title)}</h2></div><a class="button primary" href="${routeHref('lesson', last.number, lastEntry?.videoId?{video:lastEntry.videoId}:null)}">${icon('play')} המשך ללמוד</a></div>` : ''}
       ${opened && opened.number!==last?.number?`<p class="recent-opened small muted">נפתח לאחרונה: <a href="${routeHref('lesson',opened.number)}">${escapeHtml(opened.title)}</a></p>`:''}
+      ${SYNCED?plan.homeCard():''}
       ${features.activePracticeCard()}
       <section class="course-grid" aria-label="מסלולי הלימוד">${COURSES.map((data) => {
         const progress = courseProgress(data);
@@ -51236,13 +51673,14 @@ return {shortcutSearch,previewKey,quizKey,validPreview,assessQuiz,studyOverview,
       case 'studio': return features.studioPage();
       case 'glossary': return features.glossaryPage(ui.glossaryQuery??route.query.get('q')??'');
       case 'conflicts': return features.conflictsPage();
+      case 'plan': return SYNCED ? plan.page() : notFoundPage('העמוד לא נמצא');
       case 'photoshop-reference': return photoshop.referencePage();
       default: return notFoundPage('העמוד לא נמצא');
     }
   }
 
   function pageTitle(page) {
-    return ({ dashboard: 'דשבורד', modules: 'כל השיעורים', module: 'מודול', videos: 'ספריית הסרטונים', saved: 'שמורים', notes: 'הערות', schedule: 'מסלול 26 שבועות', progress: 'התקדמות', settings: 'הגדרות',practice:'תרגול ויישום',studio:'מחברת הצלם',glossary:'מושגים וטכניקות',conflicts:'יישוב גרסאות' })[page] || 'הקורס';
+    return ({ dashboard: 'דשבורד', modules: 'כל השיעורים', module: 'מודול', videos: 'ספריית הסרטונים', saved: 'שמורים', notes: 'הערות', schedule: 'מסלול 26 שבועות', progress: 'התקדמות', settings: 'הגדרות',practice:'תרגול ויישום',studio:'מחברת הצלם',glossary:'מושגים וטכניקות',conflicts:'יישוב גרסאות',plan:'תוכנית חופשה' })[page] || 'הקורס';
   }
 
   function render(options={}) {
@@ -51266,7 +51704,7 @@ return {shortcutSearch,previewKey,quizKey,validPreview,assessQuiz,studyOverview,
     }
     const lesson = route.page === 'lesson' ? lessonsByNumber.get(route.id) : null;
     if(route.query.get('notes')==='1'){ui.toolsTab='notes';ui.toolsOpen=true;state.settings.toolsCollapsed=false;}
-    const workspaceClasses = ['workspace', lesson ? '' : 'no-tools', state.settings.navCollapsed ? 'nav-collapsed' : '', state.settings.toolsCollapsed?'tools-collapsed':'',lesson&&state.settings.focusMode?'focus-mode':'', ['dashboard','settings','notes','saved','studio','glossary','practice','conflicts','photoshop-reference'].includes(route.page)?'global-view':''].filter(Boolean).join(' ');
+    const workspaceClasses = ['workspace', route.page==='plan'&&!ui.planNav?'plan-view':'', lesson ? '' : 'no-tools', state.settings.navCollapsed ? 'nav-collapsed' : '', state.settings.toolsCollapsed?'tools-collapsed':'',lesson&&state.settings.focusMode?'focus-mode':'', ['dashboard','settings','notes','saved','studio','glossary','practice','conflicts','plan','photoshop-reference'].includes(route.page)?'global-view':''].filter(Boolean).join(' ');
     ui.navOpen = false;
     app.innerHTML = `<div class="app-shell">${topbar(route)}<div class="${workspaceClasses}">${sidebar(route)}${mainPage(route)}${lesson ? toolsPanel(lesson) : ''}</div></div>`;
     if(focus){const el=document.getElementById(focus.id);el?.focus({preventScroll:true});try{if(focus.start!=null)el.setSelectionRange(focus.start,focus.end);}catch(_){}}
@@ -51708,6 +52146,7 @@ return {shortcutSearch,previewKey,quizKey,validPreview,assessQuiz,studyOverview,
     const action = button.dataset.action;
     if (!action) return;
     if(action.startsWith('ps-')){photoshop.handle(action,button,event).catch(error=>toast(error.message,'warning'));return;}
+    if(action.startsWith('plan-')){plan.handle(action,button,event).catch(error=>toast(error.message,'warning'));return;}
     if(action.startsWith('feature-')) {features.handle(action,button,event).catch(error=>toast(error.message,'warning'));return;}
     if(action==='toggle-focus'){state.settings.focusMode=!state.settings.focusMode;persist();document.querySelector('.workspace')?.classList.toggle('focus-mode',state.settings.focusMode);return;}
     if (action === 'open-search') return openSearch();
@@ -51715,6 +52154,7 @@ return {shortcutSearch,previewKey,quizKey,validPreview,assessQuiz,studyOverview,
     if (action === 'close-search-backdrop' && event.target === button) return closeModal();
     if (action === 'close-modal-backdrop' && event.target === button) return closeModal();
     if (action === 'toggle-nav') {
+      if(innerWidth>900&&parseRoute().page==='plan'){ui.planNav=!ui.planNav;document.querySelector('.workspace')?.classList.toggle('plan-view',!ui.planNav);return;}
       if(state.settings.focusMode){state.settings.focusMode=false;persist();document.querySelector('.workspace')?.classList.remove('focus-mode');}
       if (innerWidth <= 900) {
         ui.navOpen = !ui.navOpen;
@@ -51943,7 +52383,7 @@ return {shortcutSearch,previewKey,quizKey,validPreview,assessQuiz,studyOverview,
 
   document.addEventListener('input', (event) => {
     const target = event.target;
-    if(photoshop.input(target))return;
+    if(plan.input(target)||photoshop.input(target))return;
     if(features.input(target))return;
     if(target.dataset.featureQuery==='glossary'){ui.glossaryQuery=target.value;clearTimeout(ui.glossaryTimer);ui.glossaryTimer=setTimeout(()=>render({preserveFocus:true}),200);return;}
     if (target.id === 'global-search-input') {
@@ -51975,7 +52415,7 @@ return {shortcutSearch,previewKey,quizKey,validPreview,assessQuiz,studyOverview,
 
   document.addEventListener('change', async (event) => {
     const target = event.target;
-    if(photoshop.change(target))return;
+    if(plan.change(target)||photoshop.change(target))return;
     if(features.change(target))return;
     if (target.dataset.change === 'course') {
       if (coursesById.has(target.value)) location.hash = routeHref('course', target.value).slice(1);
@@ -52096,6 +52536,7 @@ return {shortcutSearch,previewKey,quizKey,validPreview,assessQuiz,studyOverview,
     refreshCheckpoints:()=>{const lesson=currentLesson(),target=document.getElementById('lesson-checkpoints');if(lesson&&target)target.innerHTML=features.checkpoints(lesson,selectedVideoForLesson(lesson,parseRoute()));}
   });
   const photoshop=createPhotoshopUI({getState:()=>state,lessons:allLessons,legacyLessons,currentLesson,storage,persist,icon,modalRoot,confirm:confirmDialog,closeModal,render,toast,exerciseTracking:exercise=>features.exerciseTracking(exercise)});
+  const plan=createPlanUI({getState:()=>state,lesson:number=>lessonsByNumber.get(number),lessonStatus:getLessonStatus,persist,icon,modalRoot,closeModal,render,toast});
   function updateSaveStatus() {
     if(!features)return;
     const label=features.cloudLabel();

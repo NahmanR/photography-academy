@@ -224,6 +224,7 @@
   const {mergeBackup,parseTimeTokens} = await import('./state-core.mjs');
   const {createLearningUI} = await import('./learning-ui.mjs');
   const {createPhotoshopUI} = await import('./photoshop-ui.mjs');
+  const {createPlanUI} = await import('./plan-ui.mjs');
   const {mergedLessonStatus,canonicalLessonNumber,PS_VIDEO_VERSION} = await import('./photoshop-continuity.mjs');
   const {createClaudeCloud} = await import('./claude-cloud.mjs');
   const {createGithubCloud} = await import('./github-cloud.mjs');
@@ -460,7 +461,7 @@
           </button>
         </div>
         <div class="top-actions">
-          ${!['dashboard','settings','notes','saved','studio','glossary','practice','conflicts','photoshop-reference'].includes(route.page)?`<div class="top-progress" aria-label="התקדמות במסלול ${escapeAttr(DATA.course.label)}">${progressBar(progress.percent)}<span class="top-progress-copy">${formatPercent(progress.percent)}</span></div>`:''}
+          ${!['dashboard','settings','notes','saved','studio','glossary','practice','conflicts','plan','photoshop-reference'].includes(route.page)?`<div class="top-progress" aria-label="התקדמות במסלול ${escapeAttr(DATA.course.label)}">${progressBar(progress.percent)}<span class="top-progress-copy">${formatPercent(progress.percent)}</span></div>`:''}
           <a class="sync-badge" href="#/conflicts" data-conflict-badge ${Object.keys(state.conflicts||{}).length?'':'hidden'}><span data-conflict-label>גרסאות לבדיקה</span></a><a class="sync-badge" href="#/settings" aria-label="מצב שמירה"><span data-sync-label>${features.cloudLabel()}</span></a>
           ${lesson?`<button class="icon-button" data-action="toggle-focus" aria-label="מצב למידה ממוקד" title="מצב למידה ממוקד">${icon('eye')}</button>`:''}
           ${lesson ? `<button class="icon-button" type="button" data-action="toggle-tools" aria-label="פתיחת כלי השיעור" title="כלי השיעור">${icon('panel')}</button>` : ''}
@@ -474,6 +475,7 @@
 
   const MAIN_NAV = [
     ['dashboard', 'home', 'כל המסלולים'],
+    ...(SYNCED ? [['plan', 'list', 'תוכנית חופשה']] : []),
     ['course', 'play', 'מסך המסלול'],
     ['modules', 'modules', 'כל השיעורים'],
     ['videos', 'library', 'ספריית הסרטונים'],
@@ -608,6 +610,7 @@
       ${showAddressNotice ? `<div class="home-resume"><div><h2>כתובת האתר עודכנה</h2><p class="small muted">אם כבר למדת בכתובת הקודמת, יש לייבא את גיבוי ה־JSON שלה כדי להמשיך מהנתונים הקיימים.</p></div><a class="button" href="#/settings">ייבוא גיבוי קודם</a></div>` : ''}
       ${last ? `<div class="home-resume"><div><span class="small muted">${isNext?'השיעור הבא':last.ps?'המשך למידה':'המשך צפייה'} · ${escapeHtml(coursesById.get(last.courseId).course.label)}</span><h2>${escapeHtml(last.title)}</h2></div><a class="button primary" href="${routeHref('lesson', last.number, lastEntry?.videoId?{video:lastEntry.videoId}:null)}">${icon('play')} המשך ללמוד</a></div>` : ''}
       ${opened && opened.number!==last?.number?`<p class="recent-opened small muted">נפתח לאחרונה: <a href="${routeHref('lesson',opened.number)}">${escapeHtml(opened.title)}</a></p>`:''}
+      ${SYNCED?plan.homeCard():''}
       ${features.activePracticeCard()}
       <section class="course-grid" aria-label="מסלולי הלימוד">${COURSES.map((data) => {
         const progress = courseProgress(data);
@@ -1069,13 +1072,14 @@
       case 'studio': return features.studioPage();
       case 'glossary': return features.glossaryPage(ui.glossaryQuery??route.query.get('q')??'');
       case 'conflicts': return features.conflictsPage();
+      case 'plan': return SYNCED ? plan.page() : notFoundPage('העמוד לא נמצא');
       case 'photoshop-reference': return photoshop.referencePage();
       default: return notFoundPage('העמוד לא נמצא');
     }
   }
 
   function pageTitle(page) {
-    return ({ dashboard: 'דשבורד', modules: 'כל השיעורים', module: 'מודול', videos: 'ספריית הסרטונים', saved: 'שמורים', notes: 'הערות', schedule: 'מסלול 26 שבועות', progress: 'התקדמות', settings: 'הגדרות',practice:'תרגול ויישום',studio:'מחברת הצלם',glossary:'מושגים וטכניקות',conflicts:'יישוב גרסאות' })[page] || 'הקורס';
+    return ({ dashboard: 'דשבורד', modules: 'כל השיעורים', module: 'מודול', videos: 'ספריית הסרטונים', saved: 'שמורים', notes: 'הערות', schedule: 'מסלול 26 שבועות', progress: 'התקדמות', settings: 'הגדרות',practice:'תרגול ויישום',studio:'מחברת הצלם',glossary:'מושגים וטכניקות',conflicts:'יישוב גרסאות',plan:'תוכנית חופשה' })[page] || 'הקורס';
   }
 
   function render(options={}) {
@@ -1099,7 +1103,7 @@
     }
     const lesson = route.page === 'lesson' ? lessonsByNumber.get(route.id) : null;
     if(route.query.get('notes')==='1'){ui.toolsTab='notes';ui.toolsOpen=true;state.settings.toolsCollapsed=false;}
-    const workspaceClasses = ['workspace', lesson ? '' : 'no-tools', state.settings.navCollapsed ? 'nav-collapsed' : '', state.settings.toolsCollapsed?'tools-collapsed':'',lesson&&state.settings.focusMode?'focus-mode':'', ['dashboard','settings','notes','saved','studio','glossary','practice','conflicts','photoshop-reference'].includes(route.page)?'global-view':''].filter(Boolean).join(' ');
+    const workspaceClasses = ['workspace', route.page==='plan'&&!ui.planNav?'plan-view':'', lesson ? '' : 'no-tools', state.settings.navCollapsed ? 'nav-collapsed' : '', state.settings.toolsCollapsed?'tools-collapsed':'',lesson&&state.settings.focusMode?'focus-mode':'', ['dashboard','settings','notes','saved','studio','glossary','practice','conflicts','plan','photoshop-reference'].includes(route.page)?'global-view':''].filter(Boolean).join(' ');
     ui.navOpen = false;
     app.innerHTML = `<div class="app-shell">${topbar(route)}<div class="${workspaceClasses}">${sidebar(route)}${mainPage(route)}${lesson ? toolsPanel(lesson) : ''}</div></div>`;
     if(focus){const el=document.getElementById(focus.id);el?.focus({preventScroll:true});try{if(focus.start!=null)el.setSelectionRange(focus.start,focus.end);}catch(_){}}
@@ -1541,6 +1545,7 @@
     const action = button.dataset.action;
     if (!action) return;
     if(action.startsWith('ps-')){photoshop.handle(action,button,event).catch(error=>toast(error.message,'warning'));return;}
+    if(action.startsWith('plan-')){plan.handle(action,button,event).catch(error=>toast(error.message,'warning'));return;}
     if(action.startsWith('feature-')) {features.handle(action,button,event).catch(error=>toast(error.message,'warning'));return;}
     if(action==='toggle-focus'){state.settings.focusMode=!state.settings.focusMode;persist();document.querySelector('.workspace')?.classList.toggle('focus-mode',state.settings.focusMode);return;}
     if (action === 'open-search') return openSearch();
@@ -1548,6 +1553,7 @@
     if (action === 'close-search-backdrop' && event.target === button) return closeModal();
     if (action === 'close-modal-backdrop' && event.target === button) return closeModal();
     if (action === 'toggle-nav') {
+      if(innerWidth>900&&parseRoute().page==='plan'){ui.planNav=!ui.planNav;document.querySelector('.workspace')?.classList.toggle('plan-view',!ui.planNav);return;}
       if(state.settings.focusMode){state.settings.focusMode=false;persist();document.querySelector('.workspace')?.classList.remove('focus-mode');}
       if (innerWidth <= 900) {
         ui.navOpen = !ui.navOpen;
@@ -1776,7 +1782,7 @@
 
   document.addEventListener('input', (event) => {
     const target = event.target;
-    if(photoshop.input(target))return;
+    if(plan.input(target)||photoshop.input(target))return;
     if(features.input(target))return;
     if(target.dataset.featureQuery==='glossary'){ui.glossaryQuery=target.value;clearTimeout(ui.glossaryTimer);ui.glossaryTimer=setTimeout(()=>render({preserveFocus:true}),200);return;}
     if (target.id === 'global-search-input') {
@@ -1808,7 +1814,7 @@
 
   document.addEventListener('change', async (event) => {
     const target = event.target;
-    if(photoshop.change(target))return;
+    if(plan.change(target)||photoshop.change(target))return;
     if(features.change(target))return;
     if (target.dataset.change === 'course') {
       if (coursesById.has(target.value)) location.hash = routeHref('course', target.value).slice(1);
@@ -1929,6 +1935,7 @@
     refreshCheckpoints:()=>{const lesson=currentLesson(),target=document.getElementById('lesson-checkpoints');if(lesson&&target)target.innerHTML=features.checkpoints(lesson,selectedVideoForLesson(lesson,parseRoute()));}
   });
   const photoshop=createPhotoshopUI({getState:()=>state,lessons:allLessons,legacyLessons,currentLesson,storage,persist,icon,modalRoot,confirm:confirmDialog,closeModal,render,toast,exerciseTracking:exercise=>features.exerciseTracking(exercise)});
+  const plan=createPlanUI({getState:()=>state,lesson:number=>lessonsByNumber.get(number),lessonStatus:getLessonStatus,persist,icon,modalRoot,closeModal,render,toast});
   function updateSaveStatus() {
     if(!features)return;
     const label=features.cloudLabel();
